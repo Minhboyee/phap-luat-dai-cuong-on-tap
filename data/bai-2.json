@@ -468,5 +468,285 @@
     ],
     "answer": 1,
     "explanation": "Khoản 4 Điều 74 Hiến pháp 2013 quy định Ủy ban Thường vụ Quốc hội ban hành pháp lệnh về những vấn đề được Quốc hội giao."
+  },
+  {
+    "id": "b2-34",
+    "chapter": 2,
+    "kind": "mcq",
+    "prompt": "Chức năng cơ bản của nhà nước không bao gồm:",
+    "options": [
+      "Chức năng du lịch.",
+      "Chức năng xã hội.",
+      "Chức năng kinh tế.",
+      "Chức năng giáo dục."
+    ],
+    "answer": 0,
+    "explanation": "Chức năng nhà nước là những phương diện hoạt động chủ yếu, cơ bản (đối nội, đối ngoại; kinh tế, chính trị, xã hội, giáo dục…); “chức năng du lịch” không phải là chức năng cơ bản của nhà nước."
+  },
+  {
+    "id": "b2-35",
+    "chapter": 2,
+    "kind": "mcq",
+    "prompt": "Chính phủ thực hiện quyền gì?",
+    "options": [
+      "Quyền hành pháp.",
+      "Quyền kiểm sát.",
+      "Quyền lập pháp.",
+      "Quyền tư pháp."
+    ],
+    "answer": 0,
+    "explanation": "Chính phủ là cơ quan hành chính nhà nước cao nhất, thực hiện quyền hành pháp."
+  },
+  {
+    "id": "b2-36",
+    "chapter": 2,
+    "kind": "mcq",
+    "prompt": "Chức năng của Quốc hội không bao gồm:",
+    "options": [
+      "Quyết định các vấn đề quan trọng của đất nước.",
+      "Thực hiện quyền lập pháp.",
+      "Thực hiện quyền hành pháp.",
+      "Giám sát tối cao đối với hoạt động của Nhà nước."
+    ],
+    "answer": 2,
+    "explanation": "Quốc hội thực hiện quyền lập hiến, lập pháp, giám sát tối cao và quyết định các vấn đề quan trọng; quyền hành pháp thuộc Chính phủ."
+  },
+  {
+    "id": "b2-37",
+    "chapter": 2,
+    "kind": "mcq",
+    "prompt": "Nguyên tắc tổ chức và hoạt động của bộ máy nhà nước không bao gồm:",
+    "options": [
+      "Quyền lực nhà nước là thống nhất.",
+      "Bảo đảm sự lãnh đạo của Đảng Cộng sản Việt Nam.",
+      "Quyền lực nhà nước thuộc về nhân dân.",
+      "Phân công quyền lực tối đa."
+    ],
+    "answer": 3,
+    "explanation": "Bộ máy nhà nước tổ chức theo nguyên tắc quyền lực nhà nước là thống nhất, có phân công, phối hợp, kiểm soát; không có nguyên tắc “phân công quyền lực tối đa”."
+  },
+  {
+    "id": "b2-38",
+    "chapter": 2,
+    "kind": "mcq",
+    "prompt": "Chủ tịch nước thực hiện vai trò gì?",
+    "options": [
+      "Người đứng đầu Chính phủ.",
+      "Người đứng đầu Nhà nước.",
+      "Người đứng đầu Quốc hội.",
+      "Người đứng đầu Tòa án."
+    ],
+    "answer": 1,
+    "explanation": "Chủ tịch nước là người đứng đầu Nhà nước, thay mặt Nhà nước về đối nội và đối ngoại."
+  },
+  {
+    "id": "b2-39",
+    "chapter": 2,
+    "kind": "mcq",
+    "prompt": "Khái niệm bộ máy nhà nước là gì?",
+    "options": [
+      "Tổ chức xã hội dân sự.",
+      "Hệ thống các cơ quan nhà nước từ trung ương đến địa phương.",
+      "Hệ thống doanh nghiệp nhà nước.",
+      "Tổ chức chính trị."
+    ],
+    "answer": 1,
+    "explanation": "Bộ máy nhà nước là hệ thống các cơ quan nhà nước từ trung ương đến địa phương, được tổ chức và hoạt động theo nguyên tắc pháp luật quy định."
+  },
+  {
+    "id": "b2-40",
+    "chapter": 2,
+    "kind": "mcq",
+    "prompt": "Cơ quan nào là chủ thể thực hiện quyền tư pháp?",
+    "options": [
+      "Viện kiểm sát nhân dân tối cao.",
+      "Quốc hội.",
+      "Chính phủ.",
+      "Tòa án."
+    ],
+    "answer": 3,
+    "explanation": "Tòa án là cơ quan thực hiện quyền tư pháp, xét xử các vụ án theo quy định của pháp luật."
+  },
+  {
+    "id": "b2-41",
+    "chapter": 2,
+    "kind": "mcq",
+    "prompt": "Quốc hội thực hiện chức năng nào dưới đây?",
+    "options": [
+      "Quyền tư pháp.",
+      "Quyền lập hiến và lập pháp.",
+      "Quyền kiểm sát.",
+      "Quyền hành pháp."
+    ],
+    "answer": 1,
+    "explanation": "Quốc hội là cơ quan quyền lực nhà nước cao nhất, thực hiện quyền lập hiến, lập pháp, quyết định các vấn đề quan trọng và giám sát tối cao."
+  },
+  {
+    "id": "b2-42",
+    "chapter": 2,
+    "kind": "mcq",
+    "prompt": "Nhận định nào dưới đây ĐÚNG?",
+    "options": [
+      "Tập đoàn Điện lực Việt Nam là cơ quan hành chính nhà nước.",
+      "Tòa án nhân dân là cơ quan hành chính nhà nước.",
+      "Quốc hội là cơ quan hành chính nhà nước.",
+      "Chính phủ là cơ quan hành chính nhà nước."
+    ],
+    "answer": 3,
+    "explanation": "Chính phủ là cơ quan hành chính nhà nước cao nhất; Tòa án là cơ quan xét xử, Quốc hội là cơ quan quyền lực, Tập đoàn Điện lực là doanh nghiệp."
+  },
+  {
+    "id": "b2-43",
+    "chapter": 2,
+    "kind": "mcq",
+    "prompt": "Đặc điểm nào dưới đây KHÔNG phải đặc điểm của nhà nước đơn nhất?",
+    "options": [
+      "Có một bộ máy nhà nước thống nhất từ trung ương đến địa phương.",
+      "Các đơn vị hành chính – lãnh thổ hợp thành không có chủ quyền riêng.",
+      "Công dân có một quốc tịch.",
+      "Có hai hệ thống pháp luật."
+    ],
+    "answer": 3,
+    "explanation": "Nhà nước đơn nhất có một hệ thống pháp luật thống nhất; “hai hệ thống pháp luật” là đặc điểm của nhà nước liên bang."
+  },
+  {
+    "id": "b2-44",
+    "chapter": 2,
+    "kind": "mcq",
+    "prompt": "Lĩnh vực nào dưới đây KHÔNG thuộc chức năng xã hội của nhà nước?",
+    "options": [
+      "Môi trường.",
+      "Y tế.",
+      "Khoa học công nghệ.",
+      "Mua bán vũ khí."
+    ],
+    "answer": 3,
+    "explanation": "Chức năng xã hội hướng tới bảo đảm phúc lợi, y tế, giáo dục, môi trường, khoa học – công nghệ…; mua bán vũ khí không phải là lĩnh vực của chức năng xã hội."
+  },
+  {
+    "id": "b2-45",
+    "chapter": 2,
+    "kind": "mcq",
+    "prompt": "Nhà nước nào dưới đây KHÔNG theo chính thể cộng hòa?",
+    "options": [
+      "Nga.",
+      "Campuchia.",
+      "Pháp.",
+      "Đức."
+    ],
+    "answer": 1,
+    "explanation": "Campuchia là nhà nước quân chủ lập hiến; Nga, Pháp, Đức đều theo chính thể cộng hòa."
+  },
+  {
+    "id": "b2-46",
+    "chapter": 2,
+    "kind": "mcq",
+    "prompt": "Nội dung nào sau đây KHÔNG đúng với chế độ Cộng hòa Tổng thống?",
+    "options": [
+      "Tổng thống là người đứng đầu nhánh hành pháp, không phải là nguyên thủ quốc gia.",
+      "Tổng thống không phải chịu trách nhiệm trước Nghị viện.",
+      "Nghị viện và Tổng thống đều do dân bầu.",
+      "Tổng thống có quyền phủ quyết các dự luật mà Nghị viện đã thông qua."
+    ],
+    "answer": 0,
+    "explanation": "Trong cộng hòa tổng thống, Tổng thống vừa là nguyên thủ quốc gia vừa là người đứng đầu nhánh hành pháp."
+  },
+  {
+    "id": "b2-47",
+    "chapter": 2,
+    "kind": "mcq",
+    "prompt": "Nhà nước nào dưới đây KHÔNG phải nhà nước liên bang?",
+    "options": [
+      "Đức.",
+      "Pháp.",
+      "Nga.",
+      "Ấn Độ."
+    ],
+    "answer": 1,
+    "explanation": "Pháp là nhà nước đơn nhất; Đức, Nga, Ấn Độ là nhà nước liên bang."
+  },
+  {
+    "id": "b2-48",
+    "chapter": 2,
+    "kind": "mcq",
+    "prompt": "Phương pháp nào dưới đây KHÔNG phải là phương pháp thực hiện chức năng nhà nước?",
+    "options": [
+      "Giáo dục, thuyết phục.",
+      "Tra tấn.",
+      "Khen thưởng.",
+      "Cưỡng chế."
+    ],
+    "answer": 1,
+    "explanation": "Nhà nước thực hiện chức năng bằng các phương pháp cưỡng chế, giáo dục, thuyết phục, khen thưởng…; tra tấn là hành vi vi phạm pháp luật, không phải phương pháp hợp pháp."
+  },
+  {
+    "id": "b2-49",
+    "chapter": 2,
+    "kind": "mcq",
+    "prompt": "Nội dung nào dưới đây KHÔNG thuộc hình thức thực hiện chức năng nhà nước?",
+    "options": [
+      "Xây dựng pháp luật.",
+      "Tôn trọng pháp luật.",
+      "Thực thi pháp luật.",
+      "Bảo vệ pháp luật."
+    ],
+    "answer": 1,
+    "explanation": "Nhà nước thực hiện chức năng chủ yếu qua xây dựng pháp luật, thực thi pháp luật và bảo vệ pháp luật; “tôn trọng pháp luật” là nghĩa vụ, cách xử sự của mọi chủ thể, không phải hình thức thực hiện chức năng nhà nước."
+  },
+  {
+    "id": "b2-50",
+    "chapter": 2,
+    "kind": "mcq",
+    "prompt": "Nhà nước nào dưới đây KHÔNG theo chính thể Cộng hòa dân chủ xã hội chủ nghĩa?",
+    "options": [
+      "Nam Phi.",
+      "Lào.",
+      "Bắc Triều Tiên.",
+      "Trung Quốc."
+    ],
+    "answer": 0,
+    "explanation": "Lào, Bắc Triều Tiên, Trung Quốc theo chính thể Cộng hòa dân chủ nhân dân/xã hội chủ nghĩa; Nam Phi theo chính thể cộng hòa nghị viện."
+  },
+  {
+    "id": "b2-51",
+    "chapter": 2,
+    "kind": "mcq",
+    "prompt": "Nội dung nào sau đây KHÔNG đúng với chế độ Cộng hòa lưỡng tính?",
+    "options": [
+      "Tổng thống không thể giải tán Nghị viện.",
+      "Tổng thống do dân bầu, chỉ đứng đầu nhà nước chứ không đứng đầu chính phủ.",
+      "Nghị viện có thể bỏ phiếu không tín nhiệm Chính phủ, buộc Chính phủ giải tán.",
+      "Tổng thống có quyền bổ nhiệm Thủ tướng Chính phủ nhưng phải được Nghị viện phê chuẩn."
+    ],
+    "answer": 0,
+    "explanation": "Trong chế độ cộng hòa lưỡng tính (bán tổng thống), Tổng thống có quyền giải tán Nghị viện; nên nhận định “không thể giải tán Nghị viện” là không đúng."
+  },
+  {
+    "id": "b2-52",
+    "chapter": 2,
+    "kind": "mcq",
+    "prompt": "Nội dung nào sau đây KHÔNG đúng với chế độ Cộng hòa đại nghị?",
+    "options": [
+      "Người đứng đầu Chính phủ do dân bầu trực tiếp.",
+      "Nghị viện do dân bầu.",
+      "Nghị viện có thể bị giải tán.",
+      "Chính phủ chịu trách nhiệm trước Nghị viện."
+    ],
+    "answer": 0,
+    "explanation": "Trong cộng hòa đại nghị, Chính phủ do Nghị viện lập ra và chịu trách nhiệm trước Nghị viện; người đứng đầu Chính phủ không do dân bầu trực tiếp."
+  },
+  {
+    "id": "b2-53",
+    "chapter": 2,
+    "kind": "mcq",
+    "prompt": "Nhà nước nào dưới đây KHÔNG theo chính thể quân chủ lập hiến?",
+    "options": [
+      "Thái Lan.",
+      "Thụy Điển.",
+      "Hà Lan.",
+      "Ấn Độ."
+    ],
+    "answer": 3,
+    "explanation": "Ấn Độ theo chính thể cộng hòa nghị viện; Thái Lan, Thụy Điển, Hà Lan đều theo chính thể quân chủ lập hiến."
   }
 ]

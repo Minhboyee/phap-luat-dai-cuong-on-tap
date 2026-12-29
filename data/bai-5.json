@@ -779,5 +779,134 @@
     ],
     "answer": 1,
     "explanation": "Chủ thể vi phạm pháp luật phải có năng lực trách nhiệm pháp lý. Người thực hiện hành vi trong tình trạng không có khả năng nhận thức hoặc điều khiển hành vi do bệnh tâm thần không phải chịu trách nhiệm hình sự; có thể bị áp dụng biện pháp bắt buộc chữa bệnh và trách nhiệm bồi thường dân sự của người giám hộ theo luật."
+  },
+  {
+    "id": "b5-53",
+    "chapter": 5,
+    "kind": "tf",
+    "prompt": "Ý thức pháp luật là một trong những yếu tố cấu thành cơ bản của văn hóa pháp luật.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": 0,
+    "explanation": "Văn hóa pháp luật bao gồm ý thức pháp luật cùng các yếu tố như hệ thống pháp luật, thực tiễn pháp luật, giáo dục pháp luật…"
+  },
+  {
+    "id": "b5-54",
+    "chapter": 5,
+    "kind": "tf",
+    "prompt": "Mọi hành vi trái pháp luật đều là hành vi vi phạm pháp luật.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": 1,
+    "explanation": "Hành vi trái pháp luật chỉ bị coi là vi phạm pháp luật khi hội đủ các dấu hiệu: hành vi xác định, trái pháp luật, có lỗi, do chủ thể có năng lực trách nhiệm pháp lý thực hiện; hành vi trong phòng vệ chính đáng, tình thế cấp thiết… không phải vi phạm pháp luật."
+  },
+  {
+    "id": "b5-55",
+    "chapter": 5,
+    "kind": "mcq",
+    "prompt": "Đâu là khẳng định KHÔNG đúng về ý thức pháp luật?",
+    "options": [
+      "Ý thức pháp luật quyết định các yếu tố của tồn tại xã hội.",
+      "Tâm lý pháp luật là bộ phận mang tính bền vững, bảo thủ hơn so với tư tưởng pháp luật.",
+      "Ý thức pháp luật có tính giai cấp.",
+      "Trong nhà nước dân chủ, chất lượng xây dựng pháp luật phụ thuộc vào ý thức pháp luật của nhà làm luật và người dân."
+    ],
+    "answer": 0,
+    "explanation": "Tồn tại xã hội quyết định ý thức xã hội, trong đó có ý thức pháp luật; ý thức pháp luật không quyết định tồn tại xã hội."
+  },
+  {
+    "id": "b5-56",
+    "chapter": 5,
+    "kind": "tf",
+    "prompt": "Tòa án là cơ quan có thẩm quyền áp dụng các loại trách nhiệm pháp lý hình sự và trách nhiệm pháp lý hành chính.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": 1,
+    "explanation": "Tòa án áp dụng trách nhiệm hình sự; trách nhiệm hành chính do nhiều cơ quan, người có thẩm quyền áp dụng (cơ quan công an, thanh tra, Chủ tịch UBND…)."
+  },
+  {
+    "id": "b5-57",
+    "chapter": 5,
+    "kind": "mcq",
+    "prompt": "Trong những yếu tố sau đây của cấu thành vi phạm pháp luật, yếu tố nào là bắt buộc phải có để xác định đó là vi phạm pháp luật?",
+    "options": [
+      "Hậu quả do hành vi vi phạm pháp luật gây ra.",
+      "Hành vi vi phạm pháp luật.",
+      "Động cơ thúc đẩy chủ thể thực hiện hành vi.",
+      "Thời gian, địa điểm thực hiện hành vi."
+    ],
+    "answer": 1,
+    "explanation": "Hành vi vi phạm pháp luật là yếu tố bắt buộc, cơ bản của mặt khách quan để xác định vi phạm pháp luật; hậu quả, động cơ, thời gian, địa điểm không phải lúc nào cũng bắt buộc."
+  },
+  {
+    "id": "b5-58",
+    "chapter": 5,
+    "kind": "tf",
+    "prompt": "Chủ thể không hành động thì không thể bị coi là vi phạm pháp luật.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": 1,
+    "explanation": "Hành vi vi phạm pháp luật có thể là hành động hoặc không hành động (ví dụ không đóng thuế, không cứu giúp người đang trong tình trạng nguy hiểm đến tính mạng…)."
+  },
+  {
+    "id": "b5-59",
+    "chapter": 5,
+    "kind": "tf",
+    "prompt": "Ý thức pháp luật được cấu thành từ ý thức pháp luật thông thường, ý thức pháp luật có tính lý luận khoa học và ý thức pháp luật nghề nghiệp.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": 1,
+    "explanation": "Theo cấu trúc nội dung, ý thức pháp luật gồm hệ tư tưởng pháp luật và tâm lý pháp luật; các cách phân chia khác chỉ là cách tiếp cận, không phải cấu thành cơ bản theo giáo trình."
+  },
+  {
+    "id": "b5-60",
+    "chapter": 5,
+    "kind": "tf",
+    "prompt": "Pháp luật có thể tác động tiêu cực đến ý thức pháp luật.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": 0,
+    "explanation": "Quan hệ giữa pháp luật và ý thức pháp luật là hai chiều; pháp luật không phù hợp thực tiễn hoặc thực thi kém có thể ảnh hưởng tiêu cực đến nhận thức, thái độ pháp lý của người dân."
+  },
+  {
+    "id": "b5-61",
+    "chapter": 5,
+    "kind": "mcq",
+    "scenario": true,
+    "prompt": "Trong các trường hợp dưới đây, trường hợp nào là vi phạm pháp luật dân sự?",
+    "options": [
+      "Anh B là cán bộ của Sở Tư pháp Hà Nội thường xuyên đi làm muộn — vi phạm hành chính.",
+      "Anh N phòng vệ chính đáng trong quá trình chống trả người tấn công mình bị coi là vi phạm pháp luật hình sự.",
+      "Anh C bị mất năng lực hành vi dân sự lái xe máy đâm bị thương người đi đường — vi phạm hành chính.",
+      "Anh A chậm trả tiền mua nhà trả góp theo hợp đồng — vi phạm pháp luật dân sự."
+    ],
+    "answer": 3,
+    "explanation": "Chậm thực hiện nghĩa vụ thanh toán theo hợp đồng mua bán là vi phạm nghĩa vụ dân sự; đi làm muộn thuộc kỷ luật lao động, phòng vệ chính đáng không phải vi phạm pháp luật."
+  },
+  {
+    "id": "b5-62",
+    "chapter": 5,
+    "kind": "mcq",
+    "prompt": "Mọi hành vi vi phạm pháp luật không thể đồng thời cùng bị truy cứu các loại trách nhiệm pháp lý nào?",
+    "options": [
+      "Trách nhiệm hình sự và dân sự.",
+      "Trách nhiệm kỷ luật và dân sự.",
+      "Trách nhiệm hành chính và hình sự.",
+      "Trách nhiệm hình sự, dân sự và kỷ luật."
+    ],
+    "answer": 2,
+    "explanation": "Một hành vi có thể đồng thời chịu nhiều loại trách nhiệm pháp lý (hình sự, dân sự, kỷ luật), nhưng trách nhiệm hành chính và trách nhiệm hình sự không áp dụng đồng thời cho cùng một hành vi; hành vi cấu thành tội phạm do trách nhiệm hình sự xử lý."
   }
 ]

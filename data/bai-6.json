@@ -652,5 +652,391 @@
     ],
     "answer": 2,
     "explanation": "Quan hệ tài sản giữa vợ chồng thuộc Luật Hôn nhân và Gia đình; giao dịch đối với tài sản chung còn chịu sự điều chỉnh của Luật Dân sự về đại diện, quyền sở hữu và giao dịch dân sự."
+  },
+  {
+    "id": "b6-45",
+    "chapter": 6,
+    "kind": "mcq",
+    "prompt": "Điều 4 Hiến pháp năm 2013 quy định về vai trò của tổ chức nào?",
+    "options": [
+      "Đảng Cộng sản Việt Nam.",
+      "Chính phủ.",
+      "Tòa án nhân dân.",
+      "Quốc hội."
+    ],
+    "answer": 0,
+    "explanation": "Điều 4 Hiến pháp 2013 khẳng định Đảng Cộng sản Việt Nam là lực lượng lãnh đạo Nhà nước và xã hội."
+  },
+  {
+    "id": "b6-46",
+    "chapter": 6,
+    "kind": "mcq",
+    "scenario": true,
+    "prompt": "X nói phòng vệ chính đáng vẫn là tội phạm. Y nói phòng vệ chính đáng không phải là tội phạm. Ai đúng?",
+    "options": [
+      "X đúng.",
+      "Y đúng."
+    ],
+    "answer": 1,
+    "explanation": "Hành vi phòng vệ chính đáng không bị coi là tội phạm (Điều 22 BLHS 2015)."
+  },
+  {
+    "id": "b6-47",
+    "chapter": 6,
+    "kind": "mcq",
+    "scenario": true,
+    "prompt": "Bộ trưởng Bộ A ban hành quy định mỗi cá nhân chỉ được sở hữu 1 xe gắn máy. Nhận định nào sau đây đúng?",
+    "options": [
+      "Quy định của Bộ trưởng Bộ A là phù hợp với Hiến pháp.",
+      "Quy định của Bộ trưởng Bộ A là không phù hợp với Hiến pháp."
+    ],
+    "answer": 1,
+    "explanation": "Hiến pháp bảo vệ quyền sở hữu tài sản hợp pháp; việc hạn chế quyền phải do luật quy định trong trường hợp cần thiết, Bộ trưởng không thể tự đặt ra hạn chế này."
+  },
+  {
+    "id": "b6-48",
+    "chapter": 6,
+    "kind": "mcq",
+    "prompt": "Trong các nhận định dưới đây, nhận định nào SAI?",
+    "options": [
+      "Mọi người có nghĩa vụ tôn trọng quyền của người khác.",
+      "Công dân có trách nhiệm thực hiện nghĩa vụ đối với Nhà nước và xã hội.",
+      "Quyền con người cũng là quyền công dân.",
+      "Quyền công dân không tách rời nghĩa vụ công dân."
+    ],
+    "answer": 2,
+    "explanation": "Quyền con người là quyền vốn có của mọi người, không phụ thuộc quốc tịch; quyền công dân gắn với quốc tịch. Hai khái niệm không đồng nhất."
+  },
+  {
+    "id": "b6-49",
+    "chapter": 6,
+    "kind": "mcq",
+    "prompt": "Trong các nhận định dưới đây, nhận định nào ĐÚNG NHẤT về Luật Hiến pháp?",
+    "options": [
+      "Luật Hiến pháp là tổng thể các quy phạm điều chỉnh về tổ chức quyền lực nhà nước.",
+      "Luật Hiến pháp là tổng thể các quy phạm điều chỉnh về tổ chức quyền lực nhà nước, quyền con người, quyền và nghĩa vụ của công dân.",
+      "Luật Hiến pháp là tổng thể các quy phạm điều chỉnh về tổ chức quyền lực nhà nước và nghĩa vụ công dân.",
+      "Luật Hiến pháp là tổng thể các quy phạm điều chỉnh về Quốc hội."
+    ],
+    "answer": 1,
+    "explanation": "Luật Hiến pháp điều chỉnh những quan hệ xã hội cơ bản, nền tảng: chế độ chính trị, kinh tế, tổ chức quyền lực nhà nước, quyền con người, quyền và nghĩa vụ công dân."
+  },
+  {
+    "id": "b6-50",
+    "chapter": 6,
+    "kind": "mcq",
+    "scenario": true,
+    "prompt": "A nói pháp nhân thương mại chịu trách nhiệm hình sự thì cá nhân sẽ không phải chịu trách nhiệm. M nói pháp nhân thương mại chịu trách nhiệm hình sự không loại trừ trách nhiệm hình sự của cá nhân. Ai đúng?",
+    "options": [
+      "A đúng.",
+      "M đúng."
+    ],
+    "answer": 1,
+    "explanation": "BLHS 2015 quy định trách nhiệm hình sự của pháp nhân thương mại không loại trừ trách nhiệm hình sự của cá nhân có liên quan."
+  },
+  {
+    "id": "b6-51",
+    "chapter": 6,
+    "kind": "mcq",
+    "prompt": "Nhận định nào sau đây ĐÚNG về đối tượng điều chỉnh của Luật Tố tụng Dân sự?",
+    "options": [
+      "Luật Tố tụng Dân sự điều chỉnh quan hệ giữa các cơ quan nhà nước trong quá trình giải quyết vụ việc dân sự tại Tòa án và thi hành án dân sự.",
+      "Luật Tố tụng Dân sự điều chỉnh các quan hệ phát sinh trong quá trình giải quyết các vụ việc dân sự tại Tòa án và thi hành án dân sự.",
+      "Luật Tố tụng Dân sự điều chỉnh các quan hệ phát sinh trong quá trình xử lý hành vi vi phạm pháp luật dân sự.",
+      "Luật Tố tụng Dân sự điều chỉnh các quan hệ có tính chất dân sự giữa các cá nhân phát sinh ngoài quá trình tố tụng."
+    ],
+    "answer": 1,
+    "explanation": "Luật Tố tụng Dân sự quy định trình tự, thủ tục giải quyết các vụ việc dân sự tại Tòa án và thi hành án dân sự."
+  },
+  {
+    "id": "b6-52",
+    "chapter": 6,
+    "kind": "mcq",
+    "prompt": "A nói người tự ý nửa chừng chấm dứt việc phạm tội không được miễn trách nhiệm hình sự về tội định phạm. B nói người tự ý nửa chừng chấm dứt việc phạm tội được miễn trách nhiệm hình sự về tội định phạm. Ai đúng?",
+    "options": [
+      "A đúng.",
+      "B đúng."
+    ],
+    "answer": 1,
+    "explanation": "Điều 16 BLHS 2015: người tự ý nửa chừng chấm dứt việc phạm tội được miễn trách nhiệm hình sự về tội định phạm; nếu hành vi đã thực hiện cấu thành tội phạm khác thì chịu trách nhiệm về tội đó."
+  },
+  {
+    "id": "b6-53",
+    "chapter": 6,
+    "kind": "mcq",
+    "prompt": "Trong các nhận định dưới đây, nhận định nào ĐÚNG về đối tượng điều chỉnh của Luật Dân sự?",
+    "options": [
+      "Luật Dân sự điều chỉnh các quan hệ nhân thân và quan hệ tài sản giữa các chủ thể bình đẳng với nhau về địa vị pháp lý.",
+      "Luật Dân sự chỉ điều chỉnh các quan hệ tài sản giữa các cá nhân, pháp nhân.",
+      "Luật Dân sự điều chỉnh quan hệ giữa các cá nhân với nhau liên quan đến quyền lợi tư.",
+      "Luật Dân sự điều chỉnh các quan hệ giữa Nhà nước và công dân liên quan đến quyền lợi công."
+    ],
+    "answer": 0,
+    "explanation": "Đối tượng điều chỉnh của Luật Dân sự là quan hệ nhân thân và quan hệ tài sản giữa các chủ thể bình đẳng về địa vị pháp lý."
+  },
+  {
+    "id": "b6-54",
+    "chapter": 6,
+    "kind": "mcq",
+    "scenario": true,
+    "prompt": "X nói thủ tục tố tụng giải quyết vụ án hình sự gồm khởi tố, điều tra, truy tố và xét xử. Y nói thủ tục tố tụng giải quyết vụ án hình sự gồm khởi tố, điều tra, truy tố, xét xử và thi hành án. Ai đúng?",
+    "options": [
+      "X đúng.",
+      "Y đúng."
+    ],
+    "answer": 1,
+    "explanation": "Luật Tố tụng Hình sự điều chỉnh trình tự, thủ tục từ khởi tố, điều tra, truy tố, xét xử đến thi hành án hình sự."
+  },
+  {
+    "id": "b6-55",
+    "chapter": 6,
+    "kind": "mcq",
+    "scenario": true,
+    "prompt": "Anh P điều khiển xe máy không đội mũ bảo hiểm và bị cảnh sát giao thông xử phạt hành chính. Anh P muốn khiếu nại nhưng chưa rõ: nếu khiếu nại lần đầu không được giải quyết theo mong muốn thì có thể tiếp tục khiếu nại hay khởi kiện không? Nhận định nào sau đây đúng?",
+    "options": [
+      "Trường hợp cá nhân, cơ quan, tổ chức lựa chọn khiếu nại tại cơ quan hành chính thì khi hết thời hạn giải quyết theo luật mà khiếu nại không được giải quyết hoặc đã giải quyết nhưng họ không đồng ý với việc giải quyết khiếu nại lần đầu (hoặc lần hai) thì họ vẫn có quyền khởi kiện vụ án hành chính tại Tòa án.",
+      "Trường hợp cá nhân, cơ quan, tổ chức lựa chọn khiếu nại tại cơ quan hành chính thì khi hết thời hạn giải quyết theo luật mà khiếu nại không được giải quyết hoặc đã giải quyết nhưng họ không đồng ý với việc giải quyết khiếu nại lần đầu (hoặc lần hai) thì họ không có quyền khởi kiện vụ án hành chính tại Tòa án."
+    ],
+    "answer": 0,
+    "explanation": "Theo Luật Tố tụng Hành chính, sau khi khiếu nại không được giải quyết hoặc không đồng ý với kết quả giải quyết khiếu nại, người khiếu nại vẫn có quyền khởi kiện vụ án hành chính tại Tòa án nếu còn thời hiệu."
+  },
+  {
+    "id": "b6-56",
+    "chapter": 6,
+    "kind": "mcq",
+    "prompt": "A nói lỗi là dấu hiệu bắt buộc của mọi tội phạm. B nói có những trường hợp là tội phạm không nhất thiết phải có lỗi. Ai đúng?",
+    "options": [
+      "A đúng.",
+      "B đúng."
+    ],
+    "answer": 0,
+    "explanation": "Tội phạm là hành vi nguy hiểm cho xã hội được quy định trong BLHS, do người có năng lực trách nhiệm hình sự thực hiện một cách cố ý hoặc vô ý; lỗi là dấu hiệu bắt buộc của tội phạm."
+  },
+  {
+    "id": "b6-57",
+    "chapter": 6,
+    "kind": "mcq",
+    "scenario": true,
+    "prompt": "N nói tù chung thân không áp dụng đối với người dưới 18 tuổi phạm tội. M nói tù chung thân không áp dụng đối với người dưới 16 tuổi. Ai đúng?",
+    "options": [
+      "M đúng.",
+      "N đúng."
+    ],
+    "answer": 1,
+    "explanation": "Điều 101 BLHS 2015: tù chung thân không áp dụng đối với người dưới 18 tuổi phạm tội."
+  },
+  {
+    "id": "b6-58",
+    "chapter": 6,
+    "kind": "mcq",
+    "scenario": true,
+    "prompt": "X nói người bị buộc tội được coi là không có tội cho đến khi được chứng minh theo trình tự, thủ tục do BLTTHS quy định và có bản án kết tội của Tòa án đã có hiệu lực pháp luật. M nói người bị buộc tội được coi là có tội ngay sau khi thực hiện hành vi phạm tội bị bắt quả tang. Ai đúng?",
+    "options": [
+      "X đúng.",
+      "M đúng."
+    ],
+    "answer": 0,
+    "explanation": "Điều 13 BLTTHS 2015: người bị buộc tội được coi là không có tội cho đến khi được chứng minh theo trình tự, thủ tục luật định và có bản án kết tội của Tòa án đã có hiệu lực pháp luật."
+  },
+  {
+    "id": "b6-59",
+    "chapter": 6,
+    "kind": "mcq",
+    "prompt": "E nói tội phạm chỉ được quy định trong Bộ luật Hình sự. M nói trong án lệ nếu có quy định về tội phạm mới thì vẫn phải áp dụng án lệ đó. Ai đúng?",
+    "options": [
+      "E đúng.",
+      "M đúng."
+    ],
+    "answer": 0,
+    "explanation": "Chỉ Bộ luật Hình sự mới được quy định tội phạm; không được áp dụng án lệ hoặc tập quán để truy cứu trách nhiệm hình sự đối với hành vi chưa được BLHS quy định là tội phạm."
+  },
+  {
+    "id": "b6-60",
+    "chapter": 6,
+    "kind": "mcq",
+    "prompt": "Trong các nhận định dưới đây, nhận định nào SAI?",
+    "options": [
+      "Người nước ngoài cư trú ở Việt Nam được bảo hộ tính mạng, tài sản và các quyền, lợi ích chính đáng theo pháp luật Việt Nam.",
+      "Người nước ngoài cư trú ở Việt Nam không phải nộp thuế.",
+      "Người nước ngoài cư trú ở Việt Nam phải tuân theo Hiến pháp và pháp luật Việt Nam.",
+      "Người nước ngoài cư trú ở Việt Nam phải nộp thuế theo quy định."
+    ],
+    "answer": 1,
+    "explanation": "Người nước ngoài cư trú ở Việt Nam phải tuân theo Hiến pháp, pháp luật Việt Nam và có nghĩa vụ nộp thuế theo quy định; nhận định “không phải nộp thuế” là sai."
+  },
+  {
+    "id": "b6-61",
+    "chapter": 6,
+    "kind": "mcq",
+    "prompt": "Nhận định nào sau đây ĐÚNG về quyền khởi kiện vụ án hành chính?",
+    "options": [
+      "Cá nhân, cơ quan, tổ chức nếu không đồng ý với quyết định hành chính, hành vi hành chính thì có quyền khởi kiện vụ án hành chính ra Tòa án, bắt buộc phải khiếu nại đến cơ quan có thẩm quyền giải quyết khiếu nại lần đầu rồi mới có quyền khởi kiện ra Tòa án.",
+      "Cá nhân, cơ quan, tổ chức nếu không đồng ý với quyết định hành chính, hành vi hành chính thì có quyền khởi kiện vụ án hành chính ra Tòa án, không bắt buộc phải khiếu nại đến cơ quan có thẩm quyền giải quyết khiếu nại lần đầu rồi mới có quyền khởi kiện ra Tòa án."
+    ],
+    "answer": 1,
+    "explanation": "Luật Tố tụng Hành chính cho phép cá nhân, cơ quan, tổ chức khởi kiện vụ án hành chính tại Tòa án mà không bắt buộc phải qua thủ tục khiếu nại hành chính trước."
+  },
+  {
+    "id": "b6-62",
+    "chapter": 6,
+    "kind": "mcq",
+    "prompt": "Nhận định nào sau đây ĐÚNG về nguồn của Luật Hành chính?",
+    "options": [
+      "Hiến pháp không phải là nguồn của Luật Hành chính.",
+      "Quyết định xử phạt vi phạm hành chính là nguồn của Luật Hành chính.",
+      "Các điều ước quốc tế không phải là nguồn của Luật Hành chính.",
+      "Hiến pháp là nguồn của Luật Hành chính."
+    ],
+    "answer": 3,
+    "explanation": "Hiến pháp là nguồn cơ bản, quan trọng của Luật Hành chính; quyết định xử phạt vi phạm hành chính là văn bản áp dụng pháp luật, không phải nguồn pháp luật."
+  },
+  {
+    "id": "b6-63",
+    "chapter": 6,
+    "kind": "mcq",
+    "scenario": true,
+    "prompt": "T nói cải tạo không giam giữ được áp dụng từ 6 tháng đến 3 năm. M nói cải tạo không giam giữ được áp dụng từ 3 tháng đến 6 tháng. Ai đúng?",
+    "options": [
+      "M đúng.",
+      "T đúng."
+    ],
+    "answer": 1,
+    "explanation": "Điều 36 BLHS 2015: cải tạo không giam giữ được áp dụng từ 06 tháng đến 03 năm."
+  },
+  {
+    "id": "b6-64",
+    "chapter": 6,
+    "kind": "mcq",
+    "scenario": true,
+    "prompt": "Ông A chết để lại di sản là ngôi nhà 3 tầng trên diện tích 200 m². B là con trai trưởng đang quản lý nhà, không muốn chia cho C và D. Sau nhiều lần họp gia đình không thành, C và D khởi kiện B yêu cầu chia di sản thừa kế. Tòa án thụ lý và tiến hành hòa giải; tại đây B, C, D thỏa thuận được với nhau. Tòa án nên làm gì?",
+    "options": [
+      "Tòa án không đưa vụ án ra xét xử mà ra quyết định công nhận sự thỏa thuận của các đương sự, vì họ có quyền tự định đoạt đối với quyền, lợi ích của mình.",
+      "Tòa án vẫn phải đưa vụ án ra xét xử vì các giai đoạn tố tụng dân sự bao gồm cả giai đoạn xét xử tại phiên tòa sơ thẩm.",
+      "Tòa án không phải đưa vụ án ra xét xử vì đây là việc dân sự chứ không phải vụ án dân sự.",
+      "Tòa án vẫn phải đưa vụ án ra xét xử vì một khi đã khởi kiện thì các bên không thể thỏa thuận với nhau được nữa."
+    ],
+    "answer": 0,
+    "explanation": "Trong tố tụng dân sự, các đương sự có quyền tự định đoạt; nếu hòa giải thành, Tòa án ra quyết định công nhận sự thỏa thuận của các đương sự mà không mở phiên tòa xét xử."
+  },
+  {
+    "id": "b6-65",
+    "chapter": 6,
+    "kind": "mcq",
+    "scenario": true,
+    "prompt": "M nói người bị buộc tội có quyền nhưng không buộc phải chứng minh là mình vô tội. N nói người bị buộc tội có nghĩa vụ phải chứng minh là mình vô tội. Ai đúng?",
+    "options": [
+      "M đúng.",
+      "N đúng."
+    ],
+    "answer": 0,
+    "explanation": "Nguyên tắc suy đoán vô tội: người bị buộc tội không có nghĩa vụ chứng minh mình vô tội; trách nhiệm chứng minh tội phạm thuộc cơ quan tiến hành tố tụng."
+  },
+  {
+    "id": "b6-66",
+    "chapter": 6,
+    "kind": "mcq",
+    "prompt": "M nói phạt tiền vừa là hình phạt chính vừa là hình phạt bổ sung. X nói phạt tiền chỉ là hình phạt chính. Ai đúng?",
+    "options": [
+      "M đúng.",
+      "X đúng."
+    ],
+    "answer": 0,
+    "explanation": "Điều 32 BLHS 2015: phạt tiền được áp dụng là hình phạt chính đối với một số tội phạm và là hình phạt bổ sung đối với một số tội phạm khác."
+  },
+  {
+    "id": "b6-67",
+    "chapter": 6,
+    "kind": "mcq",
+    "scenario": true,
+    "prompt": "A cho B vay 200 triệu đồng, đến hạn B không trả. Dù A đã đòi nhiều lần, B vẫn xin khất nợ do khó khăn. A bực mình làm đơn tố cáo B gửi cơ quan công an về tội lạm dụng tín nhiệm chiếm đoạt tài sản, yêu cầu xử lý hình sự. Nhận định nào sau đây đúng?",
+    "options": [
+      "A làm đơn tố cáo là sai vì Viện kiểm sát nhân dân mới có thẩm quyền giải quyết vụ việc này.",
+      "A làm đơn tố cáo là đúng vì hành vi của B thỏa mãn dấu hiệu của tội lạm dụng tín nhiệm chiếm đoạt tài sản.",
+      "A làm đơn tố cáo là sai vì quan hệ vay nợ giữa A và B là quan hệ dân sự, thuộc đối tượng điều chỉnh của Luật Dân sự và hành vi của B chưa thỏa mãn dấu hiệu của tội lạm dụng tín nhiệm chiếm đoạt tài sản.",
+      "A làm đơn tố cáo là sai vì quan hệ vay nợ giữa A và B là quan hệ pháp luật hành chính, A phải yêu cầu Ủy ban nhân dân giải quyết."
+    ],
+    "answer": 2,
+    "explanation": "Quan hệ vay nợ là quan hệ dân sự; việc chậm trả nợ do khó khăn chưa đủ dấu hiệu cấu thành tội lạm dụng tín nhiệm chiếm đoạt tài sản, nên A cần khởi kiện dân sự để đòi nợ."
+  },
+  {
+    "id": "b6-68",
+    "chapter": 6,
+    "kind": "mcq",
+    "prompt": "Nhận định nào sau đây ĐÚNG về phương pháp điều chỉnh của Luật Tố tụng Dân sự?",
+    "options": [
+      "Phương pháp mệnh lệnh kết hợp với phương pháp phối hợp – chế ước.",
+      "Phương pháp mệnh lệnh kết hợp với phương pháp trao quyền.",
+      "Phương pháp mệnh lệnh kết hợp với phương pháp cấm đoán.",
+      "Phương pháp mệnh lệnh kết hợp với phương pháp tôn trọng quyền tự định đoạt của các đương sự."
+    ],
+    "answer": 3,
+    "explanation": "Luật Tố tụng Dân sự kết hợp tính mệnh lệnh của Tòa án với việc tôn trọng quyền tự định đoạt của các đương sự."
+  },
+  {
+    "id": "b6-69",
+    "chapter": 6,
+    "kind": "mcq",
+    "prompt": "Nhận định nào sau đây ĐÚNG NHẤT về phương pháp điều chỉnh của Luật Dân sự?",
+    "options": [
+      "Phương pháp tự định đoạt, tự do ý chí, tự chịu trách nhiệm; các chủ thể được làm tất cả những gì pháp luật không cấm.",
+      "Phương pháp thỏa thuận kết hợp với phương pháp mệnh lệnh.",
+      "Phương pháp thỏa thuận kết hợp với cấm đoán.",
+      "Phương pháp thỏa thuận kết hợp với trao quyền."
+    ],
+    "answer": 0,
+    "explanation": "Luật Dân sự điều chỉnh quan hệ giữa các chủ thể bình đẳng, tự do ý chí, tự định đoạt và tự chịu trách nhiệm về hành vi của mình."
+  },
+  {
+    "id": "b6-70",
+    "chapter": 6,
+    "kind": "mcq",
+    "prompt": "X nói tù có thời hạn với người phạm tội có mức tối thiểu là 3 tháng và tối đa là 20 năm. Y nói tù có thời hạn có mức tối thiểu là 6 tháng và tối đa là 30 năm. Ai đúng?",
+    "options": [
+      "X đúng.",
+      "Y đúng."
+    ],
+    "answer": 0,
+    "explanation": "Điều 50 BLHS 2015: tù có thời hạn áp dụng đối với người từ đủ 16 tuổi trở lên là từ 03 tháng đến 20 năm; với người dưới 18 tuổi mức tối đa ngắn hơn."
+  },
+  {
+    "id": "b6-71",
+    "chapter": 6,
+    "kind": "mcq",
+    "prompt": "C nói tội phạm phải là hành vi nguy hiểm cho xã hội; ý nghĩ, tư tưởng chưa biểu lộ ra bằng hành vi thì không phải là tội phạm. D phản đối nói rằng trường hợp không hành động thì không phải là hành vi (như trốn thuế, không cứu người trong trường hợp người đó nguy hiểm đến tính mạng) nhưng vẫn là tội phạm. Ai đúng?",
+    "options": [
+      "C đúng.",
+      "D đúng."
+    ],
+    "answer": 0,
+    "explanation": "Tội phạm phải là hành vi nguy hiểm cho xã hội; không hành động (như trốn thuế, không cứu giúp người…) cũng là hành vi phạm tội, nên C đúng, D hiểu sai khái niệm hành vi."
+  },
+  {
+    "id": "b6-72",
+    "chapter": 6,
+    "kind": "mcq",
+    "scenario": true,
+    "prompt": "A mới chuyển đến một biệt thự mới, thường xuyên mời bạn bè đến tiệc tùng, hát hò, nhảy múa suốt đêm rất ầm ĩ. Hàng xóm bất bình, phản ánh với tổ trưởng và đề nghị A chấm dứt, nhưng A vẫn mặc kệ. Nhận định nào sau đây đúng?",
+    "options": [
+      "Đề nghị của hàng xóm là đúng vì hàng xóm cũng có quyền sử dụng nhất định đối với căn biệt thự của A.",
+      "Đề nghị của hàng xóm là đúng vì dù A có quyền sở hữu căn biệt thự, chủ sở hữu không được gây thiệt hại hoặc làm ảnh hưởng đến quyền, lợi ích hợp pháp của người khác.",
+      "Đề nghị của hàng xóm là sai vì hàng xóm không có quyền can thiệp vào đời sống riêng tư của A.",
+      "Đề nghị của hàng xóm là sai vì A có toàn quyền sở hữu căn biệt thự và có thể làm bất kỳ điều gì mình muốn."
+    ],
+    "answer": 1,
+    "explanation": "Chủ sở hữu có quyền chiếm hữu, sử dụng, định đoạt tài sản nhưng không được gây thiệt hại hoặc làm ảnh hưởng đến quyền, lợi ích hợp pháp của chủ thể khác."
+  },
+  {
+    "id": "b6-73",
+    "chapter": 6,
+    "kind": "mcq",
+    "prompt": "Trong các nhận định dưới đây, nhận định nào SAI về cải cách thủ tục hành chính?",
+    "options": [
+      "Cải cách thủ tục hành chính mang lại lợi ích cho doanh nghiệp thuộc mọi loại hình sở hữu.",
+      "Cải cách thủ tục hành chính mang lại lợi ích kinh tế và lợi ích tinh thần cho các cá nhân, tổ chức.",
+      "Cải cách thủ tục hành chính mang lại lợi ích tinh thần cho các cá nhân, tổ chức.",
+      "Cải cách thủ tục hành chính chỉ mang lại lợi ích cho cá nhân, tổ chức mà không có ích cho nhà nước, xã hội."
+    ],
+    "answer": 3,
+    "explanation": "Cải cách thủ tục hành chính mang lại lợi ích cho cá nhân, tổ chức, doanh nghiệp và cả nhà nước, xã hội; nhận định cho rằng chỉ có lợi cho cá nhân, tổ chức là sai."
   }
 ]

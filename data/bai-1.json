@@ -361,5 +361,75 @@
     ],
     "answer": 2,
     "explanation": "Người dân trực tiếp bàn, biểu quyết là dân chủ trực tiếp; bầu đại biểu HĐND để thay mặt mình quyết định là dân chủ đại diện. Hiến pháp 2013 ghi nhận cả hai hình thức."
+  },
+  {
+    "id": "b1-26",
+    "chapter": 1,
+    "kind": "mcq",
+    "prompt": "Theo Hiến pháp năm 2013, quyền lực nhà nước thuộc về ai?",
+    "options": [
+      "Nhân dân.",
+      "Quốc hội.",
+      "Chính phủ.",
+      "Đảng Cộng sản Việt Nam."
+    ],
+    "answer": 0,
+    "explanation": "Điều 2 Hiến pháp 2013: Nhà nước pháp quyền xã hội chủ nghĩa của Nhân dân, do Nhân dân, vì Nhân dân; tất cả quyền lực nhà nước thuộc về Nhân dân."
+  },
+  {
+    "id": "b1-27",
+    "chapter": 1,
+    "kind": "mcq",
+    "prompt": "Nguyên tắc quyền lực nhà nước thuộc về nhân dân được thể hiện qua hình thức nào?",
+    "options": [
+      "Quyền kiểm soát của Chính phủ.",
+      "Dân chủ trực tiếp và dân chủ đại diện.",
+      "Sự lãnh đạo của Đảng Cộng sản Việt Nam.",
+      "Hệ thống tư pháp độc lập."
+    ],
+    "answer": 1,
+    "explanation": "Nhân dân thực hiện quyền lực nhà nước bằng dân chủ trực tiếp (bàn, biểu quyết, trưng cầu ý dân…) và dân chủ đại diện (qua Quốc hội, Hội đồng nhân dân…)."
+  },
+  {
+    "id": "b1-28",
+    "chapter": 1,
+    "kind": "mcq",
+    "prompt": "Trong các nhận định dưới đây, nhận định nào SAI về tổ chức quyền lực trong nhà nước pháp quyền?",
+    "options": [
+      "Quyền lực nhà nước được phân chia thành lập pháp, hành pháp, tư pháp; các nhánh quyền lực độc lập với nhau về phạm vi thẩm quyền, chức năng, nhiệm vụ và phương thức hoạt động.",
+      "Quyền lực nhà nước được phân chia thành lập pháp, hành pháp, tư pháp; các nhánh quyền lực độc lập nhưng có sự phối hợp, hỗ trợ lẫn nhau.",
+      "Các nhánh quyền lực có sự kiểm soát và đối trọng lẫn nhau.",
+      "Quyền lực nhà nước được phân chia thành lập pháp, hành pháp, tư pháp và các nhánh quyền lực hoàn toàn độc lập, không có mối quan hệ với nhau."
+    ],
+    "answer": 3,
+    "explanation": "Trong nhà nước pháp quyền, các nhánh quyền lực vừa độc lập về phạm vi, chức năng vừa phối hợp, kiểm soát và đối trọng lẫn nhau; không thể “hoàn toàn độc lập, không có quan hệ”."
+  },
+  {
+    "id": "b1-29",
+    "chapter": 1,
+    "kind": "mcq",
+    "prompt": "Trong các nhận định dưới đây, nhận định nào SAI về quyền tư pháp?",
+    "options": [
+      "Quyền tư pháp là quyền xét xử của Tòa án và các cơ quan nhà nước khác.",
+      "Nhiệm vụ của quyền tư pháp là bảo đảm áp dụng pháp luật đúng đắn, bảo vệ quyền, lợi ích của con người, bảo đảm công lý.",
+      "Độc lập tư pháp là một trong các điều kiện cần có của nhà nước pháp quyền.",
+      "Quyền tư pháp là quyền xét xử với chủ thể duy nhất là các Tòa án."
+    ],
+    "answer": 0,
+    "explanation": "Quyền tư pháp ở Việt Nam do Tòa án — chủ thể xét xử duy nhất — thực hiện; các cơ quan nhà nước khác không thực hiện quyền xét xử."
+  },
+  {
+    "id": "b1-30",
+    "chapter": 1,
+    "kind": "mcq",
+    "prompt": "Trong các nhận định dưới đây, nhận định nào ĐÚNG về nhà nước pháp quyền?",
+    "options": [
+      "Nhà nước pháp quyền là một kiểu nhà nước trong lịch sử, xuất hiện sau các kiểu nhà nước chủ nô, phong kiến, tư sản, xã hội chủ nghĩa.",
+      "Nhà nước pháp quyền là một kiểu nhà nước trong lịch sử, thể hiện bản chất, vai trò và điều kiện phát sinh, phát triển của nhà nước trong một hình thái kinh tế – xã hội nhất định.",
+      "Nhà nước pháp quyền là phương thức tổ chức quyền lực nhà nước tiến bộ mà bất kì nhà nước nào, thể chế chính trị nào muốn đạt đến trình độ văn minh đều phải hướng tới.",
+      "Nhà nước pháp quyền là phương thức tổ chức quyền lực nhà nước chỉ xuất hiện ở các quốc gia phương Tây."
+    ],
+    "answer": 2,
+    "explanation": "Nhà nước pháp quyền không phải là một kiểu nhà nước mà là phương thức tổ chức quyền lực nhà nước tiến bộ, gắn với thượng tôn pháp luật và bảo vệ quyền con người."
   }
 ]

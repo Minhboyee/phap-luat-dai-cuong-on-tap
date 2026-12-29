@@ -552,6 +552,76 @@ window.QUIZ_DATA = {
       "explanation": "Người dân trực tiếp bàn, biểu quyết là dân chủ trực tiếp; bầu đại biểu HĐND để thay mặt mình quyết định là dân chủ đại diện. Hiến pháp 2013 ghi nhận cả hai hình thức."
     },
     {
+      "id": "b1-26",
+      "chapter": 1,
+      "kind": "mcq",
+      "prompt": "Theo Hiến pháp năm 2013, quyền lực nhà nước thuộc về ai?",
+      "options": [
+        "Nhân dân.",
+        "Quốc hội.",
+        "Chính phủ.",
+        "Đảng Cộng sản Việt Nam."
+      ],
+      "answer": 0,
+      "explanation": "Điều 2 Hiến pháp 2013: Nhà nước pháp quyền xã hội chủ nghĩa của Nhân dân, do Nhân dân, vì Nhân dân; tất cả quyền lực nhà nước thuộc về Nhân dân."
+    },
+    {
+      "id": "b1-27",
+      "chapter": 1,
+      "kind": "mcq",
+      "prompt": "Nguyên tắc quyền lực nhà nước thuộc về nhân dân được thể hiện qua hình thức nào?",
+      "options": [
+        "Quyền kiểm soát của Chính phủ.",
+        "Dân chủ trực tiếp và dân chủ đại diện.",
+        "Sự lãnh đạo của Đảng Cộng sản Việt Nam.",
+        "Hệ thống tư pháp độc lập."
+      ],
+      "answer": 1,
+      "explanation": "Nhân dân thực hiện quyền lực nhà nước bằng dân chủ trực tiếp (bàn, biểu quyết, trưng cầu ý dân…) và dân chủ đại diện (qua Quốc hội, Hội đồng nhân dân…)."
+    },
+    {
+      "id": "b1-28",
+      "chapter": 1,
+      "kind": "mcq",
+      "prompt": "Trong các nhận định dưới đây, nhận định nào SAI về tổ chức quyền lực trong nhà nước pháp quyền?",
+      "options": [
+        "Quyền lực nhà nước được phân chia thành lập pháp, hành pháp, tư pháp; các nhánh quyền lực độc lập với nhau về phạm vi thẩm quyền, chức năng, nhiệm vụ và phương thức hoạt động.",
+        "Quyền lực nhà nước được phân chia thành lập pháp, hành pháp, tư pháp; các nhánh quyền lực độc lập nhưng có sự phối hợp, hỗ trợ lẫn nhau.",
+        "Các nhánh quyền lực có sự kiểm soát và đối trọng lẫn nhau.",
+        "Quyền lực nhà nước được phân chia thành lập pháp, hành pháp, tư pháp và các nhánh quyền lực hoàn toàn độc lập, không có mối quan hệ với nhau."
+      ],
+      "answer": 3,
+      "explanation": "Trong nhà nước pháp quyền, các nhánh quyền lực vừa độc lập về phạm vi, chức năng vừa phối hợp, kiểm soát và đối trọng lẫn nhau; không thể “hoàn toàn độc lập, không có quan hệ”."
+    },
+    {
+      "id": "b1-29",
+      "chapter": 1,
+      "kind": "mcq",
+      "prompt": "Trong các nhận định dưới đây, nhận định nào SAI về quyền tư pháp?",
+      "options": [
+        "Quyền tư pháp là quyền xét xử của Tòa án và các cơ quan nhà nước khác.",
+        "Nhiệm vụ của quyền tư pháp là bảo đảm áp dụng pháp luật đúng đắn, bảo vệ quyền, lợi ích của con người, bảo đảm công lý.",
+        "Độc lập tư pháp là một trong các điều kiện cần có của nhà nước pháp quyền.",
+        "Quyền tư pháp là quyền xét xử với chủ thể duy nhất là các Tòa án."
+      ],
+      "answer": 0,
+      "explanation": "Quyền tư pháp ở Việt Nam do Tòa án — chủ thể xét xử duy nhất — thực hiện; các cơ quan nhà nước khác không thực hiện quyền xét xử."
+    },
+    {
+      "id": "b1-30",
+      "chapter": 1,
+      "kind": "mcq",
+      "prompt": "Trong các nhận định dưới đây, nhận định nào ĐÚNG về nhà nước pháp quyền?",
+      "options": [
+        "Nhà nước pháp quyền là một kiểu nhà nước trong lịch sử, xuất hiện sau các kiểu nhà nước chủ nô, phong kiến, tư sản, xã hội chủ nghĩa.",
+        "Nhà nước pháp quyền là một kiểu nhà nước trong lịch sử, thể hiện bản chất, vai trò và điều kiện phát sinh, phát triển của nhà nước trong một hình thái kinh tế – xã hội nhất định.",
+        "Nhà nước pháp quyền là phương thức tổ chức quyền lực nhà nước tiến bộ mà bất kì nhà nước nào, thể chế chính trị nào muốn đạt đến trình độ văn minh đều phải hướng tới.",
+        "Nhà nước pháp quyền là phương thức tổ chức quyền lực nhà nước chỉ xuất hiện ở các quốc gia phương Tây."
+      ],
+      "answer": 2,
+      "explanation": "Nhà nước pháp quyền không phải là một kiểu nhà nước mà là phương thức tổ chức quyền lực nhà nước tiến bộ, gắn với thượng tôn pháp luật và bảo vệ quyền con người."
+    },
+    {
       "id": "b2-01",
       "chapter": 2,
       "kind": "mcq",
@@ -1020,6 +1090,286 @@ window.QUIZ_DATA = {
       ],
       "answer": 1,
       "explanation": "Khoản 4 Điều 74 Hiến pháp 2013 quy định Ủy ban Thường vụ Quốc hội ban hành pháp lệnh về những vấn đề được Quốc hội giao."
+    },
+    {
+      "id": "b2-34",
+      "chapter": 2,
+      "kind": "mcq",
+      "prompt": "Chức năng cơ bản của nhà nước không bao gồm:",
+      "options": [
+        "Chức năng du lịch.",
+        "Chức năng xã hội.",
+        "Chức năng kinh tế.",
+        "Chức năng giáo dục."
+      ],
+      "answer": 0,
+      "explanation": "Chức năng nhà nước là những phương diện hoạt động chủ yếu, cơ bản (đối nội, đối ngoại; kinh tế, chính trị, xã hội, giáo dục…); “chức năng du lịch” không phải là chức năng cơ bản của nhà nước."
+    },
+    {
+      "id": "b2-35",
+      "chapter": 2,
+      "kind": "mcq",
+      "prompt": "Chính phủ thực hiện quyền gì?",
+      "options": [
+        "Quyền hành pháp.",
+        "Quyền kiểm sát.",
+        "Quyền lập pháp.",
+        "Quyền tư pháp."
+      ],
+      "answer": 0,
+      "explanation": "Chính phủ là cơ quan hành chính nhà nước cao nhất, thực hiện quyền hành pháp."
+    },
+    {
+      "id": "b2-36",
+      "chapter": 2,
+      "kind": "mcq",
+      "prompt": "Chức năng của Quốc hội không bao gồm:",
+      "options": [
+        "Quyết định các vấn đề quan trọng của đất nước.",
+        "Thực hiện quyền lập pháp.",
+        "Thực hiện quyền hành pháp.",
+        "Giám sát tối cao đối với hoạt động của Nhà nước."
+      ],
+      "answer": 2,
+      "explanation": "Quốc hội thực hiện quyền lập hiến, lập pháp, giám sát tối cao và quyết định các vấn đề quan trọng; quyền hành pháp thuộc Chính phủ."
+    },
+    {
+      "id": "b2-37",
+      "chapter": 2,
+      "kind": "mcq",
+      "prompt": "Nguyên tắc tổ chức và hoạt động của bộ máy nhà nước không bao gồm:",
+      "options": [
+        "Quyền lực nhà nước là thống nhất.",
+        "Bảo đảm sự lãnh đạo của Đảng Cộng sản Việt Nam.",
+        "Quyền lực nhà nước thuộc về nhân dân.",
+        "Phân công quyền lực tối đa."
+      ],
+      "answer": 3,
+      "explanation": "Bộ máy nhà nước tổ chức theo nguyên tắc quyền lực nhà nước là thống nhất, có phân công, phối hợp, kiểm soát; không có nguyên tắc “phân công quyền lực tối đa”."
+    },
+    {
+      "id": "b2-38",
+      "chapter": 2,
+      "kind": "mcq",
+      "prompt": "Chủ tịch nước thực hiện vai trò gì?",
+      "options": [
+        "Người đứng đầu Chính phủ.",
+        "Người đứng đầu Nhà nước.",
+        "Người đứng đầu Quốc hội.",
+        "Người đứng đầu Tòa án."
+      ],
+      "answer": 1,
+      "explanation": "Chủ tịch nước là người đứng đầu Nhà nước, thay mặt Nhà nước về đối nội và đối ngoại."
+    },
+    {
+      "id": "b2-39",
+      "chapter": 2,
+      "kind": "mcq",
+      "prompt": "Khái niệm bộ máy nhà nước là gì?",
+      "options": [
+        "Tổ chức xã hội dân sự.",
+        "Hệ thống các cơ quan nhà nước từ trung ương đến địa phương.",
+        "Hệ thống doanh nghiệp nhà nước.",
+        "Tổ chức chính trị."
+      ],
+      "answer": 1,
+      "explanation": "Bộ máy nhà nước là hệ thống các cơ quan nhà nước từ trung ương đến địa phương, được tổ chức và hoạt động theo nguyên tắc pháp luật quy định."
+    },
+    {
+      "id": "b2-40",
+      "chapter": 2,
+      "kind": "mcq",
+      "prompt": "Cơ quan nào là chủ thể thực hiện quyền tư pháp?",
+      "options": [
+        "Viện kiểm sát nhân dân tối cao.",
+        "Quốc hội.",
+        "Chính phủ.",
+        "Tòa án."
+      ],
+      "answer": 3,
+      "explanation": "Tòa án là cơ quan thực hiện quyền tư pháp, xét xử các vụ án theo quy định của pháp luật."
+    },
+    {
+      "id": "b2-41",
+      "chapter": 2,
+      "kind": "mcq",
+      "prompt": "Quốc hội thực hiện chức năng nào dưới đây?",
+      "options": [
+        "Quyền tư pháp.",
+        "Quyền lập hiến và lập pháp.",
+        "Quyền kiểm sát.",
+        "Quyền hành pháp."
+      ],
+      "answer": 1,
+      "explanation": "Quốc hội là cơ quan quyền lực nhà nước cao nhất, thực hiện quyền lập hiến, lập pháp, quyết định các vấn đề quan trọng và giám sát tối cao."
+    },
+    {
+      "id": "b2-42",
+      "chapter": 2,
+      "kind": "mcq",
+      "prompt": "Nhận định nào dưới đây ĐÚNG?",
+      "options": [
+        "Tập đoàn Điện lực Việt Nam là cơ quan hành chính nhà nước.",
+        "Tòa án nhân dân là cơ quan hành chính nhà nước.",
+        "Quốc hội là cơ quan hành chính nhà nước.",
+        "Chính phủ là cơ quan hành chính nhà nước."
+      ],
+      "answer": 3,
+      "explanation": "Chính phủ là cơ quan hành chính nhà nước cao nhất; Tòa án là cơ quan xét xử, Quốc hội là cơ quan quyền lực, Tập đoàn Điện lực là doanh nghiệp."
+    },
+    {
+      "id": "b2-43",
+      "chapter": 2,
+      "kind": "mcq",
+      "prompt": "Đặc điểm nào dưới đây KHÔNG phải đặc điểm của nhà nước đơn nhất?",
+      "options": [
+        "Có một bộ máy nhà nước thống nhất từ trung ương đến địa phương.",
+        "Các đơn vị hành chính – lãnh thổ hợp thành không có chủ quyền riêng.",
+        "Công dân có một quốc tịch.",
+        "Có hai hệ thống pháp luật."
+      ],
+      "answer": 3,
+      "explanation": "Nhà nước đơn nhất có một hệ thống pháp luật thống nhất; “hai hệ thống pháp luật” là đặc điểm của nhà nước liên bang."
+    },
+    {
+      "id": "b2-44",
+      "chapter": 2,
+      "kind": "mcq",
+      "prompt": "Lĩnh vực nào dưới đây KHÔNG thuộc chức năng xã hội của nhà nước?",
+      "options": [
+        "Môi trường.",
+        "Y tế.",
+        "Khoa học công nghệ.",
+        "Mua bán vũ khí."
+      ],
+      "answer": 3,
+      "explanation": "Chức năng xã hội hướng tới bảo đảm phúc lợi, y tế, giáo dục, môi trường, khoa học – công nghệ…; mua bán vũ khí không phải là lĩnh vực của chức năng xã hội."
+    },
+    {
+      "id": "b2-45",
+      "chapter": 2,
+      "kind": "mcq",
+      "prompt": "Nhà nước nào dưới đây KHÔNG theo chính thể cộng hòa?",
+      "options": [
+        "Nga.",
+        "Campuchia.",
+        "Pháp.",
+        "Đức."
+      ],
+      "answer": 1,
+      "explanation": "Campuchia là nhà nước quân chủ lập hiến; Nga, Pháp, Đức đều theo chính thể cộng hòa."
+    },
+    {
+      "id": "b2-46",
+      "chapter": 2,
+      "kind": "mcq",
+      "prompt": "Nội dung nào sau đây KHÔNG đúng với chế độ Cộng hòa Tổng thống?",
+      "options": [
+        "Tổng thống là người đứng đầu nhánh hành pháp, không phải là nguyên thủ quốc gia.",
+        "Tổng thống không phải chịu trách nhiệm trước Nghị viện.",
+        "Nghị viện và Tổng thống đều do dân bầu.",
+        "Tổng thống có quyền phủ quyết các dự luật mà Nghị viện đã thông qua."
+      ],
+      "answer": 0,
+      "explanation": "Trong cộng hòa tổng thống, Tổng thống vừa là nguyên thủ quốc gia vừa là người đứng đầu nhánh hành pháp."
+    },
+    {
+      "id": "b2-47",
+      "chapter": 2,
+      "kind": "mcq",
+      "prompt": "Nhà nước nào dưới đây KHÔNG phải nhà nước liên bang?",
+      "options": [
+        "Đức.",
+        "Pháp.",
+        "Nga.",
+        "Ấn Độ."
+      ],
+      "answer": 1,
+      "explanation": "Pháp là nhà nước đơn nhất; Đức, Nga, Ấn Độ là nhà nước liên bang."
+    },
+    {
+      "id": "b2-48",
+      "chapter": 2,
+      "kind": "mcq",
+      "prompt": "Phương pháp nào dưới đây KHÔNG phải là phương pháp thực hiện chức năng nhà nước?",
+      "options": [
+        "Giáo dục, thuyết phục.",
+        "Tra tấn.",
+        "Khen thưởng.",
+        "Cưỡng chế."
+      ],
+      "answer": 1,
+      "explanation": "Nhà nước thực hiện chức năng bằng các phương pháp cưỡng chế, giáo dục, thuyết phục, khen thưởng…; tra tấn là hành vi vi phạm pháp luật, không phải phương pháp hợp pháp."
+    },
+    {
+      "id": "b2-49",
+      "chapter": 2,
+      "kind": "mcq",
+      "prompt": "Nội dung nào dưới đây KHÔNG thuộc hình thức thực hiện chức năng nhà nước?",
+      "options": [
+        "Xây dựng pháp luật.",
+        "Tôn trọng pháp luật.",
+        "Thực thi pháp luật.",
+        "Bảo vệ pháp luật."
+      ],
+      "answer": 1,
+      "explanation": "Nhà nước thực hiện chức năng chủ yếu qua xây dựng pháp luật, thực thi pháp luật và bảo vệ pháp luật; “tôn trọng pháp luật” là nghĩa vụ, cách xử sự của mọi chủ thể, không phải hình thức thực hiện chức năng nhà nước."
+    },
+    {
+      "id": "b2-50",
+      "chapter": 2,
+      "kind": "mcq",
+      "prompt": "Nhà nước nào dưới đây KHÔNG theo chính thể Cộng hòa dân chủ xã hội chủ nghĩa?",
+      "options": [
+        "Nam Phi.",
+        "Lào.",
+        "Bắc Triều Tiên.",
+        "Trung Quốc."
+      ],
+      "answer": 0,
+      "explanation": "Lào, Bắc Triều Tiên, Trung Quốc theo chính thể Cộng hòa dân chủ nhân dân/xã hội chủ nghĩa; Nam Phi theo chính thể cộng hòa nghị viện."
+    },
+    {
+      "id": "b2-51",
+      "chapter": 2,
+      "kind": "mcq",
+      "prompt": "Nội dung nào sau đây KHÔNG đúng với chế độ Cộng hòa lưỡng tính?",
+      "options": [
+        "Tổng thống không thể giải tán Nghị viện.",
+        "Tổng thống do dân bầu, chỉ đứng đầu nhà nước chứ không đứng đầu chính phủ.",
+        "Nghị viện có thể bỏ phiếu không tín nhiệm Chính phủ, buộc Chính phủ giải tán.",
+        "Tổng thống có quyền bổ nhiệm Thủ tướng Chính phủ nhưng phải được Nghị viện phê chuẩn."
+      ],
+      "answer": 0,
+      "explanation": "Trong chế độ cộng hòa lưỡng tính (bán tổng thống), Tổng thống có quyền giải tán Nghị viện; nên nhận định “không thể giải tán Nghị viện” là không đúng."
+    },
+    {
+      "id": "b2-52",
+      "chapter": 2,
+      "kind": "mcq",
+      "prompt": "Nội dung nào sau đây KHÔNG đúng với chế độ Cộng hòa đại nghị?",
+      "options": [
+        "Người đứng đầu Chính phủ do dân bầu trực tiếp.",
+        "Nghị viện do dân bầu.",
+        "Nghị viện có thể bị giải tán.",
+        "Chính phủ chịu trách nhiệm trước Nghị viện."
+      ],
+      "answer": 0,
+      "explanation": "Trong cộng hòa đại nghị, Chính phủ do Nghị viện lập ra và chịu trách nhiệm trước Nghị viện; người đứng đầu Chính phủ không do dân bầu trực tiếp."
+    },
+    {
+      "id": "b2-53",
+      "chapter": 2,
+      "kind": "mcq",
+      "prompt": "Nhà nước nào dưới đây KHÔNG theo chính thể quân chủ lập hiến?",
+      "options": [
+        "Thái Lan.",
+        "Thụy Điển.",
+        "Hà Lan.",
+        "Ấn Độ."
+      ],
+      "answer": 3,
+      "explanation": "Ấn Độ theo chính thể cộng hòa nghị viện; Thái Lan, Thụy Điển, Hà Lan đều theo chính thể quân chủ lập hiến."
     },
     {
       "id": "b3-01",
@@ -1553,6 +1903,132 @@ window.QUIZ_DATA = {
       ],
       "answer": 1,
       "explanation": "Văn bản quy phạm pháp luật do cơ quan nhà nước có thẩm quyền ban hành theo trình tự, thủ tục luật định và có hiệu lực áp dụng chung. Điều lệ công ty là văn bản nội bộ do doanh nghiệp ban hành, có giá trị ràng buộc các thành viên nhưng không phải văn bản quy phạm pháp luật."
+    },
+    {
+      "id": "b3-37",
+      "chapter": 3,
+      "kind": "mcq",
+      "prompt": "Án lệ là gì?",
+      "options": [
+        "Là các văn bản của Quốc hội ban hành trong lĩnh vực xét xử.",
+        "Là sản phẩm của hoạt động hành chính, được cơ quan hành chính thừa nhận làm khuôn mẫu để áp dụng cho các trường hợp tương tự về sau.",
+        "Là sản phẩm của hoạt động xét xử, do Tòa án tạo lập trong quá trình giải quyết vụ việc cụ thể, được nhà nước thừa nhận làm khuôn mẫu để giải quyết những vụ việc tương tự về sau.",
+        "Là một loại văn bản quy phạm pháp luật do Tòa án ban hành."
+      ],
+      "answer": 2,
+      "explanation": "Án lệ hình thành từ hoạt động xét xử của Tòa án, được cơ quan nhà nước có thẩm quyền lựa chọn, công bố làm khuôn mẫu áp dụng cho vụ việc tương tự về sau."
+    },
+    {
+      "id": "b3-39",
+      "chapter": 3,
+      "kind": "mcq",
+      "prompt": "Chức năng điều chỉnh của pháp luật có nghĩa là:",
+      "options": [
+        "Pháp luật đưa ra các chế tài để xử lý những hành vi vi phạm.",
+        "Pháp luật điều chỉnh hành vi của các cá nhân, tổ chức trong xã hội theo những chuẩn mực mà pháp luật quy định trước.",
+        "Pháp luật đưa ra những chuẩn mực để người dân, cộng đồng, doanh nghiệp trên cơ sở đó nhận biết được đúng sai, phải trái.",
+        "Cả ba đáp án trên đều sai."
+      ],
+      "answer": 1,
+      "explanation": "Chức năng điều chỉnh là việc pháp luật định hướng, điều chỉnh hành vi của các cá nhân, tổ chức theo những chuẩn mực đã quy định."
+    },
+    {
+      "id": "b3-40",
+      "chapter": 3,
+      "kind": "mcq",
+      "prompt": "Thứ tự nào dưới đây đúng về hiệu lực pháp lý của các văn bản?",
+      "options": [
+        "Hiến pháp, Pháp lệnh, Nghị quyết của Quốc hội.",
+        "Bộ luật, Thông tư, Pháp lệnh.",
+        "Luật, Nghị định, Thông tư.",
+        "Cả ba phương án trên đều sai."
+      ],
+      "answer": 2,
+      "explanation": "Theo thứ tự hiệu lực từ cao xuống thấp: Luật (do Quốc hội ban hành) → Nghị định (Chính phủ) → Thông tư (Bộ trưởng, cơ quan ngang bộ…)."
+    },
+    {
+      "id": "b3-41",
+      "chapter": 3,
+      "kind": "mcq",
+      "prompt": "Một trong những bảo đảm thực hiện quan trọng nhất của pháp luật hiện đại là bảo đảm bằng:",
+      "options": [
+        "Quyền lực nhà nước.",
+        "Sức mạnh.",
+        "Bạo lực cách mạng.",
+        "Vũ lực."
+      ],
+      "answer": 0,
+      "explanation": "Pháp luật được bảo đảm thực hiện bằng quyền lực nhà nước (kết hợp thuyết phục, giáo dục và cưỡng chế khi cần thiết)."
+    },
+    {
+      "id": "b3-42",
+      "chapter": 3,
+      "kind": "mcq",
+      "prompt": "Đâu là đáp án SAI?",
+      "options": [
+        "Luật là văn bản quy phạm pháp luật do lưỡng viện của Quốc hội Việt Nam ban hành.",
+        "Nghị định 100/2021/NĐ-CP của Chính phủ là văn bản quy phạm pháp luật.",
+        "Quyết định của Thủ tướng về việc thành lập Trường Đại học Luật, ĐHQGHN không phải là văn bản quy phạm pháp luật.",
+        "Pháp lệnh do Ủy ban Thường vụ Quốc hội ban hành."
+      ],
+      "answer": 0,
+      "explanation": "Quốc hội Việt Nam là cơ quan một viện (không phải lưỡng viện); Luật do Quốc hội ban hành, không phải do “lưỡng viện”."
+    },
+    {
+      "id": "b3-43",
+      "chapter": 3,
+      "kind": "mcq",
+      "prompt": "Trường hợp nào dưới đây pháp luật thực hiện chức năng bảo vệ?",
+      "options": [
+        "Anh A và anh B thực hiện giao dịch chuyển quyền sử dụng đất tại Văn phòng công chứng.",
+        "Anh A quyết định không sử dụng rượu bia khi lái xe vì thấy mức phạt nghiêm khắc.",
+        "Anh A bị anh B bôi nhọ danh dự trên Facebook; Tòa án buộc anh B xin lỗi công khai, cải chính và bồi thường thiệt hại.",
+        "Anh A và chị B thuận tình ly hôn theo quy định pháp luật."
+      ],
+      "answer": 2,
+      "explanation": "Tòa án bảo vệ danh dự, nhân phẩm và quyền, lợi ích hợp pháp của công dân trước hành vi xâm phạm — thể hiện chức năng bảo vệ của pháp luật."
+    },
+    {
+      "id": "b3-44",
+      "chapter": 3,
+      "kind": "mcq",
+      "prompt": "Trường hợp nào dưới đây pháp luật thực hiện chức năng đánh giá, định chuẩn?",
+      "options": [
+        "Anh A và anh B hứa gả con cho nhau; khi hai con đủ 16 tuổi, họ yêu cầu hai con cưới nhau. Pháp luật cấm cưỡng ép kết hôn và quy định tuổi kết hôn, nên hành vi của anh A, anh B là sai dù truyền thống địa phương từng như vậy.",
+        "Anh A tham gia đấu giá và đấu giá thành công lô đất tại Hoài Đức trị giá 2 tỷ đồng.",
+        "Anh A bị cưỡng chế thi hành án đối với ngôi nhà trị giá 5 tỷ đồng.",
+        "Không có trường hợp nào trong số các trường hợp trên."
+      ],
+      "answer": 0,
+      "explanation": "Pháp luật đặt ra chuẩn mực (tuổi kết hôn, cấm cưỡng ép kết hôn) để đánh giá hành vi của con người, kể cả khi hành vi đó phù hợp với tập quán địa phương."
+    },
+    {
+      "id": "b3-45",
+      "chapter": 3,
+      "kind": "mcq",
+      "prompt": "Đâu KHÔNG phải chức năng của pháp luật hiện đại?",
+      "options": [
+        "Chức năng điều chỉnh.",
+        "Chức năng định chuẩn, định giá trị.",
+        "Chức năng bảo vệ.",
+        "Pháp luật là công cụ để giai cấp cai trị trấn áp giai cấp bị trị."
+      ],
+      "answer": 3,
+      "explanation": "Pháp luật hiện đại có các chức năng điều chỉnh, bảo vệ, định chuẩn – định giá trị, giáo dục…; không lấy việc “trấn áp giai cấp bị trị” làm chức năng."
+    },
+    {
+      "id": "b3-46",
+      "chapter": 3,
+      "kind": "mcq",
+      "prompt": "Chức năng bảo vệ của pháp luật có nghĩa là:",
+      "options": [
+        "Pháp luật đưa ra các chế tài xử lý những hành vi vi phạm.",
+        "Pháp luật được làm ra để bảo vệ các giá trị, các quan hệ xã hội mà nhà làm luật muốn bảo vệ.",
+        "Pháp luật giúp công dân nhận biết việc đúng cần làm theo.",
+        "Cả ba đáp án trên đều không phù hợp."
+      ],
+      "answer": 1,
+      "explanation": "Chức năng bảo vệ của pháp luật thể hiện ở việc pháp luật bảo vệ các giá trị, quan hệ xã hội mà nhà nước muốn duy trì, bảo vệ trước hành vi xâm hại."
     },
     {
       "id": "b4-01",
@@ -2842,6 +3318,135 @@ window.QUIZ_DATA = {
       "explanation": "Chủ thể vi phạm pháp luật phải có năng lực trách nhiệm pháp lý. Người thực hiện hành vi trong tình trạng không có khả năng nhận thức hoặc điều khiển hành vi do bệnh tâm thần không phải chịu trách nhiệm hình sự; có thể bị áp dụng biện pháp bắt buộc chữa bệnh và trách nhiệm bồi thường dân sự của người giám hộ theo luật."
     },
     {
+      "id": "b5-53",
+      "chapter": 5,
+      "kind": "tf",
+      "prompt": "Ý thức pháp luật là một trong những yếu tố cấu thành cơ bản của văn hóa pháp luật.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "Văn hóa pháp luật bao gồm ý thức pháp luật cùng các yếu tố như hệ thống pháp luật, thực tiễn pháp luật, giáo dục pháp luật…"
+    },
+    {
+      "id": "b5-54",
+      "chapter": 5,
+      "kind": "tf",
+      "prompt": "Mọi hành vi trái pháp luật đều là hành vi vi phạm pháp luật.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "explanation": "Hành vi trái pháp luật chỉ bị coi là vi phạm pháp luật khi hội đủ các dấu hiệu: hành vi xác định, trái pháp luật, có lỗi, do chủ thể có năng lực trách nhiệm pháp lý thực hiện; hành vi trong phòng vệ chính đáng, tình thế cấp thiết… không phải vi phạm pháp luật."
+    },
+    {
+      "id": "b5-55",
+      "chapter": 5,
+      "kind": "mcq",
+      "prompt": "Đâu là khẳng định KHÔNG đúng về ý thức pháp luật?",
+      "options": [
+        "Ý thức pháp luật quyết định các yếu tố của tồn tại xã hội.",
+        "Tâm lý pháp luật là bộ phận mang tính bền vững, bảo thủ hơn so với tư tưởng pháp luật.",
+        "Ý thức pháp luật có tính giai cấp.",
+        "Trong nhà nước dân chủ, chất lượng xây dựng pháp luật phụ thuộc vào ý thức pháp luật của nhà làm luật và người dân."
+      ],
+      "answer": 0,
+      "explanation": "Tồn tại xã hội quyết định ý thức xã hội, trong đó có ý thức pháp luật; ý thức pháp luật không quyết định tồn tại xã hội."
+    },
+    {
+      "id": "b5-56",
+      "chapter": 5,
+      "kind": "tf",
+      "prompt": "Tòa án là cơ quan có thẩm quyền áp dụng các loại trách nhiệm pháp lý hình sự và trách nhiệm pháp lý hành chính.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "explanation": "Tòa án áp dụng trách nhiệm hình sự; trách nhiệm hành chính do nhiều cơ quan, người có thẩm quyền áp dụng (cơ quan công an, thanh tra, Chủ tịch UBND…)."
+    },
+    {
+      "id": "b5-57",
+      "chapter": 5,
+      "kind": "mcq",
+      "prompt": "Trong những yếu tố sau đây của cấu thành vi phạm pháp luật, yếu tố nào là bắt buộc phải có để xác định đó là vi phạm pháp luật?",
+      "options": [
+        "Hậu quả do hành vi vi phạm pháp luật gây ra.",
+        "Hành vi vi phạm pháp luật.",
+        "Động cơ thúc đẩy chủ thể thực hiện hành vi.",
+        "Thời gian, địa điểm thực hiện hành vi."
+      ],
+      "answer": 1,
+      "explanation": "Hành vi vi phạm pháp luật là yếu tố bắt buộc, cơ bản của mặt khách quan để xác định vi phạm pháp luật; hậu quả, động cơ, thời gian, địa điểm không phải lúc nào cũng bắt buộc."
+    },
+    {
+      "id": "b5-58",
+      "chapter": 5,
+      "kind": "tf",
+      "prompt": "Chủ thể không hành động thì không thể bị coi là vi phạm pháp luật.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "explanation": "Hành vi vi phạm pháp luật có thể là hành động hoặc không hành động (ví dụ không đóng thuế, không cứu giúp người đang trong tình trạng nguy hiểm đến tính mạng…)."
+    },
+    {
+      "id": "b5-59",
+      "chapter": 5,
+      "kind": "tf",
+      "prompt": "Ý thức pháp luật được cấu thành từ ý thức pháp luật thông thường, ý thức pháp luật có tính lý luận khoa học và ý thức pháp luật nghề nghiệp.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 1,
+      "explanation": "Theo cấu trúc nội dung, ý thức pháp luật gồm hệ tư tưởng pháp luật và tâm lý pháp luật; các cách phân chia khác chỉ là cách tiếp cận, không phải cấu thành cơ bản theo giáo trình."
+    },
+    {
+      "id": "b5-60",
+      "chapter": 5,
+      "kind": "tf",
+      "prompt": "Pháp luật có thể tác động tiêu cực đến ý thức pháp luật.",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "answer": 0,
+      "explanation": "Quan hệ giữa pháp luật và ý thức pháp luật là hai chiều; pháp luật không phù hợp thực tiễn hoặc thực thi kém có thể ảnh hưởng tiêu cực đến nhận thức, thái độ pháp lý của người dân."
+    },
+    {
+      "id": "b5-61",
+      "chapter": 5,
+      "kind": "mcq",
+      "scenario": true,
+      "prompt": "Trong các trường hợp dưới đây, trường hợp nào là vi phạm pháp luật dân sự?",
+      "options": [
+        "Anh B là cán bộ của Sở Tư pháp Hà Nội thường xuyên đi làm muộn — vi phạm hành chính.",
+        "Anh N phòng vệ chính đáng trong quá trình chống trả người tấn công mình bị coi là vi phạm pháp luật hình sự.",
+        "Anh C bị mất năng lực hành vi dân sự lái xe máy đâm bị thương người đi đường — vi phạm hành chính.",
+        "Anh A chậm trả tiền mua nhà trả góp theo hợp đồng — vi phạm pháp luật dân sự."
+      ],
+      "answer": 3,
+      "explanation": "Chậm thực hiện nghĩa vụ thanh toán theo hợp đồng mua bán là vi phạm nghĩa vụ dân sự; đi làm muộn thuộc kỷ luật lao động, phòng vệ chính đáng không phải vi phạm pháp luật."
+    },
+    {
+      "id": "b5-62",
+      "chapter": 5,
+      "kind": "mcq",
+      "prompt": "Mọi hành vi vi phạm pháp luật không thể đồng thời cùng bị truy cứu các loại trách nhiệm pháp lý nào?",
+      "options": [
+        "Trách nhiệm hình sự và dân sự.",
+        "Trách nhiệm kỷ luật và dân sự.",
+        "Trách nhiệm hành chính và hình sự.",
+        "Trách nhiệm hình sự, dân sự và kỷ luật."
+      ],
+      "answer": 2,
+      "explanation": "Một hành vi có thể đồng thời chịu nhiều loại trách nhiệm pháp lý (hình sự, dân sự, kỷ luật), nhưng trách nhiệm hành chính và trách nhiệm hình sự không áp dụng đồng thời cho cùng một hành vi; hành vi cấu thành tội phạm do trách nhiệm hình sự xử lý."
+    },
+    {
       "id": "b6-01",
       "chapter": 6,
       "kind": "mcq",
@@ -3494,6 +4099,392 @@ window.QUIZ_DATA = {
       ],
       "answer": 2,
       "explanation": "Quan hệ tài sản giữa vợ chồng thuộc Luật Hôn nhân và Gia đình; giao dịch đối với tài sản chung còn chịu sự điều chỉnh của Luật Dân sự về đại diện, quyền sở hữu và giao dịch dân sự."
+    },
+    {
+      "id": "b6-45",
+      "chapter": 6,
+      "kind": "mcq",
+      "prompt": "Điều 4 Hiến pháp năm 2013 quy định về vai trò của tổ chức nào?",
+      "options": [
+        "Đảng Cộng sản Việt Nam.",
+        "Chính phủ.",
+        "Tòa án nhân dân.",
+        "Quốc hội."
+      ],
+      "answer": 0,
+      "explanation": "Điều 4 Hiến pháp 2013 khẳng định Đảng Cộng sản Việt Nam là lực lượng lãnh đạo Nhà nước và xã hội."
+    },
+    {
+      "id": "b6-46",
+      "chapter": 6,
+      "kind": "mcq",
+      "scenario": true,
+      "prompt": "X nói phòng vệ chính đáng vẫn là tội phạm. Y nói phòng vệ chính đáng không phải là tội phạm. Ai đúng?",
+      "options": [
+        "X đúng.",
+        "Y đúng."
+      ],
+      "answer": 1,
+      "explanation": "Hành vi phòng vệ chính đáng không bị coi là tội phạm (Điều 22 BLHS 2015)."
+    },
+    {
+      "id": "b6-47",
+      "chapter": 6,
+      "kind": "mcq",
+      "scenario": true,
+      "prompt": "Bộ trưởng Bộ A ban hành quy định mỗi cá nhân chỉ được sở hữu 1 xe gắn máy. Nhận định nào sau đây đúng?",
+      "options": [
+        "Quy định của Bộ trưởng Bộ A là phù hợp với Hiến pháp.",
+        "Quy định của Bộ trưởng Bộ A là không phù hợp với Hiến pháp."
+      ],
+      "answer": 1,
+      "explanation": "Hiến pháp bảo vệ quyền sở hữu tài sản hợp pháp; việc hạn chế quyền phải do luật quy định trong trường hợp cần thiết, Bộ trưởng không thể tự đặt ra hạn chế này."
+    },
+    {
+      "id": "b6-48",
+      "chapter": 6,
+      "kind": "mcq",
+      "prompt": "Trong các nhận định dưới đây, nhận định nào SAI?",
+      "options": [
+        "Mọi người có nghĩa vụ tôn trọng quyền của người khác.",
+        "Công dân có trách nhiệm thực hiện nghĩa vụ đối với Nhà nước và xã hội.",
+        "Quyền con người cũng là quyền công dân.",
+        "Quyền công dân không tách rời nghĩa vụ công dân."
+      ],
+      "answer": 2,
+      "explanation": "Quyền con người là quyền vốn có của mọi người, không phụ thuộc quốc tịch; quyền công dân gắn với quốc tịch. Hai khái niệm không đồng nhất."
+    },
+    {
+      "id": "b6-49",
+      "chapter": 6,
+      "kind": "mcq",
+      "prompt": "Trong các nhận định dưới đây, nhận định nào ĐÚNG NHẤT về Luật Hiến pháp?",
+      "options": [
+        "Luật Hiến pháp là tổng thể các quy phạm điều chỉnh về tổ chức quyền lực nhà nước.",
+        "Luật Hiến pháp là tổng thể các quy phạm điều chỉnh về tổ chức quyền lực nhà nước, quyền con người, quyền và nghĩa vụ của công dân.",
+        "Luật Hiến pháp là tổng thể các quy phạm điều chỉnh về tổ chức quyền lực nhà nước và nghĩa vụ công dân.",
+        "Luật Hiến pháp là tổng thể các quy phạm điều chỉnh về Quốc hội."
+      ],
+      "answer": 1,
+      "explanation": "Luật Hiến pháp điều chỉnh những quan hệ xã hội cơ bản, nền tảng: chế độ chính trị, kinh tế, tổ chức quyền lực nhà nước, quyền con người, quyền và nghĩa vụ công dân."
+    },
+    {
+      "id": "b6-50",
+      "chapter": 6,
+      "kind": "mcq",
+      "scenario": true,
+      "prompt": "A nói pháp nhân thương mại chịu trách nhiệm hình sự thì cá nhân sẽ không phải chịu trách nhiệm. M nói pháp nhân thương mại chịu trách nhiệm hình sự không loại trừ trách nhiệm hình sự của cá nhân. Ai đúng?",
+      "options": [
+        "A đúng.",
+        "M đúng."
+      ],
+      "answer": 1,
+      "explanation": "BLHS 2015 quy định trách nhiệm hình sự của pháp nhân thương mại không loại trừ trách nhiệm hình sự của cá nhân có liên quan."
+    },
+    {
+      "id": "b6-51",
+      "chapter": 6,
+      "kind": "mcq",
+      "prompt": "Nhận định nào sau đây ĐÚNG về đối tượng điều chỉnh của Luật Tố tụng Dân sự?",
+      "options": [
+        "Luật Tố tụng Dân sự điều chỉnh quan hệ giữa các cơ quan nhà nước trong quá trình giải quyết vụ việc dân sự tại Tòa án và thi hành án dân sự.",
+        "Luật Tố tụng Dân sự điều chỉnh các quan hệ phát sinh trong quá trình giải quyết các vụ việc dân sự tại Tòa án và thi hành án dân sự.",
+        "Luật Tố tụng Dân sự điều chỉnh các quan hệ phát sinh trong quá trình xử lý hành vi vi phạm pháp luật dân sự.",
+        "Luật Tố tụng Dân sự điều chỉnh các quan hệ có tính chất dân sự giữa các cá nhân phát sinh ngoài quá trình tố tụng."
+      ],
+      "answer": 1,
+      "explanation": "Luật Tố tụng Dân sự quy định trình tự, thủ tục giải quyết các vụ việc dân sự tại Tòa án và thi hành án dân sự."
+    },
+    {
+      "id": "b6-52",
+      "chapter": 6,
+      "kind": "mcq",
+      "prompt": "A nói người tự ý nửa chừng chấm dứt việc phạm tội không được miễn trách nhiệm hình sự về tội định phạm. B nói người tự ý nửa chừng chấm dứt việc phạm tội được miễn trách nhiệm hình sự về tội định phạm. Ai đúng?",
+      "options": [
+        "A đúng.",
+        "B đúng."
+      ],
+      "answer": 1,
+      "explanation": "Điều 16 BLHS 2015: người tự ý nửa chừng chấm dứt việc phạm tội được miễn trách nhiệm hình sự về tội định phạm; nếu hành vi đã thực hiện cấu thành tội phạm khác thì chịu trách nhiệm về tội đó."
+    },
+    {
+      "id": "b6-53",
+      "chapter": 6,
+      "kind": "mcq",
+      "prompt": "Trong các nhận định dưới đây, nhận định nào ĐÚNG về đối tượng điều chỉnh của Luật Dân sự?",
+      "options": [
+        "Luật Dân sự điều chỉnh các quan hệ nhân thân và quan hệ tài sản giữa các chủ thể bình đẳng với nhau về địa vị pháp lý.",
+        "Luật Dân sự chỉ điều chỉnh các quan hệ tài sản giữa các cá nhân, pháp nhân.",
+        "Luật Dân sự điều chỉnh quan hệ giữa các cá nhân với nhau liên quan đến quyền lợi tư.",
+        "Luật Dân sự điều chỉnh các quan hệ giữa Nhà nước và công dân liên quan đến quyền lợi công."
+      ],
+      "answer": 0,
+      "explanation": "Đối tượng điều chỉnh của Luật Dân sự là quan hệ nhân thân và quan hệ tài sản giữa các chủ thể bình đẳng về địa vị pháp lý."
+    },
+    {
+      "id": "b6-54",
+      "chapter": 6,
+      "kind": "mcq",
+      "scenario": true,
+      "prompt": "X nói thủ tục tố tụng giải quyết vụ án hình sự gồm khởi tố, điều tra, truy tố và xét xử. Y nói thủ tục tố tụng giải quyết vụ án hình sự gồm khởi tố, điều tra, truy tố, xét xử và thi hành án. Ai đúng?",
+      "options": [
+        "X đúng.",
+        "Y đúng."
+      ],
+      "answer": 1,
+      "explanation": "Luật Tố tụng Hình sự điều chỉnh trình tự, thủ tục từ khởi tố, điều tra, truy tố, xét xử đến thi hành án hình sự."
+    },
+    {
+      "id": "b6-55",
+      "chapter": 6,
+      "kind": "mcq",
+      "scenario": true,
+      "prompt": "Anh P điều khiển xe máy không đội mũ bảo hiểm và bị cảnh sát giao thông xử phạt hành chính. Anh P muốn khiếu nại nhưng chưa rõ: nếu khiếu nại lần đầu không được giải quyết theo mong muốn thì có thể tiếp tục khiếu nại hay khởi kiện không? Nhận định nào sau đây đúng?",
+      "options": [
+        "Trường hợp cá nhân, cơ quan, tổ chức lựa chọn khiếu nại tại cơ quan hành chính thì khi hết thời hạn giải quyết theo luật mà khiếu nại không được giải quyết hoặc đã giải quyết nhưng họ không đồng ý với việc giải quyết khiếu nại lần đầu (hoặc lần hai) thì họ vẫn có quyền khởi kiện vụ án hành chính tại Tòa án.",
+        "Trường hợp cá nhân, cơ quan, tổ chức lựa chọn khiếu nại tại cơ quan hành chính thì khi hết thời hạn giải quyết theo luật mà khiếu nại không được giải quyết hoặc đã giải quyết nhưng họ không đồng ý với việc giải quyết khiếu nại lần đầu (hoặc lần hai) thì họ không có quyền khởi kiện vụ án hành chính tại Tòa án."
+      ],
+      "answer": 0,
+      "explanation": "Theo Luật Tố tụng Hành chính, sau khi khiếu nại không được giải quyết hoặc không đồng ý với kết quả giải quyết khiếu nại, người khiếu nại vẫn có quyền khởi kiện vụ án hành chính tại Tòa án nếu còn thời hiệu."
+    },
+    {
+      "id": "b6-56",
+      "chapter": 6,
+      "kind": "mcq",
+      "prompt": "A nói lỗi là dấu hiệu bắt buộc của mọi tội phạm. B nói có những trường hợp là tội phạm không nhất thiết phải có lỗi. Ai đúng?",
+      "options": [
+        "A đúng.",
+        "B đúng."
+      ],
+      "answer": 0,
+      "explanation": "Tội phạm là hành vi nguy hiểm cho xã hội được quy định trong BLHS, do người có năng lực trách nhiệm hình sự thực hiện một cách cố ý hoặc vô ý; lỗi là dấu hiệu bắt buộc của tội phạm."
+    },
+    {
+      "id": "b6-57",
+      "chapter": 6,
+      "kind": "mcq",
+      "scenario": true,
+      "prompt": "N nói tù chung thân không áp dụng đối với người dưới 18 tuổi phạm tội. M nói tù chung thân không áp dụng đối với người dưới 16 tuổi. Ai đúng?",
+      "options": [
+        "M đúng.",
+        "N đúng."
+      ],
+      "answer": 1,
+      "explanation": "Điều 101 BLHS 2015: tù chung thân không áp dụng đối với người dưới 18 tuổi phạm tội."
+    },
+    {
+      "id": "b6-58",
+      "chapter": 6,
+      "kind": "mcq",
+      "scenario": true,
+      "prompt": "X nói người bị buộc tội được coi là không có tội cho đến khi được chứng minh theo trình tự, thủ tục do BLTTHS quy định và có bản án kết tội của Tòa án đã có hiệu lực pháp luật. M nói người bị buộc tội được coi là có tội ngay sau khi thực hiện hành vi phạm tội bị bắt quả tang. Ai đúng?",
+      "options": [
+        "X đúng.",
+        "M đúng."
+      ],
+      "answer": 0,
+      "explanation": "Điều 13 BLTTHS 2015: người bị buộc tội được coi là không có tội cho đến khi được chứng minh theo trình tự, thủ tục luật định và có bản án kết tội của Tòa án đã có hiệu lực pháp luật."
+    },
+    {
+      "id": "b6-59",
+      "chapter": 6,
+      "kind": "mcq",
+      "prompt": "E nói tội phạm chỉ được quy định trong Bộ luật Hình sự. M nói trong án lệ nếu có quy định về tội phạm mới thì vẫn phải áp dụng án lệ đó. Ai đúng?",
+      "options": [
+        "E đúng.",
+        "M đúng."
+      ],
+      "answer": 0,
+      "explanation": "Chỉ Bộ luật Hình sự mới được quy định tội phạm; không được áp dụng án lệ hoặc tập quán để truy cứu trách nhiệm hình sự đối với hành vi chưa được BLHS quy định là tội phạm."
+    },
+    {
+      "id": "b6-60",
+      "chapter": 6,
+      "kind": "mcq",
+      "prompt": "Trong các nhận định dưới đây, nhận định nào SAI?",
+      "options": [
+        "Người nước ngoài cư trú ở Việt Nam được bảo hộ tính mạng, tài sản và các quyền, lợi ích chính đáng theo pháp luật Việt Nam.",
+        "Người nước ngoài cư trú ở Việt Nam không phải nộp thuế.",
+        "Người nước ngoài cư trú ở Việt Nam phải tuân theo Hiến pháp và pháp luật Việt Nam.",
+        "Người nước ngoài cư trú ở Việt Nam phải nộp thuế theo quy định."
+      ],
+      "answer": 1,
+      "explanation": "Người nước ngoài cư trú ở Việt Nam phải tuân theo Hiến pháp, pháp luật Việt Nam và có nghĩa vụ nộp thuế theo quy định; nhận định “không phải nộp thuế” là sai."
+    },
+    {
+      "id": "b6-61",
+      "chapter": 6,
+      "kind": "mcq",
+      "prompt": "Nhận định nào sau đây ĐÚNG về quyền khởi kiện vụ án hành chính?",
+      "options": [
+        "Cá nhân, cơ quan, tổ chức nếu không đồng ý với quyết định hành chính, hành vi hành chính thì có quyền khởi kiện vụ án hành chính ra Tòa án, bắt buộc phải khiếu nại đến cơ quan có thẩm quyền giải quyết khiếu nại lần đầu rồi mới có quyền khởi kiện ra Tòa án.",
+        "Cá nhân, cơ quan, tổ chức nếu không đồng ý với quyết định hành chính, hành vi hành chính thì có quyền khởi kiện vụ án hành chính ra Tòa án, không bắt buộc phải khiếu nại đến cơ quan có thẩm quyền giải quyết khiếu nại lần đầu rồi mới có quyền khởi kiện ra Tòa án."
+      ],
+      "answer": 1,
+      "explanation": "Luật Tố tụng Hành chính cho phép cá nhân, cơ quan, tổ chức khởi kiện vụ án hành chính tại Tòa án mà không bắt buộc phải qua thủ tục khiếu nại hành chính trước."
+    },
+    {
+      "id": "b6-62",
+      "chapter": 6,
+      "kind": "mcq",
+      "prompt": "Nhận định nào sau đây ĐÚNG về nguồn của Luật Hành chính?",
+      "options": [
+        "Hiến pháp không phải là nguồn của Luật Hành chính.",
+        "Quyết định xử phạt vi phạm hành chính là nguồn của Luật Hành chính.",
+        "Các điều ước quốc tế không phải là nguồn của Luật Hành chính.",
+        "Hiến pháp là nguồn của Luật Hành chính."
+      ],
+      "answer": 3,
+      "explanation": "Hiến pháp là nguồn cơ bản, quan trọng của Luật Hành chính; quyết định xử phạt vi phạm hành chính là văn bản áp dụng pháp luật, không phải nguồn pháp luật."
+    },
+    {
+      "id": "b6-63",
+      "chapter": 6,
+      "kind": "mcq",
+      "scenario": true,
+      "prompt": "T nói cải tạo không giam giữ được áp dụng từ 6 tháng đến 3 năm. M nói cải tạo không giam giữ được áp dụng từ 3 tháng đến 6 tháng. Ai đúng?",
+      "options": [
+        "M đúng.",
+        "T đúng."
+      ],
+      "answer": 1,
+      "explanation": "Điều 36 BLHS 2015: cải tạo không giam giữ được áp dụng từ 06 tháng đến 03 năm."
+    },
+    {
+      "id": "b6-64",
+      "chapter": 6,
+      "kind": "mcq",
+      "scenario": true,
+      "prompt": "Ông A chết để lại di sản là ngôi nhà 3 tầng trên diện tích 200 m². B là con trai trưởng đang quản lý nhà, không muốn chia cho C và D. Sau nhiều lần họp gia đình không thành, C và D khởi kiện B yêu cầu chia di sản thừa kế. Tòa án thụ lý và tiến hành hòa giải; tại đây B, C, D thỏa thuận được với nhau. Tòa án nên làm gì?",
+      "options": [
+        "Tòa án không đưa vụ án ra xét xử mà ra quyết định công nhận sự thỏa thuận của các đương sự, vì họ có quyền tự định đoạt đối với quyền, lợi ích của mình.",
+        "Tòa án vẫn phải đưa vụ án ra xét xử vì các giai đoạn tố tụng dân sự bao gồm cả giai đoạn xét xử tại phiên tòa sơ thẩm.",
+        "Tòa án không phải đưa vụ án ra xét xử vì đây là việc dân sự chứ không phải vụ án dân sự.",
+        "Tòa án vẫn phải đưa vụ án ra xét xử vì một khi đã khởi kiện thì các bên không thể thỏa thuận với nhau được nữa."
+      ],
+      "answer": 0,
+      "explanation": "Trong tố tụng dân sự, các đương sự có quyền tự định đoạt; nếu hòa giải thành, Tòa án ra quyết định công nhận sự thỏa thuận của các đương sự mà không mở phiên tòa xét xử."
+    },
+    {
+      "id": "b6-65",
+      "chapter": 6,
+      "kind": "mcq",
+      "scenario": true,
+      "prompt": "M nói người bị buộc tội có quyền nhưng không buộc phải chứng minh là mình vô tội. N nói người bị buộc tội có nghĩa vụ phải chứng minh là mình vô tội. Ai đúng?",
+      "options": [
+        "M đúng.",
+        "N đúng."
+      ],
+      "answer": 0,
+      "explanation": "Nguyên tắc suy đoán vô tội: người bị buộc tội không có nghĩa vụ chứng minh mình vô tội; trách nhiệm chứng minh tội phạm thuộc cơ quan tiến hành tố tụng."
+    },
+    {
+      "id": "b6-66",
+      "chapter": 6,
+      "kind": "mcq",
+      "prompt": "M nói phạt tiền vừa là hình phạt chính vừa là hình phạt bổ sung. X nói phạt tiền chỉ là hình phạt chính. Ai đúng?",
+      "options": [
+        "M đúng.",
+        "X đúng."
+      ],
+      "answer": 0,
+      "explanation": "Điều 32 BLHS 2015: phạt tiền được áp dụng là hình phạt chính đối với một số tội phạm và là hình phạt bổ sung đối với một số tội phạm khác."
+    },
+    {
+      "id": "b6-67",
+      "chapter": 6,
+      "kind": "mcq",
+      "scenario": true,
+      "prompt": "A cho B vay 200 triệu đồng, đến hạn B không trả. Dù A đã đòi nhiều lần, B vẫn xin khất nợ do khó khăn. A bực mình làm đơn tố cáo B gửi cơ quan công an về tội lạm dụng tín nhiệm chiếm đoạt tài sản, yêu cầu xử lý hình sự. Nhận định nào sau đây đúng?",
+      "options": [
+        "A làm đơn tố cáo là sai vì Viện kiểm sát nhân dân mới có thẩm quyền giải quyết vụ việc này.",
+        "A làm đơn tố cáo là đúng vì hành vi của B thỏa mãn dấu hiệu của tội lạm dụng tín nhiệm chiếm đoạt tài sản.",
+        "A làm đơn tố cáo là sai vì quan hệ vay nợ giữa A và B là quan hệ dân sự, thuộc đối tượng điều chỉnh của Luật Dân sự và hành vi của B chưa thỏa mãn dấu hiệu của tội lạm dụng tín nhiệm chiếm đoạt tài sản.",
+        "A làm đơn tố cáo là sai vì quan hệ vay nợ giữa A và B là quan hệ pháp luật hành chính, A phải yêu cầu Ủy ban nhân dân giải quyết."
+      ],
+      "answer": 2,
+      "explanation": "Quan hệ vay nợ là quan hệ dân sự; việc chậm trả nợ do khó khăn chưa đủ dấu hiệu cấu thành tội lạm dụng tín nhiệm chiếm đoạt tài sản, nên A cần khởi kiện dân sự để đòi nợ."
+    },
+    {
+      "id": "b6-68",
+      "chapter": 6,
+      "kind": "mcq",
+      "prompt": "Nhận định nào sau đây ĐÚNG về phương pháp điều chỉnh của Luật Tố tụng Dân sự?",
+      "options": [
+        "Phương pháp mệnh lệnh kết hợp với phương pháp phối hợp – chế ước.",
+        "Phương pháp mệnh lệnh kết hợp với phương pháp trao quyền.",
+        "Phương pháp mệnh lệnh kết hợp với phương pháp cấm đoán.",
+        "Phương pháp mệnh lệnh kết hợp với phương pháp tôn trọng quyền tự định đoạt của các đương sự."
+      ],
+      "answer": 3,
+      "explanation": "Luật Tố tụng Dân sự kết hợp tính mệnh lệnh của Tòa án với việc tôn trọng quyền tự định đoạt của các đương sự."
+    },
+    {
+      "id": "b6-69",
+      "chapter": 6,
+      "kind": "mcq",
+      "prompt": "Nhận định nào sau đây ĐÚNG NHẤT về phương pháp điều chỉnh của Luật Dân sự?",
+      "options": [
+        "Phương pháp tự định đoạt, tự do ý chí, tự chịu trách nhiệm; các chủ thể được làm tất cả những gì pháp luật không cấm.",
+        "Phương pháp thỏa thuận kết hợp với phương pháp mệnh lệnh.",
+        "Phương pháp thỏa thuận kết hợp với cấm đoán.",
+        "Phương pháp thỏa thuận kết hợp với trao quyền."
+      ],
+      "answer": 0,
+      "explanation": "Luật Dân sự điều chỉnh quan hệ giữa các chủ thể bình đẳng, tự do ý chí, tự định đoạt và tự chịu trách nhiệm về hành vi của mình."
+    },
+    {
+      "id": "b6-70",
+      "chapter": 6,
+      "kind": "mcq",
+      "prompt": "X nói tù có thời hạn với người phạm tội có mức tối thiểu là 3 tháng và tối đa là 20 năm. Y nói tù có thời hạn có mức tối thiểu là 6 tháng và tối đa là 30 năm. Ai đúng?",
+      "options": [
+        "X đúng.",
+        "Y đúng."
+      ],
+      "answer": 0,
+      "explanation": "Điều 50 BLHS 2015: tù có thời hạn áp dụng đối với người từ đủ 16 tuổi trở lên là từ 03 tháng đến 20 năm; với người dưới 18 tuổi mức tối đa ngắn hơn."
+    },
+    {
+      "id": "b6-71",
+      "chapter": 6,
+      "kind": "mcq",
+      "prompt": "C nói tội phạm phải là hành vi nguy hiểm cho xã hội; ý nghĩ, tư tưởng chưa biểu lộ ra bằng hành vi thì không phải là tội phạm. D phản đối nói rằng trường hợp không hành động thì không phải là hành vi (như trốn thuế, không cứu người trong trường hợp người đó nguy hiểm đến tính mạng) nhưng vẫn là tội phạm. Ai đúng?",
+      "options": [
+        "C đúng.",
+        "D đúng."
+      ],
+      "answer": 0,
+      "explanation": "Tội phạm phải là hành vi nguy hiểm cho xã hội; không hành động (như trốn thuế, không cứu giúp người…) cũng là hành vi phạm tội, nên C đúng, D hiểu sai khái niệm hành vi."
+    },
+    {
+      "id": "b6-72",
+      "chapter": 6,
+      "kind": "mcq",
+      "scenario": true,
+      "prompt": "A mới chuyển đến một biệt thự mới, thường xuyên mời bạn bè đến tiệc tùng, hát hò, nhảy múa suốt đêm rất ầm ĩ. Hàng xóm bất bình, phản ánh với tổ trưởng và đề nghị A chấm dứt, nhưng A vẫn mặc kệ. Nhận định nào sau đây đúng?",
+      "options": [
+        "Đề nghị của hàng xóm là đúng vì hàng xóm cũng có quyền sử dụng nhất định đối với căn biệt thự của A.",
+        "Đề nghị của hàng xóm là đúng vì dù A có quyền sở hữu căn biệt thự, chủ sở hữu không được gây thiệt hại hoặc làm ảnh hưởng đến quyền, lợi ích hợp pháp của người khác.",
+        "Đề nghị của hàng xóm là sai vì hàng xóm không có quyền can thiệp vào đời sống riêng tư của A.",
+        "Đề nghị của hàng xóm là sai vì A có toàn quyền sở hữu căn biệt thự và có thể làm bất kỳ điều gì mình muốn."
+      ],
+      "answer": 1,
+      "explanation": "Chủ sở hữu có quyền chiếm hữu, sử dụng, định đoạt tài sản nhưng không được gây thiệt hại hoặc làm ảnh hưởng đến quyền, lợi ích hợp pháp của chủ thể khác."
+    },
+    {
+      "id": "b6-73",
+      "chapter": 6,
+      "kind": "mcq",
+      "prompt": "Trong các nhận định dưới đây, nhận định nào SAI về cải cách thủ tục hành chính?",
+      "options": [
+        "Cải cách thủ tục hành chính mang lại lợi ích cho doanh nghiệp thuộc mọi loại hình sở hữu.",
+        "Cải cách thủ tục hành chính mang lại lợi ích kinh tế và lợi ích tinh thần cho các cá nhân, tổ chức.",
+        "Cải cách thủ tục hành chính mang lại lợi ích tinh thần cho các cá nhân, tổ chức.",
+        "Cải cách thủ tục hành chính chỉ mang lại lợi ích cho cá nhân, tổ chức mà không có ích cho nhà nước, xã hội."
+      ],
+      "answer": 3,
+      "explanation": "Cải cách thủ tục hành chính mang lại lợi ích cho cá nhân, tổ chức, doanh nghiệp và cả nhà nước, xã hội; nhận định cho rằng chỉ có lợi cho cá nhân, tổ chức là sai."
     }
   ]
 };

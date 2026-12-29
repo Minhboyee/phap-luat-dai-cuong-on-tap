@@ -531,5 +531,131 @@
     ],
     "answer": 1,
     "explanation": "Văn bản quy phạm pháp luật do cơ quan nhà nước có thẩm quyền ban hành theo trình tự, thủ tục luật định và có hiệu lực áp dụng chung. Điều lệ công ty là văn bản nội bộ do doanh nghiệp ban hành, có giá trị ràng buộc các thành viên nhưng không phải văn bản quy phạm pháp luật."
+  },
+  {
+    "id": "b3-37",
+    "chapter": 3,
+    "kind": "mcq",
+    "prompt": "Án lệ là gì?",
+    "options": [
+      "Là các văn bản của Quốc hội ban hành trong lĩnh vực xét xử.",
+      "Là sản phẩm của hoạt động hành chính, được cơ quan hành chính thừa nhận làm khuôn mẫu để áp dụng cho các trường hợp tương tự về sau.",
+      "Là sản phẩm của hoạt động xét xử, do Tòa án tạo lập trong quá trình giải quyết vụ việc cụ thể, được nhà nước thừa nhận làm khuôn mẫu để giải quyết những vụ việc tương tự về sau.",
+      "Là một loại văn bản quy phạm pháp luật do Tòa án ban hành."
+    ],
+    "answer": 2,
+    "explanation": "Án lệ hình thành từ hoạt động xét xử của Tòa án, được cơ quan nhà nước có thẩm quyền lựa chọn, công bố làm khuôn mẫu áp dụng cho vụ việc tương tự về sau."
+  },
+  {
+    "id": "b3-39",
+    "chapter": 3,
+    "kind": "mcq",
+    "prompt": "Chức năng điều chỉnh của pháp luật có nghĩa là:",
+    "options": [
+      "Pháp luật đưa ra các chế tài để xử lý những hành vi vi phạm.",
+      "Pháp luật điều chỉnh hành vi của các cá nhân, tổ chức trong xã hội theo những chuẩn mực mà pháp luật quy định trước.",
+      "Pháp luật đưa ra những chuẩn mực để người dân, cộng đồng, doanh nghiệp trên cơ sở đó nhận biết được đúng sai, phải trái.",
+      "Cả ba đáp án trên đều sai."
+    ],
+    "answer": 1,
+    "explanation": "Chức năng điều chỉnh là việc pháp luật định hướng, điều chỉnh hành vi của các cá nhân, tổ chức theo những chuẩn mực đã quy định."
+  },
+  {
+    "id": "b3-40",
+    "chapter": 3,
+    "kind": "mcq",
+    "prompt": "Thứ tự nào dưới đây đúng về hiệu lực pháp lý của các văn bản?",
+    "options": [
+      "Hiến pháp, Pháp lệnh, Nghị quyết của Quốc hội.",
+      "Bộ luật, Thông tư, Pháp lệnh.",
+      "Luật, Nghị định, Thông tư.",
+      "Cả ba phương án trên đều sai."
+    ],
+    "answer": 2,
+    "explanation": "Theo thứ tự hiệu lực từ cao xuống thấp: Luật (do Quốc hội ban hành) → Nghị định (Chính phủ) → Thông tư (Bộ trưởng, cơ quan ngang bộ…)."
+  },
+  {
+    "id": "b3-41",
+    "chapter": 3,
+    "kind": "mcq",
+    "prompt": "Một trong những bảo đảm thực hiện quan trọng nhất của pháp luật hiện đại là bảo đảm bằng:",
+    "options": [
+      "Quyền lực nhà nước.",
+      "Sức mạnh.",
+      "Bạo lực cách mạng.",
+      "Vũ lực."
+    ],
+    "answer": 0,
+    "explanation": "Pháp luật được bảo đảm thực hiện bằng quyền lực nhà nước (kết hợp thuyết phục, giáo dục và cưỡng chế khi cần thiết)."
+  },
+  {
+    "id": "b3-42",
+    "chapter": 3,
+    "kind": "mcq",
+    "prompt": "Đâu là đáp án SAI?",
+    "options": [
+      "Luật là văn bản quy phạm pháp luật do lưỡng viện của Quốc hội Việt Nam ban hành.",
+      "Nghị định 100/2021/NĐ-CP của Chính phủ là văn bản quy phạm pháp luật.",
+      "Quyết định của Thủ tướng về việc thành lập Trường Đại học Luật, ĐHQGHN không phải là văn bản quy phạm pháp luật.",
+      "Pháp lệnh do Ủy ban Thường vụ Quốc hội ban hành."
+    ],
+    "answer": 0,
+    "explanation": "Quốc hội Việt Nam là cơ quan một viện (không phải lưỡng viện); Luật do Quốc hội ban hành, không phải do “lưỡng viện”."
+  },
+  {
+    "id": "b3-43",
+    "chapter": 3,
+    "kind": "mcq",
+    "prompt": "Trường hợp nào dưới đây pháp luật thực hiện chức năng bảo vệ?",
+    "options": [
+      "Anh A và anh B thực hiện giao dịch chuyển quyền sử dụng đất tại Văn phòng công chứng.",
+      "Anh A quyết định không sử dụng rượu bia khi lái xe vì thấy mức phạt nghiêm khắc.",
+      "Anh A bị anh B bôi nhọ danh dự trên Facebook; Tòa án buộc anh B xin lỗi công khai, cải chính và bồi thường thiệt hại.",
+      "Anh A và chị B thuận tình ly hôn theo quy định pháp luật."
+    ],
+    "answer": 2,
+    "explanation": "Tòa án bảo vệ danh dự, nhân phẩm và quyền, lợi ích hợp pháp của công dân trước hành vi xâm phạm — thể hiện chức năng bảo vệ của pháp luật."
+  },
+  {
+    "id": "b3-44",
+    "chapter": 3,
+    "kind": "mcq",
+    "prompt": "Trường hợp nào dưới đây pháp luật thực hiện chức năng đánh giá, định chuẩn?",
+    "options": [
+      "Anh A và anh B hứa gả con cho nhau; khi hai con đủ 16 tuổi, họ yêu cầu hai con cưới nhau. Pháp luật cấm cưỡng ép kết hôn và quy định tuổi kết hôn, nên hành vi của anh A, anh B là sai dù truyền thống địa phương từng như vậy.",
+      "Anh A tham gia đấu giá và đấu giá thành công lô đất tại Hoài Đức trị giá 2 tỷ đồng.",
+      "Anh A bị cưỡng chế thi hành án đối với ngôi nhà trị giá 5 tỷ đồng.",
+      "Không có trường hợp nào trong số các trường hợp trên."
+    ],
+    "answer": 0,
+    "explanation": "Pháp luật đặt ra chuẩn mực (tuổi kết hôn, cấm cưỡng ép kết hôn) để đánh giá hành vi của con người, kể cả khi hành vi đó phù hợp với tập quán địa phương."
+  },
+  {
+    "id": "b3-45",
+    "chapter": 3,
+    "kind": "mcq",
+    "prompt": "Đâu KHÔNG phải chức năng của pháp luật hiện đại?",
+    "options": [
+      "Chức năng điều chỉnh.",
+      "Chức năng định chuẩn, định giá trị.",
+      "Chức năng bảo vệ.",
+      "Pháp luật là công cụ để giai cấp cai trị trấn áp giai cấp bị trị."
+    ],
+    "answer": 3,
+    "explanation": "Pháp luật hiện đại có các chức năng điều chỉnh, bảo vệ, định chuẩn – định giá trị, giáo dục…; không lấy việc “trấn áp giai cấp bị trị” làm chức năng."
+  },
+  {
+    "id": "b3-46",
+    "chapter": 3,
+    "kind": "mcq",
+    "prompt": "Chức năng bảo vệ của pháp luật có nghĩa là:",
+    "options": [
+      "Pháp luật đưa ra các chế tài xử lý những hành vi vi phạm.",
+      "Pháp luật được làm ra để bảo vệ các giá trị, các quan hệ xã hội mà nhà làm luật muốn bảo vệ.",
+      "Pháp luật giúp công dân nhận biết việc đúng cần làm theo.",
+      "Cả ba đáp án trên đều không phù hợp."
+    ],
+    "answer": 1,
+    "explanation": "Chức năng bảo vệ của pháp luật thể hiện ở việc pháp luật bảo vệ các giá trị, quan hệ xã hội mà nhà nước muốn duy trì, bảo vệ trước hành vi xâm hại."
   }
 ]
