@@ -223,7 +223,12 @@
     "kind": "mcq",
     "source": "Ngân hàng 450 câu",
     "prompt": "Theo Hiến pháp năm 2013, bản chất của Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam là nhà nước pháp quyền xã hội chủ nghĩa của…, do…, vì…",
-    "options": ["Công nhân.", "Nhân dân.", "Nông dân.", "Tư nhân."],
+    "options": [
+      "Công nhân.",
+      "Nhân dân.",
+      "Nông dân.",
+      "Tư nhân."
+    ],
     "answer": 1,
     "explanation": "Điều 2 Hiến pháp 2013 khẳng định: Nhà nước pháp quyền xã hội chủ nghĩa của Nhân dân, do Nhân dân, vì Nhân dân."
   },
@@ -263,7 +268,10 @@
     "kind": "tf",
     "source": "Nhận định Đúng/Sai",
     "prompt": "Nhà nước ra đời và tồn tại vĩnh viễn, bất biến.",
-    "options": ["Đúng", "Sai"],
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
     "answer": 1,
     "explanation": "Nhà nước là hiện tượng xã hội mang tính lịch sử: chỉ ra đời khi có những điều kiện nhất định và sẽ tiêu vong khi những điều kiện đó không còn."
   },
@@ -273,7 +281,10 @@
     "kind": "tf",
     "source": "Nhận định Đúng/Sai",
     "prompt": "Tương ứng với mỗi hình thái kinh tế – xã hội là một kiểu nhà nước.",
-    "options": ["Đúng", "Sai"],
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
     "answer": 1,
     "explanation": "Hình thái kinh tế – xã hội cộng sản nguyên thủy chưa có nhà nước, nên không thể nói mỗi hình thái đều tương ứng với một kiểu nhà nước."
   },
@@ -283,7 +294,10 @@
     "kind": "tf",
     "source": "Nhận định Đúng/Sai",
     "prompt": "Nhà nước không mang tính giai cấp.",
-    "options": ["Đúng", "Sai"],
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
     "answer": 1,
     "explanation": "Nhà nước ra đời trong xã hội có giai cấp, thể hiện ý chí và bảo vệ lợi ích của giai cấp thống trị nên luôn mang tính giai cấp."
   },
@@ -293,8 +307,59 @@
     "kind": "tf",
     "source": "Nhận định Đúng/Sai",
     "prompt": "Nhà nước pháp quyền là kiểu nhà nước tiến bộ nhất trong lịch sử.",
-    "options": ["Đúng", "Sai"],
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
     "answer": 1,
     "explanation": "Nhà nước pháp quyền không phải là một kiểu nhà nước mà là phương thức tổ chức quyền lực nhà nước tiến bộ."
+  },
+  {
+    "id": "b1-23",
+    "chapter": 1,
+    "kind": "mcq",
+    "scenario": true,
+    "source": "Tình huống thực tế",
+    "prompt": "Cơ quan nhà nước có thẩm quyền ban hành quyết định trái pháp luật, gây thiệt hại cho tài sản của anh A. Trong nhà nước pháp quyền, anh A có quyền gì?",
+    "options": [
+      "Khiếu nại, khởi kiện theo quy định của pháp luật và yêu cầu bồi thường thiệt hại.",
+      "Không có quyền khiếu nại vì quyết định hành chính luôn được coi là đúng.",
+      "Chỉ được đề nghị cơ quan đó tự sửa sai, không được khởi kiện.",
+      "Chỉ được yêu cầu bồi thường nếu cơ quan nhà nước tự nguyện thừa nhận sai."
+    ],
+    "answer": 0,
+    "explanation": "Trong nhà nước pháp quyền, cơ quan nhà nước và cán bộ, công chức phải tuân thủ pháp luật và chịu trách nhiệm; cá nhân có quyền khiếu nại, khởi kiện quyết định trái pháp luật và yêu cầu bồi thường thiệt hại theo Luật Trách nhiệm bồi thường của Nhà nước."
+  },
+  {
+    "id": "b1-24",
+    "chapter": 1,
+    "kind": "mcq",
+    "scenario": true,
+    "source": "Tình huống thực tế",
+    "prompt": "Ủy ban nhân dân xã tự ra quyết định hạn chế quyền tự do đi lại của một số công dân trong xã vì cho rằng cần bảo đảm trật tự. Theo Hiến pháp năm 2013, nhận định nào sau đây đúng?",
+    "options": [
+      "Quyết định của UBND xã là hợp pháp vì xuất phát từ yêu cầu bảo đảm trật tự.",
+      "UBND xã không có thẩm quyền hạn chế quyền này; việc hạn chế chỉ được quy định bằng luật trong các trường hợp cần thiết do Hiến pháp dự liệu.",
+      "Chủ tịch UBND xã được tự do hạn chế quyền công dân nếu đã thông báo cho dân.",
+      "Chỉ cần Hội đồng nhân dân xã đồng ý là có thể hạn chế mọi quyền công dân."
+    ],
+    "answer": 1,
+    "explanation": "Khoản 2 Điều 14 Hiến pháp 2013 quy định quyền con người, quyền công dân chỉ có thể bị hạn chế theo quy định của luật trong trường hợp cần thiết vì lý do quốc phòng, an ninh quốc gia, trật tự, an toàn xã hội, đạo đức xã hội, sức khỏe cộng đồng. UBND xã không được tự đặt ra các hạn chế này."
+  },
+  {
+    "id": "b1-25",
+    "chapter": 1,
+    "kind": "mcq",
+    "scenario": true,
+    "source": "Tình huống thực tế",
+    "prompt": "Tại một xã, người dân trực tiếp bàn và biểu quyết về mức đóng góp xây dựng đường giao thông; đồng thời bầu đại biểu Hội đồng nhân dân xã. Hai việc này thể hiện hình thức thực hiện quyền lực nhà nước nào của nhân dân?",
+    "options": [
+      "Chỉ dân chủ đại diện.",
+      "Chỉ dân chủ trực tiếp.",
+      "Cả dân chủ trực tiếp và dân chủ đại diện.",
+      "Hình thức tư pháp và hành pháp."
+    ],
+    "answer": 2,
+    "explanation": "Người dân trực tiếp bàn, biểu quyết là dân chủ trực tiếp; bầu đại biểu HĐND để thay mặt mình quyết định là dân chủ đại diện. Hiến pháp 2013 ghi nhận cả hai hình thức."
   }
 ]

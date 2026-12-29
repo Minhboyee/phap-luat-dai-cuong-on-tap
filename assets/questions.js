@@ -83,31 +83,109 @@ window.QUIZ_DATA = {
   ],
   "mock": {
     "slug": "thi-thu",
-    "title": "Đề thi minh họa THL1057",
-    "description": "20 câu hỏi trắc nghiệm, 30 phút, theo đúng cấu trúc đề minh họa kỳ thi kết thúc học phần Nhà nước và Pháp luật đại cương của Đại học Quốc gia Hà Nội.",
-    "durationMinutes": 30,
+    "title": "Đề thi thử THL1057",
+    "description": "40 câu trắc nghiệm trong 60 phút, theo dạng thức đề thi kết thúc học phần Nhà nước và Pháp luật đại cương của Đại học Quốc gia Hà Nội.",
+    "durationMinutes": 60,
+    "totalQuestions": 40,
+    "pointsPerQuestion": 0.25,
+    "maxScore": 10,
+    "chapterDistribution": {
+      "1": 6,
+      "2": 8,
+      "3": 6,
+      "4": 6,
+      "5": 6,
+      "6": 8
+    },
+    "difficultyDistribution": {
+      "easy": 8,
+      "medium": 24,
+      "hard": 8
+    },
     "questionIds": [
+      "b1-23",
+      "b1-06",
       "b1-17",
-      "b6-30",
-      "b2-23",
-      "b2-24",
-      "b2-25",
-      "b2-26",
-      "b3-26",
-      "b3-27",
-      "b3-28",
-      "b4-26",
-      "b4-27",
-      "b5-42",
-      "b5-43",
-      "b5-44",
+      "b1-02",
+      "b1-24",
       "b1-18",
-      "b6-31",
-      "b6-32",
+      "b2-14",
+      "b2-31",
+      "b2-17",
+      "b2-25",
+      "b2-16",
+      "b2-33",
+      "b2-26",
+      "b2-23",
+      "b3-36",
+      "b3-34",
+      "b3-11",
+      "b3-08",
+      "b3-35",
+      "b3-28",
+      "b4-32",
+      "b4-12",
+      "b4-27",
+      "b4-14",
+      "b4-33",
+      "b4-34",
+      "b5-43",
+      "b5-02",
+      "b5-27",
+      "b5-23",
+      "b5-50",
+      "b5-52",
+      "b6-43",
+      "b6-07",
+      "b6-18",
+      "b6-22",
+      "b6-30",
+      "b6-17",
       "b6-33",
-      "b6-34",
-      "b6-35"
-    ]
+      "b6-44"
+    ],
+    "difficultyById": {
+      "b1-23": "easy",
+      "b1-06": "medium",
+      "b1-17": "hard",
+      "b1-02": "easy",
+      "b1-24": "medium",
+      "b1-18": "medium",
+      "b2-14": "easy",
+      "b2-31": "medium",
+      "b2-17": "hard",
+      "b2-25": "medium",
+      "b2-16": "easy",
+      "b2-33": "medium",
+      "b2-26": "hard",
+      "b2-23": "medium",
+      "b3-36": "easy",
+      "b3-34": "medium",
+      "b3-11": "hard",
+      "b3-08": "medium",
+      "b3-35": "medium",
+      "b3-28": "medium",
+      "b4-32": "easy",
+      "b4-12": "medium",
+      "b4-27": "hard",
+      "b4-14": "medium",
+      "b4-33": "medium",
+      "b4-34": "medium",
+      "b5-43": "easy",
+      "b5-02": "medium",
+      "b5-27": "hard",
+      "b5-23": "medium",
+      "b5-50": "medium",
+      "b5-52": "medium",
+      "b6-43": "easy",
+      "b6-07": "medium",
+      "b6-18": "hard",
+      "b6-22": "medium",
+      "b6-30": "medium",
+      "b6-17": "medium",
+      "b6-33": "hard",
+      "b6-44": "medium"
+    }
   },
   "questions": [
     {
@@ -424,6 +502,54 @@ window.QUIZ_DATA = {
       ],
       "answer": 1,
       "explanation": "Nhà nước pháp quyền không phải là một kiểu nhà nước mà là phương thức tổ chức quyền lực nhà nước tiến bộ."
+    },
+    {
+      "id": "b1-23",
+      "chapter": 1,
+      "kind": "mcq",
+      "scenario": true,
+      "source": "Tình huống thực tế",
+      "prompt": "Cơ quan nhà nước có thẩm quyền ban hành quyết định trái pháp luật, gây thiệt hại cho tài sản của anh A. Trong nhà nước pháp quyền, anh A có quyền gì?",
+      "options": [
+        "Khiếu nại, khởi kiện theo quy định của pháp luật và yêu cầu bồi thường thiệt hại.",
+        "Không có quyền khiếu nại vì quyết định hành chính luôn được coi là đúng.",
+        "Chỉ được đề nghị cơ quan đó tự sửa sai, không được khởi kiện.",
+        "Chỉ được yêu cầu bồi thường nếu cơ quan nhà nước tự nguyện thừa nhận sai."
+      ],
+      "answer": 0,
+      "explanation": "Trong nhà nước pháp quyền, cơ quan nhà nước và cán bộ, công chức phải tuân thủ pháp luật và chịu trách nhiệm; cá nhân có quyền khiếu nại, khởi kiện quyết định trái pháp luật và yêu cầu bồi thường thiệt hại theo Luật Trách nhiệm bồi thường của Nhà nước."
+    },
+    {
+      "id": "b1-24",
+      "chapter": 1,
+      "kind": "mcq",
+      "scenario": true,
+      "source": "Tình huống thực tế",
+      "prompt": "Ủy ban nhân dân xã tự ra quyết định hạn chế quyền tự do đi lại của một số công dân trong xã vì cho rằng cần bảo đảm trật tự. Theo Hiến pháp năm 2013, nhận định nào sau đây đúng?",
+      "options": [
+        "Quyết định của UBND xã là hợp pháp vì xuất phát từ yêu cầu bảo đảm trật tự.",
+        "UBND xã không có thẩm quyền hạn chế quyền này; việc hạn chế chỉ được quy định bằng luật trong các trường hợp cần thiết do Hiến pháp dự liệu.",
+        "Chủ tịch UBND xã được tự do hạn chế quyền công dân nếu đã thông báo cho dân.",
+        "Chỉ cần Hội đồng nhân dân xã đồng ý là có thể hạn chế mọi quyền công dân."
+      ],
+      "answer": 1,
+      "explanation": "Khoản 2 Điều 14 Hiến pháp 2013 quy định quyền con người, quyền công dân chỉ có thể bị hạn chế theo quy định của luật trong trường hợp cần thiết vì lý do quốc phòng, an ninh quốc gia, trật tự, an toàn xã hội, đạo đức xã hội, sức khỏe cộng đồng. UBND xã không được tự đặt ra các hạn chế này."
+    },
+    {
+      "id": "b1-25",
+      "chapter": 1,
+      "kind": "mcq",
+      "scenario": true,
+      "source": "Tình huống thực tế",
+      "prompt": "Tại một xã, người dân trực tiếp bàn và biểu quyết về mức đóng góp xây dựng đường giao thông; đồng thời bầu đại biểu Hội đồng nhân dân xã. Hai việc này thể hiện hình thức thực hiện quyền lực nhà nước nào của nhân dân?",
+      "options": [
+        "Chỉ dân chủ đại diện.",
+        "Chỉ dân chủ trực tiếp.",
+        "Cả dân chủ trực tiếp và dân chủ đại diện.",
+        "Hình thức tư pháp và hành pháp."
+      ],
+      "answer": 2,
+      "explanation": "Người dân trực tiếp bàn, biểu quyết là dân chủ trực tiếp; bầu đại biểu HĐND để thay mặt mình quyết định là dân chủ đại diện. Hiến pháp 2013 ghi nhận cả hai hình thức."
     },
     {
       "id": "b2-01",
@@ -846,6 +972,54 @@ window.QUIZ_DATA = {
       ],
       "answer": 0,
       "explanation": "Chức năng nhà nước thể hiện bản chất nhà nước: hoạt động nhằm bảo vệ lợi ích giai cấp thống trị và duy trì trật tự xã hội theo ý chí của giai cấp đó."
+    },
+    {
+      "id": "b2-31",
+      "chapter": 2,
+      "kind": "mcq",
+      "scenario": true,
+      "source": "Tình huống thực tế",
+      "prompt": "Chủ tịch UBND huyện ký quyết định xử phạt vi phạm hành chính đối với một doanh nghiệp xả nước thải chưa qua xử lý. Doanh nghiệp cho rằng chỉ Tòa án mới có quyền xử phạt. Nhận định nào sau đây đúng?",
+      "options": [
+        "Doanh nghiệp đúng, vì chỉ Tòa án mới được xử lý vi phạm.",
+        "Chủ tịch UBND huyện có thẩm quyền xử phạt vi phạm hành chính theo quy định của pháp luật.",
+        "Chỉ Quốc hội mới có quyền xử phạt doanh nghiệp.",
+        "Chỉ cơ quan công an mới được xử phạt hành vi xả thải."
+      ],
+      "answer": 1,
+      "explanation": "Pháp luật về xử lý vi phạm hành chính giao thẩm quyền xử phạt cho nhiều chủ thể, trong đó có Chủ tịch UBND các cấp, cơ quan công an, thanh tra… tùy lĩnh vực và mức xử phạt; không chỉ Tòa án."
+    },
+    {
+      "id": "b2-32",
+      "chapter": 2,
+      "kind": "mcq",
+      "scenario": true,
+      "source": "Tình huống thực tế",
+      "prompt": "Một tỉnh đề xuất tự tổ chức bộ máy nhà nước riêng, ban hành tiền riêng và tiến hành quan hệ đối ngoại độc lập. Đề xuất này có phù hợp với hình thức cấu trúc của Nhà nước Việt Nam không?",
+      "options": [
+        "Phù hợp, vì tỉnh có quyền tự chủ trong phát triển kinh tế – xã hội.",
+        "Phù hợp nếu Hội đồng nhân dân tỉnh biểu quyết thông qua.",
+        "Không phù hợp, vì Việt Nam là nhà nước đơn nhất; tỉnh không có chủ quyền riêng và không được phát hành tiền riêng.",
+        "Phù hợp nếu được Thủ tướng Chính phủ đồng ý."
+      ],
+      "answer": 2,
+      "explanation": "Việt Nam là nhà nước đơn nhất: chỉ nhà nước có chủ quyền quốc gia, một bộ máy nhà nước và một hệ thống pháp luật thống nhất. Chính quyền địa phương chỉ thực hiện nhiệm vụ, quyền hạn được phân cấp, phân quyền theo luật."
+    },
+    {
+      "id": "b2-33",
+      "chapter": 2,
+      "kind": "mcq",
+      "scenario": true,
+      "source": "Tình huống thực tế",
+      "prompt": "Ủy ban Thường vụ Quốc hội ban hành pháp lệnh về một vấn đề được Quốc hội giao. Có ý kiến cho rằng cơ quan này không được ban hành bất kỳ văn bản quy phạm pháp luật nào. Nhận định nào sau đây đúng?",
+      "options": [
+        "Ý kiến trên đúng, vì chỉ Quốc hội mới được ban hành văn bản quy phạm pháp luật.",
+        "Ủy ban Thường vụ Quốc hội có quyền ban hành pháp lệnh về những vấn đề được Quốc hội giao theo Hiến pháp năm 2013.",
+        "Ủy ban Thường vụ Quốc hội chỉ được ban hành nghị định.",
+        "Ủy ban Thường vụ Quốc hội chỉ được ban hành quyết định hành chính."
+      ],
+      "answer": 1,
+      "explanation": "Khoản 4 Điều 74 Hiến pháp 2013 quy định Ủy ban Thường vụ Quốc hội ban hành pháp lệnh về những vấn đề được Quốc hội giao."
     },
     {
       "id": "b3-01",
@@ -1333,6 +1507,54 @@ window.QUIZ_DATA = {
       "explanation": "Tập quán pháp là tập quán đã được nhà nước thừa nhận, nâng lên thành quy tắc có tính pháp lý và bảo đảm thực hiện bằng quyền lực nhà nước."
     },
     {
+      "id": "b3-34",
+      "chapter": 3,
+      "kind": "mcq",
+      "scenario": true,
+      "source": "Tình huống thực tế",
+      "prompt": "Trong một vụ án dân sự, Tòa án gặp tình huống chưa có luật điều chỉnh, các bên không thỏa thuận được, cũng không có tập quán, án lệ hoặc nguyên tắc pháp luật tương tự để áp dụng. Theo Bộ luật Dân sự năm 2015, Tòa án có thể viện dẫn cơ sở nào?",
+      "options": [
+        "Ý chí chủ quan của Thẩm phán.",
+        "Lẽ công bằng.",
+        "Một quyết định hành chính bất kỳ.",
+        "Thói quen của một bên đương sự."
+      ],
+      "answer": 1,
+      "explanation": "Điều 14 BLDS 2015 cho phép Tòa án áp dụng tập quán, tương tự pháp luật, nguyên tắc cơ bản của pháp luật dân sự, án lệ, lẽ công bằng khi không có quy định của pháp luật; sau khi đã loại trừ các cơ sở còn lại, Tòa án viện dẫn lẽ công bằng để bảo đảm công bằng, công lý."
+    },
+    {
+      "id": "b3-35",
+      "chapter": 3,
+      "kind": "mcq",
+      "scenario": true,
+      "source": "Tình huống thực tế",
+      "prompt": "Một xã vùng cao còn tồn tại tập quán bắt người phụ nữ về làm vợ trái với ý chí của họ. Một số người cho rằng đã là tập quán lâu đời thì đương nhiên được áp dụng. Nhận định nào sau đây đúng?",
+      "options": [
+        "Tập quán nào cũng là tập quán pháp nên phải được áp dụng.",
+        "Tập quán chỉ được áp dụng khi được Nhà nước thừa nhận, không trái pháp luật, không trái đạo đức xã hội và không xâm phạm quyền con người.",
+        "Tập quán được áp dụng nếu đa số dân trong xã đồng ý.",
+        "Tập quán được áp dụng nếu chính quyền xã không phản đối."
+      ],
+      "answer": 1,
+      "explanation": "BLDS 2015 chỉ cho phép áp dụng tập quán khi tập quán được thừa nhận, không trái nguyên tắc của pháp luật, không trái đạo đức xã hội và không xâm phạm quyền, lợi ích hợp pháp của chủ thể khác. Tập quán vi phạm quyền con người không được áp dụng."
+    },
+    {
+      "id": "b3-36",
+      "chapter": 3,
+      "kind": "mcq",
+      "scenario": true,
+      "source": "Tình huống thực tế",
+      "prompt": "Đại hội đồng cổ đông của Công ty X thông qua Điều lệ công ty. Giám đốc cho rằng Điều lệ công ty là văn bản quy phạm pháp luật vì có hiệu lực bắt buộc đối với mọi thành viên. Nhận định nào sau đây đúng?",
+      "options": [
+        "Đúng, vì Điều lệ công ty do đại hội đồng cổ đông ban hành.",
+        "Sai, Điều lệ công ty chỉ có giá trị trong nội bộ công ty, không phải văn bản quy phạm pháp luật.",
+        "Đúng, vì mọi văn bản có tính bắt buộc đều là văn bản quy phạm pháp luật.",
+        "Sai, vì Điều lệ công ty không có giá trị pháp lý nào."
+      ],
+      "answer": 1,
+      "explanation": "Văn bản quy phạm pháp luật do cơ quan nhà nước có thẩm quyền ban hành theo trình tự, thủ tục luật định và có hiệu lực áp dụng chung. Điều lệ công ty là văn bản nội bộ do doanh nghiệp ban hành, có giá trị ràng buộc các thành viên nhưng không phải văn bản quy phạm pháp luật."
+    },
+    {
       "id": "b4-01",
       "chapter": 4,
       "kind": "mcq",
@@ -1735,7 +1957,8 @@ window.QUIZ_DATA = {
         "Quan hệ pháp luật hành chính."
       ],
       "answer": 2,
-      "explanation": "Ngoài giờ học và ngoài phạm vi quản lý của nhà trường, quan hệ thầy – trò không thuộc quan hệ công vụ, hành chính hay dân sự mà chỉ là quan hệ xã hội thông thường, không do pháp luật điều chỉnh."
+      "explanation": "Ngoài giờ học và ngoài phạm vi quản lý của nhà trường, quan hệ thầy – trò không thuộc quan hệ công vụ, hành chính hay dân sự mà chỉ là quan hệ xã hội thông thường, không do pháp luật điều chỉnh.",
+      "scenario": true
     },
     {
       "id": "b4-28",
@@ -1788,6 +2011,54 @@ window.QUIZ_DATA = {
       ],
       "answer": 1,
       "explanation": "Sự kiện pháp lý gồm cả hành vi pháp lý (hợp pháp hoặc không hợp pháp) và sự biến pháp lý — những biến cố không phụ thuộc vào hành vi con người như thiên tai, cái chết."
+    },
+    {
+      "id": "b4-32",
+      "chapter": 4,
+      "kind": "mcq",
+      "scenario": true,
+      "source": "Tình huống thực tế",
+      "prompt": "Anh A và chị B ký hợp đồng mua bán xe máy. Việc ký kết hợp đồng giữa hai bên được xem là gì trong quan hệ pháp luật dân sự?",
+      "options": [
+        "Sự biến pháp lý.",
+        "Sự kiện pháp lý (hành vi pháp lý) làm phát sinh quan hệ pháp luật dân sự.",
+        "Quy phạm pháp luật.",
+        "Văn bản áp dụng pháp luật."
+      ],
+      "answer": 1,
+      "explanation": "Hợp đồng được xác lập bởi hành vi của các bên — hành vi pháp lý, thuộc sự kiện pháp lý, làm phát sinh quyền và nghĩa vụ của A và B."
+    },
+    {
+      "id": "b4-33",
+      "chapter": 4,
+      "kind": "mcq",
+      "scenario": true,
+      "source": "Tình huống thực tế",
+      "prompt": "Anh C nhặt được chiếc ví do anh D đánh rơi và giữ lại. Anh D yêu cầu C trả lại tài sản. Nghĩa vụ hoàn trả tài sản của C thuộc yếu tố nào của quan hệ pháp luật?",
+      "options": [
+        "Chủ thể.",
+        "Khách thể.",
+        "Nội dung của quan hệ pháp luật.",
+        "Sự kiện pháp lý."
+      ],
+      "answer": 2,
+      "explanation": "Nội dung quan hệ pháp luật gồm quyền và nghĩa vụ pháp lý của các chủ thể. Nghĩa vụ hoàn trả tài sản là nghĩa vụ pháp lý của C, thuộc nội dung; tài sản là khách thể."
+    },
+    {
+      "id": "b4-34",
+      "chapter": 4,
+      "kind": "mcq",
+      "scenario": true,
+      "source": "Tình huống thực tế",
+      "prompt": "Chủ quán ăn từ chối bán rượu bia cho một học sinh 16 tuổi vì pháp luật cấm bán rượu bia cho người dưới 18 tuổi. Hành vi của chủ quán thuộc hình thức thực hiện pháp luật nào?",
+      "options": [
+        "Tuân thủ pháp luật.",
+        "Thi hành pháp luật.",
+        "Sử dụng pháp luật.",
+        "Áp dụng pháp luật."
+      ],
+      "answer": 0,
+      "explanation": "Chủ quán kiềm chế không thực hiện hành vi mà pháp luật cấm (bán rượu bia cho người dưới 18 tuổi) — biểu hiện của tuân thủ pháp luật."
     },
     {
       "id": "b5-01",
@@ -2072,7 +2343,8 @@ window.QUIZ_DATA = {
         "Vô ý do quá tự tin."
       ],
       "answer": 0,
-      "explanation": "A chuẩn bị axit và cố ý tạt B; A nhận thức rõ hành vi nguy hiểm và mong muốn gây thương tích, nên là lỗi cố ý trực tiếp."
+      "explanation": "A chuẩn bị axit và cố ý tạt B; A nhận thức rõ hành vi nguy hiểm và mong muốn gây thương tích, nên là lỗi cố ý trực tiếp.",
+      "scenario": true
     },
     {
       "id": "b5-20",
@@ -2087,7 +2359,8 @@ window.QUIZ_DATA = {
         "Cả A, B đều sai."
       ],
       "answer": 1,
-      "explanation": "Động cơ là lý do thúc đẩy hành vi — ở đây là trốn tránh nghĩa vụ trả nợ; việc tước đoạt tính mạng là hành vi, mục đích hoặc hậu quả."
+      "explanation": "Động cơ là lý do thúc đẩy hành vi — ở đây là trốn tránh nghĩa vụ trả nợ; việc tước đoạt tính mạng là hành vi, mục đích hoặc hậu quả.",
+      "scenario": true
     },
     {
       "id": "b5-21",
@@ -2117,7 +2390,8 @@ window.QUIZ_DATA = {
         "Cả A, B, C đều sai."
       ],
       "answer": 1,
-      "explanation": "Khách thể là quan hệ xã hội bị xâm hại — quyền sở hữu, quyền bất khả xâm phạm về tài sản của B; chiếc xe máy là đối tượng tác động."
+      "explanation": "Khách thể là quan hệ xã hội bị xâm hại — quyền sở hữu, quyền bất khả xâm phạm về tài sản của B; chiếc xe máy là đối tượng tác động.",
+      "scenario": true
     },
     {
       "id": "b5-23",
@@ -2192,7 +2466,8 @@ window.QUIZ_DATA = {
         "Vô ý do cẩu thả."
       ],
       "answer": 1,
-      "explanation": "Người thợ nhận thức rõ nguy cơ chết người có thể xảy ra nhưng không mong muốn, vẫn để mặc hậu quả xảy ra — lỗi cố ý gián tiếp."
+      "explanation": "Người thợ nhận thức rõ nguy cơ chết người có thể xảy ra nhưng không mong muốn, vẫn để mặc hậu quả xảy ra — lỗi cố ý gián tiếp.",
+      "scenario": true
     },
     {
       "id": "b5-28",
@@ -2252,7 +2527,8 @@ window.QUIZ_DATA = {
         "Trách nhiệm pháp lý hình sự."
       ],
       "answer": 3,
-      "explanation": "Hành vi gây ô nhiễm môi trường nghiêm trọng có thể cấu thành tội phạm; BLHS 2015 quy định pháp nhân thương mại phải chịu trách nhiệm hình sự về một số tội, trong đó có tội gây ô nhiễm môi trường."
+      "explanation": "Hành vi gây ô nhiễm môi trường nghiêm trọng có thể cấu thành tội phạm; BLHS 2015 quy định pháp nhân thương mại phải chịu trách nhiệm hình sự về một số tội, trong đó có tội gây ô nhiễm môi trường.",
+      "scenario": true
     },
     {
       "id": "b5-32",
@@ -2297,7 +2573,8 @@ window.QUIZ_DATA = {
         "Trách nhiệm kỷ luật."
       ],
       "answer": 3,
-      "explanation": "Uống rượu, chơi bài trong giảng đường vi phạm nội quy, quy chế của nhà trường nên A phải chịu trách nhiệm kỷ luật."
+      "explanation": "Uống rượu, chơi bài trong giảng đường vi phạm nội quy, quy chế của nhà trường nên A phải chịu trách nhiệm kỷ luật.",
+      "scenario": true
     },
     {
       "id": "b5-35",
@@ -2312,7 +2589,8 @@ window.QUIZ_DATA = {
         "Trách nhiệm kỷ luật."
       ],
       "answer": 0,
-      "explanation": "Trộm cắp tài sản trị giá từ 2.000.000 đồng trở lên có thể cấu thành tội trộm cắp tài sản theo BLHS 2015, nên A phải chịu trách nhiệm hình sự."
+      "explanation": "Trộm cắp tài sản trị giá từ 2.000.000 đồng trở lên có thể cấu thành tội trộm cắp tài sản theo BLHS 2015, nên A phải chịu trách nhiệm hình sự.",
+      "scenario": true
     },
     {
       "id": "b5-36",
@@ -2402,7 +2680,8 @@ window.QUIZ_DATA = {
         "Trách nhiệm kỷ luật."
       ],
       "answer": 2,
-      "explanation": "Vi phạm nghĩa vụ trả nợ theo hợp đồng tín dụng là vi phạm nghĩa vụ dân sự, dẫn đến trách nhiệm dân sự (trả nợ, lãi, bồi thường thiệt hại nếu có)."
+      "explanation": "Vi phạm nghĩa vụ trả nợ theo hợp đồng tín dụng là vi phạm nghĩa vụ dân sự, dẫn đến trách nhiệm dân sự (trả nợ, lãi, bồi thường thiệt hại nếu có).",
+      "scenario": true
     },
     {
       "id": "b5-42",
@@ -2513,6 +2792,54 @@ window.QUIZ_DATA = {
       ],
       "answer": 1,
       "explanation": "Với lỗi vô ý do cẩu thả, chủ thể không thấy trước hậu quả nguy hiểm dù có thể và cần phải thấy trước; vì vậy không thấy trước không đồng nghĩa với không có lỗi."
+    },
+    {
+      "id": "b5-50",
+      "chapter": 5,
+      "kind": "mcq",
+      "scenario": true,
+      "source": "Tình huống thực tế",
+      "prompt": "A 13 tuổi trộm cắp tài sản trị giá 20 triệu đồng. Nhận định nào sau đây đúng về trách nhiệm pháp lý của A?",
+      "options": [
+        "A phải chịu trách nhiệm hình sự như người đủ 18 tuổi.",
+        "A không phải chịu trách nhiệm hình sự vì chưa đủ 14 tuổi; việc bồi thường thiệt hại có thể do cha mẹ hoặc người giám hộ thực hiện theo luật dân sự.",
+        "A chỉ phải chịu trách nhiệm kỷ luật.",
+        "A phải chịu trách nhiệm hành chính về mọi hành vi."
+      ],
+      "answer": 1,
+      "explanation": "BLHS 2015 quy định người từ đủ 14 tuổi trở lên mới phải chịu trách nhiệm hình sự (đối với các tội luật định); người dưới 14 tuổi không phải chịu trách nhiệm hình sự. Cha mẹ, người giám hộ có thể phải bồi thường thiệt hại theo BLDS."
+    },
+    {
+      "id": "b5-51",
+      "chapter": 5,
+      "kind": "mcq",
+      "scenario": true,
+      "source": "Tình huống thực tế",
+      "prompt": "B lái ô tô vượt đèn đỏ, bị cảnh sát giao thông yêu cầu dừng xe. B đưa 50.000.000 đồng cho cảnh sát giao thông để được bỏ qua lỗi; người này nhận tiền. Nhận định nào sau đây đúng?",
+      "options": [
+        "Hành vi của B chỉ bị xử phạt hành chính về lỗi vượt đèn đỏ.",
+        "Hành vi đưa, nhận tiền có thể bị truy cứu trách nhiệm hình sự về tội đưa hối lộ, nhận hối lộ; người nhận còn có thể bị xử lý kỷ luật.",
+        "Chỉ cảnh sát giao thông phải chịu trách nhiệm, B không phải chịu trách nhiệm gì.",
+        "Cả hai chỉ phải chịu trách nhiệm dân sự."
+      ],
+      "answer": 1,
+      "explanation": "Ngoài vi phạm hành chính về giao thông, với số tiền lớn, hành vi đưa tiền để được bỏ qua vi phạm và hành vi nhận tiền có dấu hiệu cấu thành tội đưa hối lộ, nhận hối lộ theo BLHS; cán bộ nhận tiền còn có thể bị xử lý kỷ luật."
+    },
+    {
+      "id": "b5-52",
+      "chapter": 5,
+      "kind": "mcq",
+      "scenario": true,
+      "source": "Tình huống thực tế",
+      "prompt": "Một người mắc bệnh tâm thần thực hiện hành vi gây thiệt hại cho người khác trong khi không có khả năng nhận thức hoặc điều khiển hành vi của mình. Nhận định nào sau đây đúng?",
+      "options": [
+        "Người đó vẫn phải chịu trách nhiệm hình sự vì đã gây thiệt hại.",
+        "Người đó không bị coi là vi phạm pháp luật vì không có năng lực trách nhiệm pháp lý.",
+        "Người đó chỉ phải bồi thường thiệt hại, không bị coi là vi phạm pháp luật nên không có trách nhiệm gì.",
+        "Người đó phải chịu trách nhiệm hành chính về mọi hành vi."
+      ],
+      "answer": 1,
+      "explanation": "Chủ thể vi phạm pháp luật phải có năng lực trách nhiệm pháp lý. Người thực hiện hành vi trong tình trạng không có khả năng nhận thức hoặc điều khiển hành vi do bệnh tâm thần không phải chịu trách nhiệm hình sự; có thể bị áp dụng biện pháp bắt buộc chữa bệnh và trách nhiệm bồi thường dân sự của người giám hộ theo luật."
     },
     {
       "id": "b6-01",
@@ -2647,7 +2974,8 @@ window.QUIZ_DATA = {
         "Ngành Luật Tố tụng Dân sự."
       ],
       "answer": 1,
-      "explanation": "Thế chấp tài sản để bảo đảm nghĩa vụ trả nợ là biện pháp bảo đảm thực hiện nghĩa vụ dân sự, thuộc Luật Dân sự."
+      "explanation": "Thế chấp tài sản để bảo đảm nghĩa vụ trả nợ là biện pháp bảo đảm thực hiện nghĩa vụ dân sự, thuộc Luật Dân sự.",
+      "scenario": true
     },
     {
       "id": "b6-10",
@@ -2767,7 +3095,8 @@ window.QUIZ_DATA = {
         "Ngành Luật Tố tụng Hình sự."
       ],
       "answer": 2,
-      "explanation": "A khởi kiện B ra Tòa án để giải quyết tranh chấp hợp đồng thuê nhà — đây là vụ án dân sự, chịu sự điều chỉnh của Luật Tố tụng Dân sự (và Luật Dân sự về nội dung)."
+      "explanation": "A khởi kiện B ra Tòa án để giải quyết tranh chấp hợp đồng thuê nhà — đây là vụ án dân sự, chịu sự điều chỉnh của Luật Tố tụng Dân sự (và Luật Dân sự về nội dung).",
+      "scenario": true
     },
     {
       "id": "b6-18",
@@ -2782,7 +3111,8 @@ window.QUIZ_DATA = {
         "Cả A, B, C đều sai."
       ],
       "answer": 1,
-      "explanation": "Khởi kiện quyết định hành chính của UBND về thu hồi đất là vụ án hành chính, thuộc Luật Tố tụng Hành chính."
+      "explanation": "Khởi kiện quyết định hành chính của UBND về thu hồi đất là vụ án hành chính, thuộc Luật Tố tụng Hành chính.",
+      "scenario": true
     },
     {
       "id": "b6-19",
@@ -3116,6 +3446,54 @@ window.QUIZ_DATA = {
       ],
       "answer": 1,
       "explanation": "Thẩm quyền của cơ quan nhà nước do pháp luật quy định; Quốc hội ban hành luật nhưng thẩm quyền cụ thể được xác định bởi hệ thống pháp luật, không phải quyết định riêng của Quốc hội."
+    },
+    {
+      "id": "b6-42",
+      "chapter": 6,
+      "kind": "mcq",
+      "scenario": true,
+      "source": "Tình huống thực tế",
+      "prompt": "Công ty X ký hợp đồng cung cấp dịch vụ cho Công ty Y. Công ty Y không thanh toán đúng hạn nên Công ty X khởi kiện đòi tiền. Quan hệ tranh chấp này chủ yếu chịu sự điều chỉnh của ngành luật nào?",
+      "options": [
+        "Luật Hình sự.",
+        "Luật Dân sự (và pháp luật tố tụng dân sự khi giải quyết tại Tòa án).",
+        "Luật Hiến pháp.",
+        "Luật Hành chính."
+      ],
+      "answer": 1,
+      "explanation": "Tranh chấp về quyền, nghĩa vụ hợp đồng giữa các chủ thể bình đẳng được điều chỉnh bởi Luật Dân sự (hoặc Luật Thương mại nếu có yếu tố thương mại) và được giải quyết theo thủ tục tố tụng dân sự."
+    },
+    {
+      "id": "b6-43",
+      "chapter": 6,
+      "kind": "mcq",
+      "scenario": true,
+      "source": "Tình huống thực tế",
+      "prompt": "Anh A điều khiển xe máy không đội mũ bảo hiểm, bị cảnh sát giao thông lập biên bản xử phạt vi phạm hành chính. Quan hệ giữa anh A và cảnh sát giao thông chịu sự điều chỉnh của ngành luật nào?",
+      "options": [
+        "Luật Dân sự.",
+        "Luật Hành chính.",
+        "Luật Lao động.",
+        "Luật Hình sự."
+      ],
+      "answer": 1,
+      "explanation": "Đây là quan hệ quản lý nhà nước về trật tự, an toàn giao thông; hành vi bị xử phạt vi phạm hành chính nên thuộc Luật Hành chính."
+    },
+    {
+      "id": "b6-44",
+      "chapter": 6,
+      "kind": "mcq",
+      "scenario": true,
+      "source": "Tình huống thực tế",
+      "prompt": "Vợ chồng anh A, chị B có một chiếc xe máy là tài sản chung. Anh A tự ý bán xe cho người khác mà không có ý kiến của chị B. Chị B tranh chấp với anh A về giao dịch này. Quan hệ tranh chấp chủ yếu do ngành luật nào điều chỉnh?",
+      "options": [
+        "Luật Hình sự.",
+        "Luật Hành chính.",
+        "Luật Hôn nhân và Gia đình (và Luật Dân sự về giao dịch liên quan đến tài sản chung của vợ chồng).",
+        "Luật Quốc tế."
+      ],
+      "answer": 2,
+      "explanation": "Quan hệ tài sản giữa vợ chồng thuộc Luật Hôn nhân và Gia đình; giao dịch đối với tài sản chung còn chịu sự điều chỉnh của Luật Dân sự về đại diện, quyền sở hữu và giao dịch dân sự."
     }
   ]
 };

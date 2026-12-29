@@ -35,6 +35,10 @@
   const clamp = (n, min, max) => Math.min(Math.max(n, min), max);
   const plural = (n, word) => `${n} ${word}`;
   const answerLabel = (q, index) => (q.kind === 'tf' ? q.options[index] : LETTERS[index]);
+  const scoreFromCorrect = (correct) => Math.round(correct * EXAM_POINTS * 10) / 10;
+  const formatScore = (score) => score.toFixed(1).replace('.', ',');
+  const formatMaxScore = () => String(EXAM_MAX_SCORE).replace('.', ',');
+  const formatPoints = () => String(EXAM_POINTS).replace('.', ',');
 
   /* ---------------------------------------------------------------------
      Data indexes
@@ -48,6 +52,8 @@
   const mockQuestions = mock.questionIds.map((id) => byId.get(id)).filter(Boolean);
   const EXAM_TOTAL = mockQuestions.length;
   const EXAM_DURATION_MS = mock.durationMinutes * 60 * 1000;
+  const EXAM_POINTS = Number(mock.pointsPerQuestion) || 0.25;
+  const EXAM_MAX_SCORE = Number(mock.maxScore) || 10;
 
   /* ---------------------------------------------------------------------
      Storage
@@ -150,6 +156,7 @@
       case 'todo': return qs.filter((q) => !store.progress[q.id]).map((q) => q.id);
       case 'wrong': return qs.filter((q) => store.progress[q.id] && !store.progress[q.id].correct).map((q) => q.id);
       case 'saved': return qs.filter((q) => store.bookmarks.includes(q.id)).map((q) => q.id);
+      case 'scenario': return qs.filter((q) => q.scenario === true).map((q) => q.id);
       default: return qs.map((q) => q.id);
     }
   }
@@ -312,7 +319,7 @@
 
     const noteEl = $('[data-last-result-note]');
     if (noteEl) {
-      if (store.lastResult) noteEl.textContent = `Lần gần nhất: ${store.lastResult.correct}/${store.lastResult.total} câu.`;
+      if (store.lastResult) noteEl.textContent = `Lần gần nhất: ${formatScore(scoreFromCorrect(store.lastResult.correct))}/${formatMaxScore()} điểm (${store.lastResult.correct}/${store.lastResult.total} câu).`;
       else noteEl.textContent = 'Không cần đăng nhập.';
     }
   }
@@ -468,7 +475,7 @@
       </div>
       <nav class="sidebar-list" aria-label="Các bài học">${items}</nav>
       <div class="sidebar-links">
-        <a class="sidebar-exam" href="#thi-thu"><span>Thi thử đề minh họa</span>${ICON.arrowRight}</a>
+        <a class="sidebar-exam" href="#thi-thu"><span>Thi thử 40 câu</span>${ICON.arrowRight}</a>
         <a class="sidebar-home" href="#trang-chu">Về trang chủ</a>
         <button class="text-btn" type="button" data-act="reset-all">Xoá toàn bộ tiến độ</button>
       </div>`;
@@ -502,10 +509,12 @@
       all: qs.length,
       todo: qs.filter((q) => !store.progress[q.id]).length,
       wrong: qs.filter((q) => store.progress[q.id] && !store.progress[q.id].correct).length,
-      saved: qs.filter((q) => store.bookmarks.includes(q.id)).length
+      saved: qs.filter((q) => store.bookmarks.includes(q.id)).length,
+      scenario: qs.filter((q) => q.scenario === true).length
     };
     const filters = [
       ['all', 'Tất cả'],
+      ['scenario', 'Tình huống'],
       ['todo', 'Chưa làm'],
       ['wrong', 'Câu sai'],
       ['saved', 'Đã lưu']
@@ -538,6 +547,11 @@
         label: 'Đã lưu',
         title: 'Chưa lưu câu nào.',
         body: 'Bấm “Lưu câu này” ở góc phải mỗi câu hỏi để gom những câu cần xem lại vào đây.'
+      },
+      scenario: {
+        label: 'Tình huống',
+        title: 'Bài này chưa có câu tình huống.',
+        body: 'Các câu hỏi tình huống thực tế sẽ xuất hiện ở đây để bạn luyện vận dụng.'
       }
     }[state.filter] || { label: 'Danh sách trống', title: 'Chưa có câu hỏi.', body: 'Thử chọn một bộ lọc khác.' };
     return `
@@ -556,7 +570,7 @@
     const p = store.progress[q.id];
     const answered = !!p;
     const selected = p ? p.selected : null;
-    const kindLabel = q.kind === 'tf' ? 'Đúng / Sai' : 'Trắc nghiệm';
+    const kindLabel = q.scenario === true ? 'Tình huống thực tế' : (q.kind === 'tf' ? 'Đúng / Sai' : 'Trắc nghiệm');
     const saved = isBookmarked(q.id);
     const options = q.options.map((text, i) => {
       let cls = 'option';
@@ -693,11 +707,11 @@
 
     let note;
     if (s.answered === 0) note = 'Quay lại làm từ câu đầu tiên để bắt đầu ghi nhận kết quả cho bài này.';
-    else if (s.wrong === 0 && s.unanswered === 0) note = 'Không sai câu nào. Bạn có thể chuyển sang bài tiếp theo hoặc thử sức với đề minh họa.';
+    else if (s.wrong === 0 && s.unanswered === 0) note = 'Không sai câu nào. Bạn có thể chuyển sang bài tiếp theo hoặc thử sức với đề thi thử 40 câu.';
     else if (s.wrong > 0 && s.unanswered === 0) note = `Còn ${plural(s.wrong, 'câu sai')} cần xem lại. Làm lại ngay khi còn nhớ lý do, rồi chuyển bài.`;
     else note = `Còn ${plural(s.unanswered, 'câu chưa làm')}. Hoàn thành nốt để bảng tổng kết đủ cả bài.`;
 
-    const nextLabel = nextChapter ? `Sang bài ${nextChapter.id}` : 'Thi thử đề minh họa';
+    const nextLabel = nextChapter ? `Sang bài ${nextChapter.id}` : 'Thi thử 40 câu';
     const nextHref = nextChapter ? `#${nextChapter.slug}` : '#thi-thu';
 
     let primary = '';
@@ -710,7 +724,7 @@
     }
     const secondary = s.unanswered > 0 || s.wrong > 0
       ? `<a class="btn btn--secondary" href="${nextHref}">${nextLabel}</a>`
-      : (nextChapter ? '<a class="btn btn--secondary" href="#thi-thu">Thi thử đề minh họa</a>' : '<a class="btn btn--secondary" href="#lo-trinh">Về lộ trình</a>');
+      : (nextChapter ? '<a class="btn btn--secondary" href="#thi-thu">Thi thử 40 câu</a>' : '<a class="btn btn--secondary" href="#lo-trinh">Về lộ trình</a>');
 
     return `
       <section class="summary-card" aria-labelledby="summaryTitle">
@@ -925,6 +939,7 @@
       answers: normalized,
       correct,
       total: EXAM_TOTAL,
+      score: scoreFromCorrect(correct),
       elapsedSec: Math.max(0, Math.round(elapsedSec || 0)),
       date: date || new Date().toISOString(),
       auto: !!auto,
@@ -1045,7 +1060,7 @@
     updateBeforeUnloadGuard();
     const title = $('.result-title', els.examRoot);
     if (title) title.focus({ preventScroll: true });
-    announce(`Đã nộp bài. Kết quả ${result.correct} trên ${result.total} câu đúng.`);
+    announce(`Đã nộp bài. Kết quả ${result.correct} trên ${result.total} câu đúng, ${formatScore(result.score)} trên ${formatMaxScore()} điểm.`);
   }
 
   function updateBeforeUnloadGuard() {
@@ -1088,7 +1103,7 @@
     else els.examRoot.innerHTML = buildExamIntroHTML();
     document.title = state.exam.phase === 'active'
       ? 'Đang làm bài thi thử — Ôn thi PLĐC'
-      : (state.exam.phase === 'result' ? 'Kết quả thi thử — Ôn thi PLĐC' : 'Thi thử đề minh họa — Ôn thi PLĐC');
+      : (state.exam.phase === 'result' ? 'Kết quả thi thử — Ôn thi PLĐC' : 'Thi thử 40 câu — Ôn thi PLĐC');
     refreshGlobalUI();
     if (state.exam.phase === 'active' && state.view === 'exam') {
       const remaining = state.exam.endsAt - Date.now();
@@ -1105,10 +1120,18 @@
     const lr = store.lastResult;
     const lastBlock = lr
       ? `<div class="last-result">
-          <p>Lần gần nhất: <strong>${lr.correct}/${lr.total} câu</strong> · ${formatElapsed(lr.elapsedSec)}${formatDate(lr.date) ? ` · ${formatDate(lr.date)}` : ''}</p>
+          <p>Lần gần nhất: <strong>${formatScore(scoreFromCorrect(lr.correct))}/${formatMaxScore()} điểm</strong> · ${lr.correct}/${lr.total} câu · ${formatElapsed(lr.elapsedSec)}${formatDate(lr.date) ? ` · ${formatDate(lr.date)}` : ''}</p>
           <button class="text-btn" type="button" data-act="view-last-result">Xem lại kết quả gần nhất</button>
         </div>`
       : '';
+    const blueprintRows = chapters.map((c) => {
+      const count = mock.chapterDistribution ? mock.chapterDistribution[String(c.id)] || 0 : 0;
+      return `<li>
+        <span class="blueprint-num">${pad2(c.id)}</span>
+        <span class="blueprint-name">${esc(c.short)}</span>
+        <span class="blueprint-count">${count} câu</span>
+      </li>`;
+    }).join('');
     return `
       <div class="exam-intro">
         <p class="eyebrow">Thi thử · ${esc(DATA.course.code)}</p>
@@ -1117,21 +1140,29 @@
         <dl class="exam-facts">
           <div><dt>Số câu hỏi</dt><dd>${EXAM_TOTAL} câu</dd></div>
           <div><dt>Thời gian</dt><dd>${mock.durationMinutes} phút</dd></div>
-          <div><dt>Hình thức</dt><dd>Chọn 1 trong 4 đáp án</dd></div>
+          <div><dt>Điểm mỗi câu đúng</dt><dd>${formatPoints()} điểm</dd></div>
         </dl>
+        <section class="exam-blueprint" aria-labelledby="examBlueprintTitle">
+          <div class="exam-blueprint__head">
+            <h2 id="examBlueprintTitle">Cấu trúc đề</h2>
+            <p>${EXAM_TOTAL} câu · ${mock.durationMinutes} phút · 20% dễ, 60% trung bình, 20% khó</p>
+          </div>
+          <ol class="blueprint-list">${blueprintRows}</ol>
+        </section>
         <div class="exam-rules">
           <h2>Trước khi bắt đầu</h2>
           <ol>
-            <li><span>01</span><p>Mỗi câu chọn một đáp án. Bạn có thể đổi đáp án trước khi nộp bài.</p></li>
+            <li><span>01</span><p>Mỗi câu có 04 lựa chọn và 01 đáp án đúng. Bạn có thể đổi đáp án trước khi nộp bài.</p></li>
             <li><span>02</span><p>Đánh dấu câu để xem lại; bảng câu hỏi cho biết câu nào đã trả lời.</p></li>
-            <li><span>03</span><p>Hết ${mock.durationMinutes} phút, bài được nộp tự động. Đáp án và giải thích chỉ mở sau khi nộp.</p></li>
+            <li><span>03</span><p>Mỗi câu đúng được ${formatPoints()} điểm; câu sai hoặc bỏ trống được 0 điểm. Điểm bài thi làm tròn đến một chữ số thập phân.</p></li>
+            <li><span>04</span><p>Hết ${mock.durationMinutes} phút, bài được nộp tự động. Đáp án và giải thích chỉ mở sau khi nộp.</p></li>
           </ol>
         </div>
         <div class="exam-intro__actions">
           <button class="btn btn--primary" type="button" data-act="start-exam">Bắt đầu làm bài ${ICON.arrowRight}</button>
         </div>
         ${lastBlock}
-        <p class="exam-source">Bộ câu hỏi và đáp án theo đề minh họa của Viện Đào tạo số và Khảo thí, Đại học Quốc gia Hà Nội.</p>
+        <p class="exam-source">Dạng thức theo Quyết định số 4493/QĐ-ĐHQGHN ngày 24/11/2023 của Giám đốc Đại học Quốc gia Hà Nội. Bộ câu hỏi thử được biên tập từ ngân hàng ôn tập học phần.</p>
       </div>`;
   }
 
@@ -1144,7 +1175,7 @@
     const answeredCount = e.answers.filter((a) => a !== null).length;
     const flagged = e.flagged.has(idx);
     const remaining = Math.max(0, e.endsAt - Date.now());
-    const kindLabel = q.kind === 'tf' ? 'Đúng / Sai' : 'Trắc nghiệm';
+    const kindLabel = q.scenario === true ? 'Tình huống thực tế' : (q.kind === 'tf' ? 'Đúng / Sai' : 'Trắc nghiệm');
 
     const options = q.options.map((text, i) => {
       const isSel = selected === i;
@@ -1262,9 +1293,10 @@
     const result = state.exam.result || computeExamResult([], 0, new Date().toISOString(), false);
     const answeredCount = result.answers.filter((a) => a !== null).length;
     const unanswered = result.total - answeredCount;
-    const pct = result.total ? Math.round((result.correct / result.total) * 100) : 0;
+    const scoreValue = result.score != null ? result.score : scoreFromCorrect(result.correct);
+    const scoreText = formatScore(scoreValue);
     const leadPrefix = result.auto ? 'Hết giờ làm bài. ' : '';
-    const lead = `${leadPrefix}Đã trả lời ${answeredCount}/${result.total} câu trong ${formatElapsed(result.elapsedSec)}. Đáp án và giải thích ở bên dưới; câu sai được mở sẵn.`;
+    const lead = `${leadPrefix}Đúng ${result.correct}/${result.total} câu, trả lời ${answeredCount}/${result.total} câu trong ${formatElapsed(result.elapsedSec)}. Đáp án và giải thích ở bên dưới; câu sai được mở sẵn.`;
 
     const breakdownRows = chapters.map((c) => {
       const row = result.byChapter && result.byChapter.get(c.id);
@@ -1300,7 +1332,7 @@
           <span class="review-caret" aria-hidden="true">${ICON.chevron}</span>
         </summary>
         <div class="review-body">
-          <p class="review-answers">Bài ${pad2(q.chapter)} · ${esc(chapter ? chapter.short : '')} <span class="q-sep" aria-hidden="true"></span> Bạn chọn <strong>${chosenText}</strong> <span class="q-sep" aria-hidden="true"></span> Đáp án đúng <strong>${correctText}</strong></p>
+          <p class="review-answers">Bài ${pad2(q.chapter)} · ${esc(chapter ? chapter.short : '')}${q.scenario === true ? ' · Tình huống' : ''} <span class="q-sep" aria-hidden="true"></span> Bạn chọn <strong>${chosenText}</strong> <span class="q-sep" aria-hidden="true"></span> Đáp án đúng <strong>${correctText}</strong></p>
           <div class="review-options">${options}</div>
           <div class="feedback ${correct ? 'is-correct' : 'is-wrong'}">
             <div class="feedback-head">
@@ -1318,7 +1350,7 @@
         <div class="result-head">
           <div>
             <p class="eyebrow">Kết quả thi thử · ${esc(DATA.course.code)}</p>
-            <h1 class="result-title" tabindex="-1">Bạn đúng <span>${result.correct}</span>/${result.total} câu.</h1>
+            <h1 class="result-title" tabindex="-1">Bạn được <span>${scoreText}</span>/${formatMaxScore()} điểm.</h1>
             <p class="result-lead">${esc(lead)}</p>
           </div>
           <div class="result-actions">
@@ -1327,10 +1359,10 @@
           </div>
         </div>
         <dl class="result-stats">
+          <div class="result-stat"><dt>Điểm bài thi</dt><dd>${scoreText}/${formatMaxScore()}</dd></div>
+          <div class="result-stat"><dt>Số câu đúng</dt><dd>${result.correct}/${result.total}</dd></div>
           <div class="result-stat"><dt>Thời gian làm bài</dt><dd>${formatElapsed(result.elapsedSec)}</dd></div>
-          <div class="result-stat"><dt>Đã trả lời</dt><dd>${answeredCount}/${result.total}</dd></div>
           <div class="result-stat"><dt>Bỏ trống</dt><dd>${unanswered}</dd></div>
-          <div class="result-stat"><dt>Tỉ lệ đúng</dt><dd>${pct}%</dd></div>
         </dl>
         <div class="result-breakdown" aria-label="Kết quả theo bài">${breakdownRows}</div>
         <div class="review-head">

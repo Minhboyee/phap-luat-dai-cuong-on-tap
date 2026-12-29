@@ -1,0 +1,69 @@
+{
+  "slug": "thi-thu",
+  "title": "Đề thi thử THL1057",
+  "description": "40 câu trắc nghiệm trong 60 phút, theo dạng thức đề thi kết thúc học phần Nhà nước và Pháp luật đại cương của Đại học Quốc gia Hà Nội.",
+  "durationMinutes": 60,
+  "totalQuestions": 40,
+  "pointsPerQuestion": 0.25,
+  "maxScore": 10,
+  "chapterDistribution": {
+    "1": 6,
+    "2": 8,
+    "3": 6,
+    "4": 6,
+    "5": 6,
+    "6": 8
+  },
+  "difficultyDistribution": {
+    "easy": 8,
+    "medium": 24,
+    "hard": 8
+  },
+  "items": [
+    { "id": "b1-23", "difficulty": "easy" },
+    { "id": "b1-06", "difficulty": "medium" },
+    { "id": "b1-17", "difficulty": "hard" },
+    { "id": "b1-02", "difficulty": "easy" },
+    { "id": "b1-24", "difficulty": "medium" },
+    { "id": "b1-18", "difficulty": "medium" },
+
+    { "id": "b2-14", "difficulty": "easy" },
+    { "id": "b2-31", "difficulty": "medium" },
+    { "id": "b2-17", "difficulty": "hard" },
+    { "id": "b2-25", "difficulty": "medium" },
+    { "id": "b2-16", "difficulty": "easy" },
+    { "id": "b2-33", "difficulty": "medium" },
+    { "id": "b2-26", "difficulty": "hard" },
+    { "id": "b2-23", "difficulty": "medium" },
+
+    { "id": "b3-36", "difficulty": "easy" },
+    { "id": "b3-34", "difficulty": "medium" },
+    { "id": "b3-11", "difficulty": "hard" },
+    { "id": "b3-08", "difficulty": "medium" },
+    { "id": "b3-35", "difficulty": "medium" },
+    { "id": "b3-28", "difficulty": "medium" },
+
+    { "id": "b4-32", "difficulty": "easy" },
+    { "id": "b4-12", "difficulty": "medium" },
+    { "id": "b4-27", "difficulty": "hard" },
+    { "id": "b4-14", "difficulty": "medium" },
+    { "id": "b4-33", "difficulty": "medium" },
+    { "id": "b4-34", "difficulty": "medium" },
+
+    { "id": "b5-43", "difficulty": "easy" },
+    { "id": "b5-02", "difficulty": "medium" },
+    { "id": "b5-27", "difficulty": "hard" },
+    { "id": "b5-23", "difficulty": "medium" },
+    { "id": "b5-50", "difficulty": "medium" },
+    { "id": "b5-52", "difficulty": "medium" },
+
+    { "id": "b6-43", "difficulty": "easy" },
+    { "id": "b6-07", "difficulty": "medium" },
+    { "id": "b6-18", "difficulty": "hard" },
+    { "id": "b6-22", "difficulty": "medium" },
+    { "id": "b6-30", "difficulty": "medium" },
+    { "id": "b6-17", "difficulty": "medium" },
+    { "id": "b6-33", "difficulty": "hard" },
+    { "id": "b6-44", "difficulty": "medium" }
+  ]
+}

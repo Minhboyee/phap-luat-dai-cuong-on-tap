@@ -275,7 +275,12 @@
     "kind": "mcq",
     "source": "Ngân hàng 450 câu",
     "prompt": "Theo quan điểm chủ nghĩa Mác – Lênin, “…… là hệ thống các quy tắc xử sự do nhà nước ban hành và bảo đảm thực hiện, thể hiện ý chí của giai cấp thống trị trong xã hội, là nhân tố điều chỉnh các quan hệ xã hội”.",
-    "options": ["Văn bản áp dụng pháp luật.", "Văn bản quy phạm pháp luật.", "Pháp luật.", "Quy phạm pháp luật."],
+    "options": [
+      "Văn bản áp dụng pháp luật.",
+      "Văn bản quy phạm pháp luật.",
+      "Pháp luật.",
+      "Quy phạm pháp luật."
+    ],
     "answer": 2,
     "explanation": "Đó là khái niệm pháp luật theo quan điểm Mác – Lênin: hệ thống các quy tắc xử sự do nhà nước ban hành, bảo đảm thực hiện, thể hiện ý chí giai cấp thống trị và điều chỉnh quan hệ xã hội."
   },
@@ -300,7 +305,12 @@
     "kind": "mcq",
     "source": "Ngân hàng 450 câu",
     "prompt": "Tính quy phạm phổ biến của pháp luật được hiểu là:",
-    "options": ["Khuôn mẫu.", "Chuẩn mực.", "Ngôn ngữ phải chính xác, hiểu một nghĩa.", "Khuôn mẫu, chuẩn mực cho hành vi."],
+    "options": [
+      "Khuôn mẫu.",
+      "Chuẩn mực.",
+      "Ngôn ngữ phải chính xác, hiểu một nghĩa.",
+      "Khuôn mẫu, chuẩn mực cho hành vi."
+    ],
     "answer": 3,
     "explanation": "Tính quy phạm phổ biến thể hiện ở chỗ pháp luật đưa ra những khuôn mẫu, chuẩn mực cho hành vi của con người, được áp dụng chung và nhiều lần."
   },
@@ -325,7 +335,12 @@
     "kind": "mcq",
     "source": "Ngân hàng 450 câu",
     "prompt": "“…… là hình thức nhà nước thừa nhận một số tập quán đã lưu truyền trong xã hội, phù hợp với lợi ích của giai cấp thống trị và nâng chúng lên thành pháp luật”. Đây là khái niệm:",
-    "options": ["Tiền lệ pháp.", "Văn bản quy phạm pháp luật.", "Tập quán pháp.", "Quy phạm pháp luật."],
+    "options": [
+      "Tiền lệ pháp.",
+      "Văn bản quy phạm pháp luật.",
+      "Tập quán pháp.",
+      "Quy phạm pháp luật."
+    ],
     "answer": 2,
     "explanation": "Tập quán pháp là tập quán đã được nhà nước thừa nhận, nâng lên thành quy tắc xử sự có tính pháp lý và được nhà nước bảo đảm thực hiện."
   },
@@ -335,7 +350,12 @@
     "kind": "mcq",
     "source": "Ngân hàng 450 câu",
     "prompt": "“…… là văn bản do cơ quan nhà nước có thẩm quyền ban hành theo thủ tục, trình tự luật định, trong đó có quy tắc xử sự chung, được nhà nước bảo đảm thực hiện nhằm điều chỉnh các quan hệ xã hội”. Đây là khái niệm:",
-    "options": ["Quy phạm pháp luật.", "Quy phạm xã hội.", "Văn bản quy phạm pháp luật.", "Tiền lệ pháp."],
+    "options": [
+      "Quy phạm pháp luật.",
+      "Quy phạm xã hội.",
+      "Văn bản quy phạm pháp luật.",
+      "Tiền lệ pháp."
+    ],
     "answer": 2,
     "explanation": "Văn bản quy phạm pháp luật do cơ quan nhà nước có thẩm quyền ban hành theo trình tự, thủ tục luật định, chứa quy tắc xử sự chung và được bảo đảm thực hiện."
   },
@@ -345,7 +365,12 @@
     "kind": "mcq",
     "source": "Ngân hàng 450 câu",
     "prompt": "Hình thức pháp luật nào sau đây được thừa nhận là nguồn luật chính thức ở Việt Nam?",
-    "options": ["Tiền lệ pháp.", "Tập quán pháp.", "Quy phạm pháp luật.", "Văn bản quy phạm pháp luật."],
+    "options": [
+      "Tiền lệ pháp.",
+      "Tập quán pháp.",
+      "Quy phạm pháp luật.",
+      "Văn bản quy phạm pháp luật."
+    ],
     "answer": 3,
     "explanation": "Ở Việt Nam, văn bản quy phạm pháp luật là nguồn pháp luật chính thức, chủ yếu; tập quán pháp, án lệ chỉ được áp dụng trong phạm vi, điều kiện luật định."
   },
@@ -370,7 +395,12 @@
     "kind": "mcq",
     "source": "Đề minh họa THL1057",
     "prompt": "Trong hệ thống pháp luật Việt Nam, Bộ luật do cơ quan nào ban hành?",
-    "options": ["Ủy ban Thường vụ Quốc hội.", "Quốc hội.", "Chính phủ.", "Hội đồng Thẩm phán Tòa án nhân dân tối cao."],
+    "options": [
+      "Ủy ban Thường vụ Quốc hội.",
+      "Quốc hội.",
+      "Chính phủ.",
+      "Hội đồng Thẩm phán Tòa án nhân dân tối cao."
+    ],
     "answer": 1,
     "explanation": "Quốc hội ban hành Hiến pháp, luật, bộ luật; Ủy ban Thường vụ Quốc hội ban hành pháp lệnh, nghị quyết."
   },
@@ -395,7 +425,10 @@
     "kind": "tf",
     "source": "Nhận định Đúng/Sai",
     "prompt": "Pháp luật là tiêu chuẩn (chuẩn mực) duy nhất đánh giá hành vi con người.",
-    "options": ["Đúng", "Sai"],
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
     "answer": 1,
     "explanation": "Ngoài pháp luật còn có đạo đức, phong tục, tập quán, tín điều tôn giáo… cùng tham gia đánh giá, điều chỉnh hành vi con người."
   },
@@ -405,7 +438,10 @@
     "kind": "tf",
     "source": "Nhận định Đúng/Sai",
     "prompt": "Pháp luật do Nhà nước ban hành và chỉ được thể hiện bằng hình thức văn bản quy phạm pháp luật.",
-    "options": ["Đúng", "Sai"],
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
     "answer": 1,
     "explanation": "Ngoài văn bản quy phạm pháp luật, pháp luật còn thể hiện qua tập quán pháp, tiền lệ pháp, án lệ… tùy điều kiện pháp lý của từng quốc gia."
   },
@@ -415,7 +451,10 @@
     "kind": "tf",
     "source": "Nhận định Đúng/Sai",
     "prompt": "Tiền lệ pháp không phải là một hình thức pháp luật chính yếu ở Việt Nam.",
-    "options": ["Đúng", "Sai"],
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
     "answer": 0,
     "explanation": "Ở Việt Nam, văn bản quy phạm pháp luật là hình thức pháp luật chủ yếu; tiền lệ pháp chưa phải hình thức chính yếu."
   },
@@ -425,7 +464,10 @@
     "kind": "tf",
     "source": "Nhận định Đúng/Sai",
     "prompt": "Chỉ có pháp luật mới có tính bắt buộc.",
-    "options": ["Đúng", "Sai"],
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
     "answer": 1,
     "explanation": "Các quy phạm xã hội khác cũng có tính bắt buộc trong phạm vi của chúng; pháp luật khác biệt ở tính bắt buộc chung và được bảo đảm bằng quyền lực nhà nước."
   },
@@ -435,8 +477,59 @@
     "kind": "tf",
     "source": "Nhận định Đúng/Sai",
     "prompt": "Tập quán pháp khác với tập quán ở đặc điểm được nhà nước bảo đảm thực hiện.",
-    "options": ["Đúng", "Sai"],
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
     "answer": 0,
     "explanation": "Tập quán pháp là tập quán đã được nhà nước thừa nhận, nâng lên thành quy tắc có tính pháp lý và bảo đảm thực hiện bằng quyền lực nhà nước."
+  },
+  {
+    "id": "b3-34",
+    "chapter": 3,
+    "kind": "mcq",
+    "scenario": true,
+    "source": "Tình huống thực tế",
+    "prompt": "Trong một vụ án dân sự, Tòa án gặp tình huống chưa có luật điều chỉnh, các bên không thỏa thuận được, cũng không có tập quán, án lệ hoặc nguyên tắc pháp luật tương tự để áp dụng. Theo Bộ luật Dân sự năm 2015, Tòa án có thể viện dẫn cơ sở nào?",
+    "options": [
+      "Ý chí chủ quan của Thẩm phán.",
+      "Lẽ công bằng.",
+      "Một quyết định hành chính bất kỳ.",
+      "Thói quen của một bên đương sự."
+    ],
+    "answer": 1,
+    "explanation": "Điều 14 BLDS 2015 cho phép Tòa án áp dụng tập quán, tương tự pháp luật, nguyên tắc cơ bản của pháp luật dân sự, án lệ, lẽ công bằng khi không có quy định của pháp luật; sau khi đã loại trừ các cơ sở còn lại, Tòa án viện dẫn lẽ công bằng để bảo đảm công bằng, công lý."
+  },
+  {
+    "id": "b3-35",
+    "chapter": 3,
+    "kind": "mcq",
+    "scenario": true,
+    "source": "Tình huống thực tế",
+    "prompt": "Một xã vùng cao còn tồn tại tập quán bắt người phụ nữ về làm vợ trái với ý chí của họ. Một số người cho rằng đã là tập quán lâu đời thì đương nhiên được áp dụng. Nhận định nào sau đây đúng?",
+    "options": [
+      "Tập quán nào cũng là tập quán pháp nên phải được áp dụng.",
+      "Tập quán chỉ được áp dụng khi được Nhà nước thừa nhận, không trái pháp luật, không trái đạo đức xã hội và không xâm phạm quyền con người.",
+      "Tập quán được áp dụng nếu đa số dân trong xã đồng ý.",
+      "Tập quán được áp dụng nếu chính quyền xã không phản đối."
+    ],
+    "answer": 1,
+    "explanation": "BLDS 2015 chỉ cho phép áp dụng tập quán khi tập quán được thừa nhận, không trái nguyên tắc của pháp luật, không trái đạo đức xã hội và không xâm phạm quyền, lợi ích hợp pháp của chủ thể khác. Tập quán vi phạm quyền con người không được áp dụng."
+  },
+  {
+    "id": "b3-36",
+    "chapter": 3,
+    "kind": "mcq",
+    "scenario": true,
+    "source": "Tình huống thực tế",
+    "prompt": "Đại hội đồng cổ đông của Công ty X thông qua Điều lệ công ty. Giám đốc cho rằng Điều lệ công ty là văn bản quy phạm pháp luật vì có hiệu lực bắt buộc đối với mọi thành viên. Nhận định nào sau đây đúng?",
+    "options": [
+      "Đúng, vì Điều lệ công ty do đại hội đồng cổ đông ban hành.",
+      "Sai, Điều lệ công ty chỉ có giá trị trong nội bộ công ty, không phải văn bản quy phạm pháp luật.",
+      "Đúng, vì mọi văn bản có tính bắt buộc đều là văn bản quy phạm pháp luật.",
+      "Sai, vì Điều lệ công ty không có giá trị pháp lý nào."
+    ],
+    "answer": 1,
+    "explanation": "Văn bản quy phạm pháp luật do cơ quan nhà nước có thẩm quyền ban hành theo trình tự, thủ tục luật định và có hiệu lực áp dụng chung. Điều lệ công ty là văn bản nội bộ do doanh nghiệp ban hành, có giá trị ràng buộc các thành viên nhưng không phải văn bản quy phạm pháp luật."
   }
 ]

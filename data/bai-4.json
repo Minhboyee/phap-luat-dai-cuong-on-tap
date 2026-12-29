@@ -200,7 +200,12 @@
     "kind": "mcq",
     "source": "Câu hỏi ôn tập theo bài",
     "prompt": "Chủ thể của một quan hệ pháp luật có thể là?",
-    "options": ["Cá nhân và pháp nhân (tổ chức).", "Chỉ có thể là cá nhân.", "Một trí tuệ nhân tạo.", "Động vật nuôi (chó, mèo…)."],
+    "options": [
+      "Cá nhân và pháp nhân (tổ chức).",
+      "Chỉ có thể là cá nhân.",
+      "Một trí tuệ nhân tạo.",
+      "Động vật nuôi (chó, mèo…)."
+    ],
     "answer": 0,
     "explanation": "Chủ thể quan hệ pháp luật gồm cá nhân và tổ chức (trong đó có pháp nhân), tùy từng quan hệ pháp luật cụ thể."
   },
@@ -300,7 +305,12 @@
     "kind": "mcq",
     "source": "Ngân hàng 450 câu",
     "prompt": "Quan hệ pháp luật là những quan hệ xã hội được điều chỉnh bởi các quy phạm pháp luật, trong đó các bên tham gia có các ……………… cụ thể.",
-    "options": ["Quyền và nghĩa vụ pháp lý.", "Quyền chủ thể.", "Nghĩa vụ pháp lý.", "Quyền công dân."],
+    "options": [
+      "Quyền và nghĩa vụ pháp lý.",
+      "Quyền chủ thể.",
+      "Nghĩa vụ pháp lý.",
+      "Quyền công dân."
+    ],
     "answer": 0,
     "explanation": "Quan hệ pháp luật là quan hệ xã hội được quy phạm pháp luật điều chỉnh, làm phát sinh quyền và nghĩa vụ pháp lý cụ thể của các bên."
   },
@@ -310,7 +320,12 @@
     "kind": "mcq",
     "source": "Ngân hàng 450 câu",
     "prompt": "Quyền chủ thể là những cách thức xử sự mà pháp luật ……… chủ thể được tiến hành nhằm đáp ứng các lợi ích của mình.",
-    "options": ["Cho phép.", "Bắt buộc.", "Cấm.", "Yêu cầu."],
+    "options": [
+      "Cho phép.",
+      "Bắt buộc.",
+      "Cấm.",
+      "Yêu cầu."
+    ],
     "answer": 0,
     "explanation": "Quyền chủ thể là khả năng chủ thể được pháp luật cho phép xử sự theo những cách thức nhất định để đáp ứng lợi ích của mình."
   },
@@ -320,7 +335,12 @@
     "kind": "mcq",
     "source": "Ngân hàng 450 câu",
     "prompt": "Nghĩa vụ chủ thể là những cách thức xử sự ……… mà chủ thể phải tiến hành theo quy định của pháp luật nhằm đáp ứng quyền và lợi ích của chủ thể khác.",
-    "options": ["Cho phép.", "Lựa chọn.", "Bắt buộc.", "Không bắt buộc."],
+    "options": [
+      "Cho phép.",
+      "Lựa chọn.",
+      "Bắt buộc.",
+      "Không bắt buộc."
+    ],
     "answer": 2,
     "explanation": "Nghĩa vụ chủ thể là cách xử sự bắt buộc mà chủ thể phải thực hiện theo quy định của pháp luật, nhằm bảo đảm quyền, lợi ích của chủ thể khác."
   },
@@ -375,9 +395,15 @@
     "kind": "mcq",
     "source": "Đề minh họa THL1057",
     "prompt": "Mối quan hệ giữa thầy giáo và sinh viên ngoài giờ học và ngoài sự quản lý của nhà trường là quan hệ nào dưới đây?",
-    "options": ["Quan hệ công vụ.", "Quan hệ pháp luật dân sự.", "Quan hệ xã hội thông thường.", "Quan hệ pháp luật hành chính."],
+    "options": [
+      "Quan hệ công vụ.",
+      "Quan hệ pháp luật dân sự.",
+      "Quan hệ xã hội thông thường.",
+      "Quan hệ pháp luật hành chính."
+    ],
     "answer": 2,
-    "explanation": "Ngoài giờ học và ngoài phạm vi quản lý của nhà trường, quan hệ thầy – trò không thuộc quan hệ công vụ, hành chính hay dân sự mà chỉ là quan hệ xã hội thông thường, không do pháp luật điều chỉnh."
+    "explanation": "Ngoài giờ học và ngoài phạm vi quản lý của nhà trường, quan hệ thầy – trò không thuộc quan hệ công vụ, hành chính hay dân sự mà chỉ là quan hệ xã hội thông thường, không do pháp luật điều chỉnh.",
+    "scenario": true
   },
   {
     "id": "b4-28",
@@ -385,7 +411,10 @@
     "kind": "tf",
     "source": "Nhận định Đúng/Sai",
     "prompt": "Quy phạm pháp luật là quy tắc xử sự được áp dụng một lần trong đời sống xã hội.",
-    "options": ["Đúng", "Sai"],
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
     "answer": 1,
     "explanation": "Quy phạm pháp luật được áp dụng nhiều lần trong đời sống xã hội cho đến khi bị thay đổi, bổ sung hoặc bãi bỏ."
   },
@@ -395,7 +424,10 @@
     "kind": "tf",
     "source": "Nhận định Đúng/Sai",
     "prompt": "Mọi quy phạm pháp luật đều phải có đầy đủ ba bộ phận: giả định, quy định và chế tài.",
-    "options": ["Đúng", "Sai"],
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
     "answer": 1,
     "explanation": "Về kỹ thuật lập pháp, một quy phạm pháp luật có thể không thể hiện đầy đủ cả ba bộ phận trong cùng một điều luật; có quy phạm khuyết một bộ phận."
   },
@@ -405,7 +437,10 @@
     "kind": "tf",
     "source": "Nhận định Đúng/Sai",
     "prompt": "Một quy phạm pháp luật có thể được quy định ở nhiều điều luật, nhiều quy phạm pháp luật có thể được quy định trong một điều luật.",
-    "options": ["Đúng", "Sai"],
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
     "answer": 0,
     "explanation": "Kỹ thuật lập pháp cho phép một quy phạm được trình bày ở nhiều điều luật và một điều luật có thể chứa nhiều quy phạm."
   },
@@ -415,8 +450,59 @@
     "kind": "tf",
     "source": "Nhận định Đúng/Sai",
     "prompt": "Chỉ có hành vi hợp pháp của con người mới trở thành sự kiện pháp lý.",
-    "options": ["Đúng", "Sai"],
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
     "answer": 1,
     "explanation": "Sự kiện pháp lý gồm cả hành vi pháp lý (hợp pháp hoặc không hợp pháp) và sự biến pháp lý — những biến cố không phụ thuộc vào hành vi con người như thiên tai, cái chết."
+  },
+  {
+    "id": "b4-32",
+    "chapter": 4,
+    "kind": "mcq",
+    "scenario": true,
+    "source": "Tình huống thực tế",
+    "prompt": "Anh A và chị B ký hợp đồng mua bán xe máy. Việc ký kết hợp đồng giữa hai bên được xem là gì trong quan hệ pháp luật dân sự?",
+    "options": [
+      "Sự biến pháp lý.",
+      "Sự kiện pháp lý (hành vi pháp lý) làm phát sinh quan hệ pháp luật dân sự.",
+      "Quy phạm pháp luật.",
+      "Văn bản áp dụng pháp luật."
+    ],
+    "answer": 1,
+    "explanation": "Hợp đồng được xác lập bởi hành vi của các bên — hành vi pháp lý, thuộc sự kiện pháp lý, làm phát sinh quyền và nghĩa vụ của A và B."
+  },
+  {
+    "id": "b4-33",
+    "chapter": 4,
+    "kind": "mcq",
+    "scenario": true,
+    "source": "Tình huống thực tế",
+    "prompt": "Anh C nhặt được chiếc ví do anh D đánh rơi và giữ lại. Anh D yêu cầu C trả lại tài sản. Nghĩa vụ hoàn trả tài sản của C thuộc yếu tố nào của quan hệ pháp luật?",
+    "options": [
+      "Chủ thể.",
+      "Khách thể.",
+      "Nội dung của quan hệ pháp luật.",
+      "Sự kiện pháp lý."
+    ],
+    "answer": 2,
+    "explanation": "Nội dung quan hệ pháp luật gồm quyền và nghĩa vụ pháp lý của các chủ thể. Nghĩa vụ hoàn trả tài sản là nghĩa vụ pháp lý của C, thuộc nội dung; tài sản là khách thể."
+  },
+  {
+    "id": "b4-34",
+    "chapter": 4,
+    "kind": "mcq",
+    "scenario": true,
+    "source": "Tình huống thực tế",
+    "prompt": "Chủ quán ăn từ chối bán rượu bia cho một học sinh 16 tuổi vì pháp luật cấm bán rượu bia cho người dưới 18 tuổi. Hành vi của chủ quán thuộc hình thức thực hiện pháp luật nào?",
+    "options": [
+      "Tuân thủ pháp luật.",
+      "Thi hành pháp luật.",
+      "Sử dụng pháp luật.",
+      "Áp dụng pháp luật."
+    ],
+    "answer": 0,
+    "explanation": "Chủ quán kiềm chế không thực hiện hành vi mà pháp luật cấm (bán rượu bia cho người dưới 18 tuổi) — biểu hiện của tuân thủ pháp luật."
   }
 ]

@@ -5,7 +5,12 @@
     "kind": "mcq",
     "source": "Ngân hàng 450 câu",
     "prompt": "Quan hệ xử phạt vi phạm trong lĩnh vực an toàn giao thông chịu sự điều chỉnh của ngành luật:",
-    "options": ["Luật Hình sự.", "Luật Hành chính.", "Luật Dân sự.", "Luật Lao động."],
+    "options": [
+      "Luật Hình sự.",
+      "Luật Hành chính.",
+      "Luật Dân sự.",
+      "Luật Lao động."
+    ],
     "answer": 1,
     "explanation": "Xử phạt vi phạm hành chính trong lĩnh vực giao thông thuộc quan hệ quản lý nhà nước, do Luật Hành chính điều chỉnh."
   },
@@ -15,7 +20,12 @@
     "kind": "mcq",
     "source": "Ngân hàng 450 câu",
     "prompt": "Phương pháp điều chỉnh của Luật Lao động là:",
-    "options": ["Bình đẳng – thỏa thuận.", "Thỏa thuận – mệnh lệnh.", "Thỏa thuận – quyền uy.", "Bình đẳng thỏa thuận – mệnh lệnh quyền uy."],
+    "options": [
+      "Bình đẳng – thỏa thuận.",
+      "Thỏa thuận – mệnh lệnh.",
+      "Thỏa thuận – quyền uy.",
+      "Bình đẳng thỏa thuận – mệnh lệnh quyền uy."
+    ],
     "answer": 3,
     "explanation": "Luật Lao động kết hợp phương pháp bình đẳng – thỏa thuận (quan hệ lao động, hợp đồng lao động) với mệnh lệnh – quyền uy (quản lý, kỷ luật lao động)."
   },
@@ -25,7 +35,12 @@
     "kind": "mcq",
     "source": "Ngân hàng 450 câu",
     "prompt": "Đối tượng điều chỉnh của Luật Dân sự là:",
-    "options": ["Quan hệ vật chất và quan hệ tinh thần.", "Quan hệ tài sản và quan hệ nhân thân.", "Quan hệ tinh thần.", "A, B và C đều đúng."],
+    "options": [
+      "Quan hệ vật chất và quan hệ tinh thần.",
+      "Quan hệ tài sản và quan hệ nhân thân.",
+      "Quan hệ tinh thần.",
+      "A, B và C đều đúng."
+    ],
     "answer": 1,
     "explanation": "Luật Dân sự điều chỉnh quan hệ tài sản và quan hệ nhân thân giữa các chủ thể bình đẳng, tự do ý chí, độc lập tài sản."
   },
@@ -35,7 +50,12 @@
     "kind": "mcq",
     "source": "Ngân hàng 450 câu",
     "prompt": "Phương pháp điều chỉnh của ngành Luật Hình sự là:",
-    "options": ["Quyền uy.", "Thương lượng.", "Mệnh lệnh.", "Mệnh lệnh và quyền uy."],
+    "options": [
+      "Quyền uy.",
+      "Thương lượng.",
+      "Mệnh lệnh.",
+      "Mệnh lệnh và quyền uy."
+    ],
     "answer": 3,
     "explanation": "Luật Hình sự sử dụng phương pháp mệnh lệnh – quyền uy: nhà nước quy định tội phạm, hình phạt và áp dụng trách nhiệm hình sự đối với người phạm tội."
   },
@@ -45,7 +65,12 @@
     "kind": "mcq",
     "source": "Ngân hàng 450 câu",
     "prompt": "Quan hệ giữa tội phạm và Nhà nước là đối tượng điều chỉnh của:",
-    "options": ["Ngành Luật Dân sự.", "Ngành Luật Hình sự.", "Ngành Luật Lao động.", "Ngành Luật Hành chính."],
+    "options": [
+      "Ngành Luật Dân sự.",
+      "Ngành Luật Hình sự.",
+      "Ngành Luật Lao động.",
+      "Ngành Luật Hành chính."
+    ],
     "answer": 1,
     "explanation": "Quan hệ giữa người phạm tội và nhà nước phát sinh khi tội phạm được thực hiện, do Luật Hình sự điều chỉnh."
   },
@@ -70,7 +95,12 @@
     "kind": "mcq",
     "source": "Ngân hàng 450 câu",
     "prompt": "Quan hệ thừa kế tài sản giữa cha mẹ và con chịu sự điều chỉnh của ngành luật nào?",
-    "options": ["Ngành Luật Hình sự.", "Ngành Luật Dân sự.", "Ngành Luật Kinh tế.", "Ngành Luật Tố tụng Hình sự."],
+    "options": [
+      "Ngành Luật Hình sự.",
+      "Ngành Luật Dân sự.",
+      "Ngành Luật Kinh tế.",
+      "Ngành Luật Tố tụng Hình sự."
+    ],
     "answer": 1,
     "explanation": "Thừa kế là một chế định của Luật Dân sự, điều chỉnh việc chuyển giao tài sản của người chết cho người thừa kế."
   },
@@ -80,7 +110,12 @@
     "kind": "mcq",
     "source": "Ngân hàng 450 câu",
     "prompt": "Quan hệ mua bán tài sản chịu sự điều chỉnh của:",
-    "options": ["Ngành Luật Lao động.", "Ngành Luật Dân sự.", "Ngành Luật Hình sự.", "Cả A, B, C đều sai."],
+    "options": [
+      "Ngành Luật Lao động.",
+      "Ngành Luật Dân sự.",
+      "Ngành Luật Hình sự.",
+      "Cả A, B, C đều sai."
+    ],
     "answer": 1,
     "explanation": "Mua bán tài sản là một loại giao dịch dân sự, được điều chỉnh bởi Luật Dân sự (và pháp luật chuyên ngành khi có yếu tố thương mại)."
   },
@@ -90,9 +125,15 @@
     "kind": "mcq",
     "source": "Ngân hàng 450 câu",
     "prompt": "A thế chấp nhà vay tiền ngân hàng, quan hệ này chịu sự điều chỉnh của:",
-    "options": ["Ngành Luật Lao động.", "Ngành Luật Dân sự.", "Ngành Luật Thương mại.", "Ngành Luật Tố tụng Dân sự."],
+    "options": [
+      "Ngành Luật Lao động.",
+      "Ngành Luật Dân sự.",
+      "Ngành Luật Thương mại.",
+      "Ngành Luật Tố tụng Dân sự."
+    ],
     "answer": 1,
-    "explanation": "Thế chấp tài sản để bảo đảm nghĩa vụ trả nợ là biện pháp bảo đảm thực hiện nghĩa vụ dân sự, thuộc Luật Dân sự."
+    "explanation": "Thế chấp tài sản để bảo đảm nghĩa vụ trả nợ là biện pháp bảo đảm thực hiện nghĩa vụ dân sự, thuộc Luật Dân sự.",
+    "scenario": true
   },
   {
     "id": "b6-10",
@@ -115,7 +156,12 @@
     "kind": "mcq",
     "source": "Ngân hàng 450 câu",
     "prompt": "……… là những nhóm quan hệ xã hội thuộc một lĩnh vực nhất định của đời sống xã hội được điều chỉnh bởi pháp luật.",
-    "options": ["Đối tượng điều chỉnh.", "Phương pháp điều chỉnh.", "Quan hệ pháp luật.", "Ngành luật."],
+    "options": [
+      "Đối tượng điều chỉnh.",
+      "Phương pháp điều chỉnh.",
+      "Quan hệ pháp luật.",
+      "Ngành luật."
+    ],
     "answer": 0,
     "explanation": "Đối tượng điều chỉnh của ngành luật là những nhóm quan hệ xã hội trong một lĩnh vực nhất định được pháp luật điều chỉnh."
   },
@@ -155,7 +201,12 @@
     "kind": "mcq",
     "source": "Ngân hàng 450 câu",
     "prompt": "Chế định pháp luật về chế độ kinh tế, chế độ chính trị, cơ cấu tổ chức bộ máy nhà nước thuộc ngành luật:",
-    "options": ["Ngành Luật Hành chính.", "Ngành Luật Hình sự.", "Ngành Luật Hiến pháp.", "Ngành Luật Dân sự."],
+    "options": [
+      "Ngành Luật Hành chính.",
+      "Ngành Luật Hình sự.",
+      "Ngành Luật Hiến pháp.",
+      "Ngành Luật Dân sự."
+    ],
     "answer": 2,
     "explanation": "Luật Hiến pháp điều chỉnh những quan hệ xã hội cơ bản, nền tảng: chế độ chính trị, chế độ kinh tế, tổ chức bộ máy nhà nước, quyền con người, quyền công dân."
   },
@@ -165,7 +216,12 @@
     "kind": "mcq",
     "source": "Ngân hàng 450 câu",
     "prompt": "Xét về lý luận, tất cả các ngành luật đều được hình thành trên cơ sở những quy định, nguyên tắc của ngành luật nào?",
-    "options": ["Ngành Luật Hành chính.", "Ngành Luật Hiến pháp.", "Ngành Luật Kinh tế.", "Ngành Luật Dân sự."],
+    "options": [
+      "Ngành Luật Hành chính.",
+      "Ngành Luật Hiến pháp.",
+      "Ngành Luật Kinh tế.",
+      "Ngành Luật Dân sự."
+    ],
     "answer": 1,
     "explanation": "Luật Hiến pháp là ngành luật gốc, nền tảng; các ngành luật khác được xây dựng phù hợp với Hiến pháp và các nguyên tắc hiến định."
   },
@@ -175,7 +231,12 @@
     "kind": "mcq",
     "source": "Ngân hàng 450 câu",
     "prompt": "Chế định “Quyền và nghĩa vụ cơ bản của công dân” thuộc đối tượng điều chỉnh của ngành luật:",
-    "options": ["Ngành Luật Hôn nhân và Gia đình.", "Ngành Luật Hình sự.", "Ngành Luật Lao động.", "Ngành Luật Hiến pháp."],
+    "options": [
+      "Ngành Luật Hôn nhân và Gia đình.",
+      "Ngành Luật Hình sự.",
+      "Ngành Luật Lao động.",
+      "Ngành Luật Hiến pháp."
+    ],
     "answer": 3,
     "explanation": "Quyền và nghĩa vụ cơ bản của công dân được quy định chủ yếu trong Hiến pháp, thuộc đối tượng điều chỉnh của Luật Hiến pháp."
   },
@@ -185,9 +246,15 @@
     "kind": "mcq",
     "source": "Ngân hàng 450 câu",
     "prompt": "A khởi kiện B vì B lần lữa không trả tiền thuê nhà theo đúng thời hạn trong hợp đồng thuê nhà. Quan hệ này chịu sự điều chỉnh của:",
-    "options": ["Ngành Luật Kinh tế.", "Luật Tố tụng Hành chính.", "Ngành Luật Tố tụng Dân sự.", "Ngành Luật Tố tụng Hình sự."],
+    "options": [
+      "Ngành Luật Kinh tế.",
+      "Luật Tố tụng Hành chính.",
+      "Ngành Luật Tố tụng Dân sự.",
+      "Ngành Luật Tố tụng Hình sự."
+    ],
     "answer": 2,
-    "explanation": "A khởi kiện B ra Tòa án để giải quyết tranh chấp hợp đồng thuê nhà — đây là vụ án dân sự, chịu sự điều chỉnh của Luật Tố tụng Dân sự (và Luật Dân sự về nội dung)."
+    "explanation": "A khởi kiện B ra Tòa án để giải quyết tranh chấp hợp đồng thuê nhà — đây là vụ án dân sự, chịu sự điều chỉnh của Luật Tố tụng Dân sự (và Luật Dân sự về nội dung).",
+    "scenario": true
   },
   {
     "id": "b6-18",
@@ -195,9 +262,15 @@
     "kind": "mcq",
     "source": "Ngân hàng 450 câu",
     "prompt": "Bà A khởi kiện quyết định số 113/QĐ-UBND của UBND thành phố B thu hồi 500 m² đất và nhà của A do nhà và đất nằm trong dự án quy hoạch khu đô thị mới. Quan hệ này chịu sự điều chỉnh của:",
-    "options": ["Ngành Luật Tố tụng Dân sự.", "Ngành Luật Tố tụng Hành chính.", "Ngành Luật Tố tụng Hình sự.", "Cả A, B, C đều sai."],
+    "options": [
+      "Ngành Luật Tố tụng Dân sự.",
+      "Ngành Luật Tố tụng Hành chính.",
+      "Ngành Luật Tố tụng Hình sự.",
+      "Cả A, B, C đều sai."
+    ],
     "answer": 1,
-    "explanation": "Khởi kiện quyết định hành chính của UBND về thu hồi đất là vụ án hành chính, thuộc Luật Tố tụng Hành chính."
+    "explanation": "Khởi kiện quyết định hành chính của UBND về thu hồi đất là vụ án hành chính, thuộc Luật Tố tụng Hành chính.",
+    "scenario": true
   },
   {
     "id": "b6-19",
@@ -205,7 +278,12 @@
     "kind": "mcq",
     "source": "Ngân hàng 450 câu",
     "prompt": "Chế định “Khởi tố bị can và hỏi cung bị can” thuộc ngành luật:",
-    "options": ["Ngành Luật Hình sự.", "Ngành Luật Tố tụng Hình sự.", "Ngành Luật Tố tụng Dân sự.", "Ngành Luật Tố tụng Hành chính."],
+    "options": [
+      "Ngành Luật Hình sự.",
+      "Ngành Luật Tố tụng Hình sự.",
+      "Ngành Luật Tố tụng Dân sự.",
+      "Ngành Luật Tố tụng Hành chính."
+    ],
     "answer": 1,
     "explanation": "Khởi tố bị can, hỏi cung là hoạt động tố tụng trong quá trình giải quyết vụ án hình sự, do Luật Tố tụng Hình sự điều chỉnh."
   },
@@ -230,7 +308,12 @@
     "kind": "mcq",
     "source": "Ngân hàng 450 câu",
     "prompt": "Chế định về bảo hiểm xã hội thuộc ngành luật:",
-    "options": ["Ngành Luật Hành chính.", "Ngành Luật Lao động.", "Ngành Luật Dân sự.", "Ngành Luật Hình sự."],
+    "options": [
+      "Ngành Luật Hành chính.",
+      "Ngành Luật Lao động.",
+      "Ngành Luật Dân sự.",
+      "Ngành Luật Hình sự."
+    ],
     "answer": 1,
     "explanation": "Bảo hiểm xã hội là một chế định quan trọng của Luật Lao động, nhằm bảo đảm thu nhập, ổn định đời sống cho người lao động khi gặp rủi ro."
   },
@@ -240,7 +323,12 @@
     "kind": "mcq",
     "source": "Ngân hàng 450 câu",
     "prompt": "Phương pháp điều chỉnh nào trong đó các bên tham gia có địa vị không tương đương với nhau?",
-    "options": ["Bình đẳng – thỏa thuận.", "Quyền uy – phục tùng.", "Bình đẳng – thỏa thuận và quyền uy – phục tùng.", "Cả A, B, C đều sai."],
+    "options": [
+      "Bình đẳng – thỏa thuận.",
+      "Quyền uy – phục tùng.",
+      "Bình đẳng – thỏa thuận và quyền uy – phục tùng.",
+      "Cả A, B, C đều sai."
+    ],
     "answer": 1,
     "explanation": "Phương pháp quyền uy – phục tùng được dùng trong quan hệ quản lý nhà nước, quan hệ pháp luật hành chính, hình sự, trong đó một bên có quyền ra mệnh lệnh và bên kia phải phục tùng."
   },
@@ -265,7 +353,12 @@
     "kind": "mcq",
     "source": "Ngân hàng 450 câu",
     "prompt": "Theo quy định của Bộ luật Lao động năm 2012, độ tuổi của người lao động là:",
-    "options": ["Từ đủ 15 tuổi.", "Từ đủ 16 tuổi.", "Từ đủ 17 tuổi.", "Từ đủ 18 tuổi."],
+    "options": [
+      "Từ đủ 15 tuổi.",
+      "Từ đủ 16 tuổi.",
+      "Từ đủ 17 tuổi.",
+      "Từ đủ 18 tuổi."
+    ],
     "answer": 0,
     "explanation": "Bộ luật Lao động xác định người lao động là người từ đủ 15 tuổi trở lên, có khả năng lao động, làm việc theo hợp đồng lao động…"
   },
@@ -275,7 +368,12 @@
     "kind": "mcq",
     "source": "Ngân hàng 450 câu",
     "prompt": "Đây KHÔNG phải ngành luật thuộc hệ thống pháp luật Cộng hòa xã hội chủ nghĩa Việt Nam:",
-    "options": ["Ngành Luật Đất đai.", "Ngành Luật Lao động.", "Ngành Luật Quốc tế.", "Ngành Luật Đầu tư."],
+    "options": [
+      "Ngành Luật Đất đai.",
+      "Ngành Luật Lao động.",
+      "Ngành Luật Quốc tế.",
+      "Ngành Luật Đầu tư."
+    ],
     "answer": 2,
     "explanation": "Luật Quốc tế là hệ thống pháp luật điều chỉnh quan hệ giữa các quốc gia và chủ thể luật quốc tế, không phải một ngành luật trong hệ thống pháp luật quốc gia Việt Nam."
   },
@@ -285,7 +383,12 @@
     "kind": "mcq",
     "source": "Ngân hàng 450 câu",
     "prompt": "Phương pháp tự do, tự nguyện cam kết, thỏa thuận là phương pháp điều chỉnh của ngành luật:",
-    "options": ["Ngành Luật Hôn nhân và Gia đình.", "Ngành Luật Kinh tế.", "Cả A, B đều đúng.", "Cả A, B đều sai."],
+    "options": [
+      "Ngành Luật Hôn nhân và Gia đình.",
+      "Ngành Luật Kinh tế.",
+      "Cả A, B đều đúng.",
+      "Cả A, B đều sai."
+    ],
     "answer": 2,
     "explanation": "Luật Hôn nhân và Gia đình và Luật Kinh tế đều sử dụng phương pháp tự do, tự nguyện cam kết, thỏa thuận (bên cạnh các phương pháp khác)."
   },
@@ -295,7 +398,12 @@
     "kind": "mcq",
     "source": "Ngân hàng 450 câu",
     "prompt": "Chế định về tuyển dụng và thôi việc thuộc đối tượng điều chỉnh của ngành luật:",
-    "options": ["Ngành Luật Dân sự.", "Ngành Luật Lao động.", "Ngành Luật Hôn nhân và Gia đình.", "Luật Giáo dục."],
+    "options": [
+      "Ngành Luật Dân sự.",
+      "Ngành Luật Lao động.",
+      "Ngành Luật Hôn nhân và Gia đình.",
+      "Luật Giáo dục."
+    ],
     "answer": 1,
     "explanation": "Tuyển dụng, ký kết và chấm dứt hợp đồng lao động, thôi việc là những chế định của Luật Lao động."
   },
@@ -305,7 +413,12 @@
     "kind": "mcq",
     "source": "Ngân hàng 450 câu",
     "prompt": "……… là cách thức mà ngành luật sử dụng để tác động lên cách thức xử sự của các chủ thể tham gia vào các quan hệ xã hội thuộc phạm vi điều chỉnh của ngành luật đó.",
-    "options": ["Phương pháp điều chỉnh.", "Đối tượng điều chỉnh.", "Quy phạm pháp luật.", "Ngành luật."],
+    "options": [
+      "Phương pháp điều chỉnh.",
+      "Đối tượng điều chỉnh.",
+      "Quy phạm pháp luật.",
+      "Ngành luật."
+    ],
     "answer": 0,
     "explanation": "Phương pháp điều chỉnh là cách thức tác động của ngành luật lên hành vi, cách xử sự của các chủ thể trong phạm vi điều chỉnh."
   },
@@ -315,7 +428,12 @@
     "kind": "mcq",
     "source": "Ngân hàng 450 câu",
     "prompt": "Chế định “Tội xâm phạm an ninh quốc gia” thuộc đối tượng điều chỉnh của ngành luật:",
-    "options": ["Ngành Luật Dân sự.", "Ngành Luật Lao động.", "Ngành Luật Hôn nhân và Gia đình.", "Ngành Luật Hình sự."],
+    "options": [
+      "Ngành Luật Dân sự.",
+      "Ngành Luật Lao động.",
+      "Ngành Luật Hôn nhân và Gia đình.",
+      "Ngành Luật Hình sự."
+    ],
     "answer": 3,
     "explanation": "Tội xâm phạm an ninh quốc gia là nhóm tội phạm được quy định trong Bộ luật Hình sự, thuộc Luật Hình sự."
   },
@@ -385,7 +503,12 @@
     "kind": "mcq",
     "source": "Đề minh họa THL1057",
     "prompt": "Bắt, tạm giữ, tạm giam trong tố tụng hình sự là biện pháp nhằm mục đích gì?",
-    "options": ["Giáo dục người vi phạm.", "Ngăn chặn.", "Răn đe những người khác.", "Sử dụng hình phạt với tội phạm."],
+    "options": [
+      "Giáo dục người vi phạm.",
+      "Ngăn chặn.",
+      "Răn đe những người khác.",
+      "Sử dụng hình phạt với tội phạm."
+    ],
     "answer": 1,
     "explanation": "Bắt, tạm giữ, tạm giam là các biện pháp ngăn chặn trong tố tụng hình sự, nhằm kịp thời ngăn chặn tội phạm, bảo đảm điều tra, truy tố, xét xử và thi hành án."
   },
@@ -410,7 +533,10 @@
     "kind": "tf",
     "source": "Nhận định Đúng/Sai",
     "prompt": "Mọi trường hợp cá nhân không có năng lực hành vi đều có thể thông qua người thứ ba để thực hiện các quyền cho mình.",
-    "options": ["Đúng", "Sai"],
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
     "answer": 1,
     "explanation": "Có những quyền nhân thân gắn chặt với cá nhân không thể thực hiện thông qua người khác, như kết hôn, ly hôn."
   },
@@ -420,7 +546,10 @@
     "kind": "tf",
     "source": "Nhận định Đúng/Sai",
     "prompt": "Tài sản được tạo ra trong thời kỳ hôn nhân là tài sản chung của vợ chồng.",
-    "options": ["Đúng", "Sai"],
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
     "answer": 1,
     "explanation": "Không phải mọi tài sản tạo ra trong thời kỳ hôn nhân đều là tài sản chung; tài sản được thừa kế riêng hoặc tặng cho riêng vẫn là tài sản riêng của vợ, chồng."
   },
@@ -430,7 +559,10 @@
     "kind": "tf",
     "source": "Nhận định Đúng/Sai",
     "prompt": "Việc ly hôn giữa người Việt Nam và người nước ngoài được tiến hành tại Ủy ban nhân dân cấp tỉnh.",
-    "options": ["Đúng", "Sai"],
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
     "answer": 1,
     "explanation": "Ly hôn thuộc thẩm quyền giải quyết của Tòa án; Ủy ban nhân dân cấp tỉnh chỉ giải quyết đăng ký kết hôn có yếu tố nước ngoài, không giải quyết ly hôn."
   },
@@ -440,7 +572,10 @@
     "kind": "tf",
     "source": "Nhận định Đúng/Sai",
     "prompt": "Theo quy định của Luật Hình sự Việt Nam, án treo là hình phạt nhẹ nhất trong hệ thống hình phạt.",
-    "options": ["Đúng", "Sai"],
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
     "answer": 1,
     "explanation": "Án treo không phải là một hình phạt mà là biện pháp miễn chấp hành hình phạt tù có điều kiện; hình phạt nhẹ nhất trong hệ thống hình phạt là cảnh cáo."
   },
@@ -450,7 +585,10 @@
     "kind": "tf",
     "source": "Nhận định Đúng/Sai",
     "prompt": "Người nghiện ma túy hoặc các chất kích thích dẫn đến phá tán tài sản gia đình là người bị hạn chế năng lực hành vi dân sự.",
-    "options": ["Đúng", "Sai"],
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
     "answer": 1,
     "explanation": "Người nghiện ma túy hoặc chất kích thích khác dẫn đến phá tán tài sản gia đình chỉ bị coi là người bị hạn chế năng lực hành vi dân sự khi có quyết định của Tòa án theo quy định của BLDS."
   },
@@ -460,8 +598,59 @@
     "kind": "tf",
     "source": "Nhận định Đúng/Sai",
     "prompt": "Thẩm quyền của cơ quan nhà nước do Quốc hội quy định.",
-    "options": ["Đúng", "Sai"],
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
     "answer": 1,
     "explanation": "Thẩm quyền của cơ quan nhà nước do pháp luật quy định; Quốc hội ban hành luật nhưng thẩm quyền cụ thể được xác định bởi hệ thống pháp luật, không phải quyết định riêng của Quốc hội."
+  },
+  {
+    "id": "b6-42",
+    "chapter": 6,
+    "kind": "mcq",
+    "scenario": true,
+    "source": "Tình huống thực tế",
+    "prompt": "Công ty X ký hợp đồng cung cấp dịch vụ cho Công ty Y. Công ty Y không thanh toán đúng hạn nên Công ty X khởi kiện đòi tiền. Quan hệ tranh chấp này chủ yếu chịu sự điều chỉnh của ngành luật nào?",
+    "options": [
+      "Luật Hình sự.",
+      "Luật Dân sự (và pháp luật tố tụng dân sự khi giải quyết tại Tòa án).",
+      "Luật Hiến pháp.",
+      "Luật Hành chính."
+    ],
+    "answer": 1,
+    "explanation": "Tranh chấp về quyền, nghĩa vụ hợp đồng giữa các chủ thể bình đẳng được điều chỉnh bởi Luật Dân sự (hoặc Luật Thương mại nếu có yếu tố thương mại) và được giải quyết theo thủ tục tố tụng dân sự."
+  },
+  {
+    "id": "b6-43",
+    "chapter": 6,
+    "kind": "mcq",
+    "scenario": true,
+    "source": "Tình huống thực tế",
+    "prompt": "Anh A điều khiển xe máy không đội mũ bảo hiểm, bị cảnh sát giao thông lập biên bản xử phạt vi phạm hành chính. Quan hệ giữa anh A và cảnh sát giao thông chịu sự điều chỉnh của ngành luật nào?",
+    "options": [
+      "Luật Dân sự.",
+      "Luật Hành chính.",
+      "Luật Lao động.",
+      "Luật Hình sự."
+    ],
+    "answer": 1,
+    "explanation": "Đây là quan hệ quản lý nhà nước về trật tự, an toàn giao thông; hành vi bị xử phạt vi phạm hành chính nên thuộc Luật Hành chính."
+  },
+  {
+    "id": "b6-44",
+    "chapter": 6,
+    "kind": "mcq",
+    "scenario": true,
+    "source": "Tình huống thực tế",
+    "prompt": "Vợ chồng anh A, chị B có một chiếc xe máy là tài sản chung. Anh A tự ý bán xe cho người khác mà không có ý kiến của chị B. Chị B tranh chấp với anh A về giao dịch này. Quan hệ tranh chấp chủ yếu do ngành luật nào điều chỉnh?",
+    "options": [
+      "Luật Hình sự.",
+      "Luật Hành chính.",
+      "Luật Hôn nhân và Gia đình (và Luật Dân sự về giao dịch liên quan đến tài sản chung của vợ chồng).",
+      "Luật Quốc tế."
+    ],
+    "answer": 2,
+    "explanation": "Quan hệ tài sản giữa vợ chồng thuộc Luật Hôn nhân và Gia đình; giao dịch đối với tài sản chung còn chịu sự điều chỉnh của Luật Dân sự về đại diện, quyền sở hữu và giao dịch dân sự."
   }
 ]
