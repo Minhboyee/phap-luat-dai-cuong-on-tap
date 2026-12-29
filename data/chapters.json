@@ -1,0 +1,69 @@
+{
+  "course": {
+    "code": "THL1057",
+    "name": "Nhà nước và Pháp luật đại cương",
+    "institution": "Đại học Quốc gia Hà Nội"
+  },
+  "chapters": [
+    {
+      "id": 1,
+      "slug": "bai-1",
+      "title": "Nhà nước pháp quyền xã hội chủ nghĩa Việt Nam",
+      "short": "Nhà nước pháp quyền",
+      "blurb": "Bản chất nhà nước, các đặc trưng của Nhà nước pháp quyền XHCN và quyền con người theo Hiến pháp 2013.",
+      "topics": ["Bản chất nhà nước", "Nhà nước pháp quyền", "Quyền con người"]
+    },
+    {
+      "id": 2,
+      "slug": "bai-2",
+      "title": "Bộ máy, chức năng và hình thức nhà nước CHXHCN Việt Nam",
+      "short": "Bộ máy & hình thức nhà nước",
+      "blurb": "Tổ chức bộ máy nhà nước, các chức năng và hình thức chính thể – cấu trúc của Nhà nước Việt Nam.",
+      "topics": ["Bộ máy nhà nước", "Chức năng nhà nước", "Hình thức nhà nước"]
+    },
+    {
+      "id": 3,
+      "slug": "bai-3",
+      "title": "Khái niệm, thuộc tính, nguồn và chức năng của pháp luật",
+      "short": "Khái niệm & nguồn pháp luật",
+      "blurb": "Bản chất, thuộc tính, chức năng của pháp luật và các loại nguồn pháp luật Việt Nam hiện nay.",
+      "topics": ["Bản chất & thuộc tính", "Chức năng pháp luật", "Nguồn pháp luật"]
+    },
+    {
+      "id": 4,
+      "slug": "bai-4",
+      "title": "Quy phạm pháp luật, quan hệ pháp luật và thực hiện pháp luật",
+      "short": "Quy phạm & quan hệ pháp luật",
+      "blurb": "Cấu trúc quy phạm, chủ thể – khách thể – nội dung của quan hệ pháp luật và bốn hình thức thực hiện pháp luật.",
+      "topics": ["Quy phạm pháp luật", "Quan hệ pháp luật", "Thực hiện pháp luật"]
+    },
+    {
+      "id": 5,
+      "slug": "bai-5",
+      "title": "Ý thức pháp luật, vi phạm pháp luật và trách nhiệm pháp lý",
+      "short": "Ý thức, vi phạm & trách nhiệm",
+      "blurb": "Ý thức pháp luật, dấu hiệu và cấu thành vi phạm pháp luật, các loại trách nhiệm pháp lý và tình huống áp dụng.",
+      "topics": ["Ý thức pháp luật", "Vi phạm pháp luật", "Trách nhiệm pháp lý"]
+    },
+    {
+      "id": 6,
+      "slug": "bai-6",
+      "title": "Một số ngành luật chuyên ngành",
+      "short": "Luật chuyên ngành",
+      "blurb": "Luật Hiến pháp, Hành chính, Dân sự, Hình sự và tố tụng — đối tượng, phương pháp điều chỉnh và tình huống áp dụng.",
+      "topics": ["Hiến pháp", "Hành chính", "Dân sự", "Hình sự", "Tố tụng"]
+    }
+  ],
+  "mock": {
+    "slug": "thi-thu",
+    "title": "Đề thi minh họa THL1057",
+    "description": "20 câu hỏi trắc nghiệm, 30 phút, theo đúng cấu trúc đề minh họa kỳ thi kết thúc học phần Nhà nước và Pháp luật đại cương của Đại học Quốc gia Hà Nội.",
+    "durationMinutes": 30,
+    "questionIds": [
+      "b1-17", "b6-30", "b2-23", "b2-24", "b2-25",
+      "b2-26", "b3-26", "b3-27", "b3-28", "b4-26",
+      "b4-27", "b5-42", "b5-43", "b5-44", "b1-18",
+      "b6-31", "b6-32", "b6-33", "b6-34", "b6-35"
+    ]
+  }
+}

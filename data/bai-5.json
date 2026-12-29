@@ -1,0 +1,587 @@
+[
+  {
+    "id": "b5-01",
+    "chapter": 5,
+    "kind": "mcq",
+    "source": "Ngân hàng 450 câu",
+    "prompt": "Chọn nhận định đúng:",
+    "options": [
+      "Áp dụng pháp luật là việc thực hiện pháp luật của tổ chức.",
+      "Áp dụng pháp luật là việc thực hiện pháp luật của cá nhân.",
+      "Áp dụng pháp luật là việc thực hiện pháp luật của cơ quan nhà nước và cá nhân được trao quyền.",
+      "Áp dụng pháp luật là việc thực hiện pháp luật của công dân."
+    ],
+    "answer": 2,
+    "explanation": "Áp dụng pháp luật là hoạt động của cơ quan nhà nước, người có thẩm quyền hoặc tổ chức, cá nhân được nhà nước trao quyền, nhằm giải quyết vụ việc cụ thể."
+  },
+  {
+    "id": "b5-02",
+    "chapter": 5,
+    "kind": "mcq",
+    "source": "Ngân hàng 450 câu",
+    "prompt": "Thi hành pháp luật là hình thức thực hiện pháp luật, trong đó:",
+    "options": [
+      "Chủ thể thực hiện cách xử sự mà pháp luật cho phép.",
+      "Chủ thể kiềm chế mình không thực hiện hành vi pháp luật cấm.",
+      "Chủ thể bằng hành vi hành động tích cực thực hiện điều pháp luật yêu cầu.",
+      "Cả A, B, C đều sai."
+    ],
+    "answer": 2,
+    "explanation": "Thi hành (chấp hành) pháp luật là việc chủ thể chủ động, tích cực thực hiện những điều mà pháp luật buộc phải làm."
+  },
+  {
+    "id": "b5-03",
+    "chapter": 5,
+    "kind": "mcq",
+    "source": "Ngân hàng 450 câu",
+    "prompt": "Tuân thủ pháp luật là hình thức thực hiện pháp luật, trong đó:",
+    "options": [
+      "Chủ thể thực hiện cách xử sự mà pháp luật cho phép.",
+      "Chủ thể kiềm chế mình không thực hiện điều pháp luật cấm.",
+      "Chủ thể bằng hành vi hành động tích cực thực hiện điều pháp luật yêu cầu.",
+      "Cả A, B, C đều sai."
+    ],
+    "answer": 1,
+    "explanation": "Tuân thủ pháp luật là hình thức chủ thể kiềm chế, không thực hiện những hành vi mà pháp luật cấm (thường biểu hiện dưới dạng không hành động)."
+  },
+  {
+    "id": "b5-04",
+    "chapter": 5,
+    "kind": "mcq",
+    "source": "Ngân hàng 450 câu",
+    "prompt": "Hình thức thực hiện pháp luật nào cần sự tham gia của nhà nước?",
+    "options": ["Tuân thủ pháp luật.", "Thi hành pháp luật.", "Sử dụng pháp luật.", "Áp dụng pháp luật."],
+    "answer": 3,
+    "explanation": "Áp dụng pháp luật là hình thức thực hiện pháp luật mang tính quyền lực nhà nước, do cơ quan, người có thẩm quyền hoặc tổ chức được nhà nước trao quyền tiến hành."
+  },
+  {
+    "id": "b5-05",
+    "chapter": 5,
+    "kind": "mcq",
+    "source": "Ngân hàng 450 câu",
+    "prompt": "Sử dụng pháp luật là:",
+    "options": [
+      "Không được làm những điều mà pháp luật cấm bằng hành vi thụ động.",
+      "Có quyền thực hiện hay không thực hiện những điều mà pháp luật cho phép.",
+      "Tích cực thực hiện những điều pháp luật yêu cầu.",
+      "Cả A, B, C đều sai."
+    ],
+    "answer": 1,
+    "explanation": "Sử dụng pháp luật là việc chủ thể thực hiện những điều pháp luật cho phép; chủ thể có quyền lựa chọn thực hiện hoặc không thực hiện."
+  },
+  {
+    "id": "b5-06",
+    "chapter": 5,
+    "kind": "mcq",
+    "source": "Ngân hàng 450 câu",
+    "prompt": "Thực hiện pháp luật gồm:",
+    "options": [
+      "Tuân thủ pháp luật.",
+      "Thi hành pháp luật.",
+      "Sử dụng pháp luật và áp dụng pháp luật.",
+      "Cả A, B và C."
+    ],
+    "answer": 3,
+    "explanation": "Bốn hình thức thực hiện pháp luật gồm: tuân thủ, thi hành, sử dụng và áp dụng pháp luật."
+  },
+  {
+    "id": "b5-07",
+    "chapter": 5,
+    "kind": "mcq",
+    "source": "Ngân hàng 450 câu",
+    "prompt": "Đây là hình thức thi hành pháp luật:",
+    "options": ["Trộm cắp tài sản.", "Thực hiện nghĩa vụ quân sự.", "Kết hôn.", "Cả A, B, C."],
+    "answer": 1,
+    "explanation": "Thực hiện nghĩa vụ quân sự là việc chủ thể chủ động làm điều pháp luật buộc phải làm — biểu hiện của thi hành pháp luật."
+  },
+  {
+    "id": "b5-08",
+    "chapter": 5,
+    "kind": "mcq",
+    "source": "Ngân hàng 450 câu",
+    "prompt": "Hình thức áp dụng pháp luật:",
+    "options": [
+      "Là hoạt động mang tính cá biệt – cụ thể và không thể hiện quyền lực nhà nước.",
+      "Là hoạt động không mang tính cá biệt – cụ thể nhưng thể hiện quyền lực nhà nước.",
+      "Là hoạt động mang tính cá biệt – cụ thể và thể hiện quyền lực nhà nước.",
+      "Cả A, B, C đều đúng."
+    ],
+    "answer": 2,
+    "explanation": "Áp dụng pháp luật vừa mang tính cá biệt – cụ thể (giải quyết một vụ việc, chủ thể xác định) vừa thể hiện quyền lực nhà nước."
+  },
+  {
+    "id": "b5-09",
+    "chapter": 5,
+    "kind": "mcq",
+    "source": "Ngân hàng 450 câu",
+    "prompt": "Đây là hình thức áp dụng pháp luật:",
+    "options": ["Đóng thuế.", "Xử phạt vi phạm hành chính trong lĩnh vực giao thông.", "Buôn bán ma túy.", "Cả A, B, C."],
+    "answer": 1,
+    "explanation": "Xử phạt vi phạm hành chính là quyết định của người có thẩm quyền áp dụng pháp luật đối với một chủ thể vi phạm cụ thể."
+  },
+  {
+    "id": "b5-10",
+    "chapter": 5,
+    "kind": "mcq",
+    "source": "Ngân hàng 450 câu",
+    "prompt": "Hình thức thực hiện pháp luật này chỉ có dạng hành vi là không hành động:",
+    "options": ["Tuân thủ pháp luật.", "Thi hành pháp luật.", "Sử dụng pháp luật.", "Áp dụng pháp luật."],
+    "answer": 0,
+    "explanation": "Tuân thủ pháp luật là kiềm chế không làm điều pháp luật cấm, nên hành vi mang dạng không hành động."
+  },
+  {
+    "id": "b5-11",
+    "chapter": 5,
+    "kind": "mcq",
+    "source": "Ngân hàng 450 câu",
+    "prompt": "Quy phạm pháp luật tương ứng với hình thức tuân thủ pháp luật là:",
+    "options": ["Quy phạm pháp luật cho phép.", "Quy phạm pháp luật cấm.", "Quy phạm pháp luật bắt buộc.", "Cả A, B, C."],
+    "answer": 1,
+    "explanation": "Tuân thủ pháp luật tương ứng với quy phạm cấm: chủ thể không thực hiện hành vi bị cấm."
+  },
+  {
+    "id": "b5-12",
+    "chapter": 5,
+    "kind": "mcq",
+    "source": "Ngân hàng 450 câu",
+    "prompt": "Quy phạm pháp luật tương ứng với hình thức áp dụng pháp luật là:",
+    "options": ["Quy phạm pháp luật cấm.", "Quy phạm pháp luật cho phép.", "Tất cả các loại quy phạm pháp luật.", "A, B, C đều sai."],
+    "answer": 2,
+    "explanation": "Áp dụng pháp luật có thể dựa trên tất cả các loại quy phạm pháp luật nhằm giải quyết vụ việc cụ thể, phát sinh, thay đổi hoặc chấm dứt quan hệ pháp luật."
+  },
+  {
+    "id": "b5-13",
+    "chapter": 5,
+    "kind": "mcq",
+    "source": "Ngân hàng 450 câu",
+    "prompt": "Biểu hiện quan trọng nhất thuộc mặt chủ quan của vi phạm pháp luật là:",
+    "options": ["Động cơ.", "Mục đích.", "Lỗi.", "Cả A, B, C."],
+    "answer": 2,
+    "explanation": "Lỗi là biểu hiện quan trọng nhất thuộc mặt chủ quan, phản ánh thái độ tâm lý của chủ thể đối với hành vi trái pháp luật và hậu quả của nó."
+  },
+  {
+    "id": "b5-14",
+    "chapter": 5,
+    "kind": "mcq",
+    "source": "Ngân hàng 450 câu",
+    "prompt": "Biểu hiện quan trọng nhất thuộc mặt khách quan của vi phạm pháp luật là:",
+    "options": [
+      "Thiệt hại cho xã hội.",
+      "Hành vi trái pháp luật.",
+      "Mối liên hệ nhân quả giữa hành vi – thiệt hại cho xã hội.",
+      "Các yếu tố khác: công cụ, thời gian, địa điểm."
+    ],
+    "answer": 1,
+    "explanation": "Hành vi trái pháp luật là biểu hiện cơ bản, quan trọng nhất của mặt khách quan; vi phạm pháp luật trước hết phải là hành vi."
+  },
+  {
+    "id": "b5-15",
+    "chapter": 5,
+    "kind": "mcq",
+    "source": "Ngân hàng 450 câu",
+    "prompt": "……… là lý do thúc đẩy chủ thể thực hiện hành vi vi phạm pháp luật.",
+    "options": ["Mục đích.", "Động cơ.", "Mục tiêu.", "Cả A, B, C đều sai."],
+    "answer": 1,
+    "explanation": "Động cơ là yếu tố tâm lý bên trong thúc đẩy chủ thể thực hiện hành vi vi phạm; mục đích là kết quả mà chủ thể mong muốn đạt được."
+  },
+  {
+    "id": "b5-16",
+    "chapter": 5,
+    "kind": "mcq",
+    "source": "Ngân hàng 450 câu",
+    "prompt": "Dấu hiệu của vi phạm pháp luật gồm:",
+    "options": [
+      "Hành vi xác định của con người.",
+      "Hành vi trái pháp luật, có lỗi.",
+      "Chủ thể thực hiện hành vi có năng lực trách nhiệm pháp lý.",
+      "Cả A, B, C."
+    ],
+    "answer": 3,
+    "explanation": "Vi phạm pháp luật có bốn dấu hiệu: hành vi xác định; trái pháp luật; có lỗi; do chủ thể có năng lực trách nhiệm pháp lý thực hiện."
+  },
+  {
+    "id": "b5-17",
+    "chapter": 5,
+    "kind": "mcq",
+    "source": "Ngân hàng 450 câu",
+    "prompt": "Đây KHÔNG phải biểu hiện thuộc mặt chủ quan của vi phạm pháp luật:",
+    "options": ["Lỗi.", "Mục đích.", "Hậu quả của hành vi.", "Động cơ."],
+    "answer": 2,
+    "explanation": "Hậu quả của hành vi thuộc mặt khách quan; mặt chủ quan gồm lỗi, động cơ, mục đích."
+  },
+  {
+    "id": "b5-18",
+    "chapter": 5,
+    "kind": "mcq",
+    "source": "Ngân hàng 450 câu",
+    "prompt": "Đây KHÔNG phải biểu hiện thuộc mặt khách quan của vi phạm pháp luật:",
+    "options": ["Suy nghĩ trái pháp luật.", "Hành vi trái pháp luật.", "Hậu quả của hành vi.", "Mối liên hệ giữa hành vi – hậu quả."],
+    "answer": 0,
+    "explanation": "Suy nghĩ chưa biểu hiện ra thành hành vi không phải là vi phạm pháp luật và không thuộc mặt khách quan."
+  },
+  {
+    "id": "b5-19",
+    "chapter": 5,
+    "kind": "mcq",
+    "source": "Ngân hàng 450 câu",
+    "prompt": "Xác định lỗi: Do mâu thuẫn, A mua axit tạt B khiến B thương tật vĩnh viễn 30%.",
+    "options": ["Cố ý trực tiếp.", "Cố ý gián tiếp.", "Vô ý do cẩu thả.", "Vô ý do quá tự tin."],
+    "answer": 0,
+    "explanation": "A chuẩn bị axit và cố ý tạt B; A nhận thức rõ hành vi nguy hiểm và mong muốn gây thương tích, nên là lỗi cố ý trực tiếp."
+  },
+  {
+    "id": "b5-20",
+    "chapter": 5,
+    "kind": "mcq",
+    "source": "Ngân hàng 450 câu",
+    "prompt": "Xác định động cơ của vi phạm pháp luật: A là con nợ giết B là chủ nợ để trốn tránh nghĩa vụ trả nợ.",
+    "options": ["Tước đoạt tính mạng của B.", "Trốn tránh nghĩa vụ trả nợ.", "Cả A, B đều đúng.", "Cả A, B đều sai."],
+    "answer": 1,
+    "explanation": "Động cơ là lý do thúc đẩy hành vi — ở đây là trốn tránh nghĩa vụ trả nợ; việc tước đoạt tính mạng là hành vi, mục đích hoặc hậu quả."
+  },
+  {
+    "id": "b5-21",
+    "chapter": 5,
+    "kind": "mcq",
+    "source": "Ngân hàng 450 câu",
+    "prompt": "Cấu thành của vi phạm pháp luật gồm:",
+    "options": [
+      "Mặt khách quan và mặt chủ quan.",
+      "Chủ thể và khách thể.",
+      "Giả định, quy định, chế tài.",
+      "Cả A và B."
+    ],
+    "answer": 3,
+    "explanation": "Cấu thành vi phạm pháp luật gồm bốn yếu tố: mặt khách quan, mặt chủ quan, chủ thể và khách thể."
+  },
+  {
+    "id": "b5-22",
+    "chapter": 5,
+    "kind": "mcq",
+    "source": "Ngân hàng 450 câu",
+    "prompt": "Xác định khách thể của vi phạm pháp luật: A lấy trộm chiếc xe máy của B.",
+    "options": ["Chiếc xe máy.", "Quyền bất khả xâm phạm về tài sản của B.", "Quyền sử dụng xe máy của B.", "Cả A, B, C đều sai."],
+    "answer": 1,
+    "explanation": "Khách thể là quan hệ xã hội bị xâm hại — quyền sở hữu, quyền bất khả xâm phạm về tài sản của B; chiếc xe máy là đối tượng tác động."
+  },
+  {
+    "id": "b5-23",
+    "chapter": 5,
+    "kind": "mcq",
+    "source": "Ngân hàng 450 câu",
+    "prompt": "Xác định loại vi phạm pháp luật: A điều khiển xe máy vượt đèn đỏ.",
+    "options": ["Vi phạm hình sự.", "Vi phạm hành chính.", "Vi phạm dân sự.", "Vi phạm kỷ luật."],
+    "answer": 1,
+    "explanation": "Vượt đèn đỏ là hành vi vi phạm quy tắc trật tự, an toàn giao thông đường bộ, bị xử phạt hành chính."
+  },
+  {
+    "id": "b5-24",
+    "chapter": 5,
+    "kind": "mcq",
+    "source": "Ngân hàng 450 câu",
+    "prompt": "Vi phạm pháp luật là hành vi trái pháp luật, có lỗi, do ……… thực hiện, xâm hại đến các ……… được bảo vệ.",
+    "options": [
+      "Chủ thể có năng lực pháp luật thực hiện – quan hệ pháp luật.",
+      "Chủ thể có năng lực hành vi thực hiện – quan hệ xã hội.",
+      "Chủ thể 18 tuổi thực hiện – quan hệ pháp luật.",
+      "Chủ thể có năng lực trách nhiệm pháp lý thực hiện – quan hệ xã hội."
+    ],
+    "answer": 3,
+    "explanation": "Vi phạm pháp luật là hành vi trái pháp luật, có lỗi, do chủ thể có năng lực trách nhiệm pháp lý thực hiện, xâm hại các quan hệ xã hội được pháp luật bảo vệ."
+  },
+  {
+    "id": "b5-25",
+    "chapter": 5,
+    "kind": "mcq",
+    "source": "Ngân hàng 450 câu",
+    "prompt": "Hành vi nào sau đây là vi phạm pháp luật?",
+    "options": [
+      "Ý định trộm cắp tài sản của người khác.",
+      "Hành vi gây thương tích cho người khác của người tâm thần.",
+      "Hành vi trốn thuế.",
+      "Cả A, B, C."
+    ],
+    "answer": 2,
+    "explanation": "Trốn thuế là hành vi trái pháp luật có lỗi do chủ thể có năng lực trách nhiệm pháp lý thực hiện. Ý định chưa thành hành vi không phải vi phạm; người tâm thần mất năng lực trách nhiệm pháp lý nên không bị coi là vi phạm."
+  },
+  {
+    "id": "b5-26",
+    "chapter": 5,
+    "kind": "mcq",
+    "source": "Ngân hàng 450 câu",
+    "prompt": "Chọn nhận định đúng:",
+    "options": [
+      "Vi phạm pháp luật là hành vi do cá nhân thực hiện.",
+      "Vi phạm pháp luật có thể có lỗi hoặc không có lỗi.",
+      "Vi phạm pháp luật là hành vi do chủ thể có năng lực trách nhiệm pháp lý thực hiện.",
+      "Cả A, B, C đều đúng."
+    ],
+    "answer": 2,
+    "explanation": "Chủ thể vi phạm pháp luật có thể là cá nhân hoặc pháp nhân thương mại (trong một số tội phạm), nhưng phải có năng lực trách nhiệm pháp lý."
+  },
+  {
+    "id": "b5-27",
+    "chapter": 5,
+    "kind": "mcq",
+    "source": "Ngân hàng 450 câu",
+    "prompt": "Xác định lỗi: Một người thợ sửa xe cố tình chỉnh sửa phanh xe nguy hiểm để khách hàng sớm quay lại tiệm sửa xe. Do phanh không an toàn nên xe lao xuống vực gây chết người.",
+    "options": ["Cố ý trực tiếp.", "Cố ý gián tiếp.", "Vô ý do quá tự tin.", "Vô ý do cẩu thả."],
+    "answer": 1,
+    "explanation": "Người thợ nhận thức rõ nguy cơ chết người có thể xảy ra nhưng không mong muốn, vẫn để mặc hậu quả xảy ra — lỗi cố ý gián tiếp."
+  },
+  {
+    "id": "b5-28",
+    "chapter": 5,
+    "kind": "mcq",
+    "source": "Ngân hàng 450 câu",
+    "prompt": "Những trường hợp loại trừ vi phạm pháp luật là:",
+    "options": [
+      "Chủ thể là người mất năng lực hành vi.",
+      "Phòng vệ chính đáng.",
+      "Tình huống cấp thiết – sự kiện bất ngờ.",
+      "Cả A, B, C."
+    ],
+    "answer": 3,
+    "explanation": "Hành vi gây thiệt hại trong phòng vệ chính đáng, tình thế cấp thiết, sự kiện bất ngờ hoặc do người mất năng lực trách nhiệm pháp lý thực hiện không bị coi là vi phạm pháp luật."
+  },
+  {
+    "id": "b5-29",
+    "chapter": 5,
+    "kind": "mcq",
+    "source": "Ngân hàng 450 câu",
+    "prompt": "Chủ thể của vi phạm pháp luật có thể là:",
+    "options": ["Cá nhân.", "Tổ chức.", "Cá nhân hoặc tổ chức.", "A, B, C đều sai."],
+    "answer": 2,
+    "explanation": "Chủ thể vi phạm pháp luật có thể là cá nhân hoặc tổ chức (pháp nhân thương mại trong phạm vi luật định)."
+  },
+  {
+    "id": "b5-30",
+    "chapter": 5,
+    "kind": "mcq",
+    "source": "Ngân hàng 450 câu",
+    "prompt": "Đây là biện pháp trách nhiệm pháp lý nghiêm khắc nhất:",
+    "options": ["Trách nhiệm pháp lý hành chính.", "Trách nhiệm pháp lý hình sự.", "Trách nhiệm kỷ luật.", "Trách nhiệm pháp lý dân sự."],
+    "answer": 1,
+    "explanation": "Trách nhiệm hình sự là loại trách nhiệm pháp lý nghiêm khắc nhất, do Tòa án áp dụng, có thể tước tự do, tước quyền công dân…"
+  },
+  {
+    "id": "b5-31",
+    "chapter": 5,
+    "kind": "mcq",
+    "source": "Ngân hàng 450 câu",
+    "prompt": "Theo Bộ luật Hình sự năm 2015, Công ty hóa chất A chôn các thùng thuốc trừ sâu xuống đất làm ô nhiễm môi trường, thiệt hại nặng nề khu dân cư. Trách nhiệm pháp lý áp dụng cho công ty là:",
+    "options": ["Trách nhiệm pháp lý dân sự.", "Trách nhiệm pháp lý hành chính.", "Trách nhiệm kỷ luật.", "Trách nhiệm pháp lý hình sự."],
+    "answer": 3,
+    "explanation": "Hành vi gây ô nhiễm môi trường nghiêm trọng có thể cấu thành tội phạm; BLHS 2015 quy định pháp nhân thương mại phải chịu trách nhiệm hình sự về một số tội, trong đó có tội gây ô nhiễm môi trường."
+  },
+  {
+    "id": "b5-32",
+    "chapter": 5,
+    "kind": "mcq",
+    "source": "Ngân hàng 450 câu",
+    "prompt": "Độ tuổi phải chịu trách nhiệm về mọi loại tội phạm là:",
+    "options": ["Từ đủ 15 tuổi.", "Từ đủ 18 tuổi.", "Từ đủ 16 tuổi.", "Từ đủ 17 tuổi."],
+    "answer": 2,
+    "explanation": "Người từ đủ 16 tuổi trở lên phải chịu trách nhiệm hình sự về mọi loại tội phạm; người từ đủ 14 đến dưới 16 tuổi chỉ chịu trách nhiệm về một số tội phạm luật định."
+  },
+  {
+    "id": "b5-33",
+    "chapter": 5,
+    "kind": "mcq",
+    "source": "Ngân hàng 450 câu",
+    "prompt": "Chọn nhận định đúng:",
+    "options": [
+      "Mọi biện pháp cưỡng chế của Nhà nước đều là trách nhiệm pháp lý.",
+      "Trách nhiệm pháp lý là biện pháp cưỡng chế của Nhà nước đối với chủ thể vi phạm pháp luật.",
+      "Trách nhiệm pháp lý là biện pháp cưỡng chế bất kỳ của Nhà nước.",
+      "Cả A, B và C đều đúng."
+    ],
+    "answer": 1,
+    "explanation": "Trách nhiệm pháp lý là một loại biện pháp cưỡng chế đặc biệt của nhà nước áp dụng đối với chủ thể có hành vi vi phạm pháp luật, nhằm buộc họ gánh chịu hậu quả bất lợi."
+  },
+  {
+    "id": "b5-34",
+    "chapter": 5,
+    "kind": "mcq",
+    "source": "Ngân hàng 450 câu",
+    "prompt": "A là sinh viên đại học thực hiện hành vi uống rượu và chơi bài trong giảng đường, trách nhiệm pháp lý áp dụng với A là:",
+    "options": ["Trách nhiệm pháp lý hình sự.", "Trách nhiệm pháp lý hành chính.", "Trách nhiệm pháp lý dân sự.", "Trách nhiệm kỷ luật."],
+    "answer": 3,
+    "explanation": "Uống rượu, chơi bài trong giảng đường vi phạm nội quy, quy chế của nhà trường nên A phải chịu trách nhiệm kỷ luật."
+  },
+  {
+    "id": "b5-35",
+    "chapter": 5,
+    "kind": "mcq",
+    "source": "Ngân hàng 450 câu",
+    "prompt": "A thực hiện hành vi trộm hàng hóa có giá trị 5.000.000 đồng trong siêu thị, trách nhiệm pháp lý áp dụng với A là:",
+    "options": ["Trách nhiệm pháp lý hình sự.", "Trách nhiệm pháp lý hành chính.", "Trách nhiệm pháp lý dân sự.", "Trách nhiệm kỷ luật."],
+    "answer": 0,
+    "explanation": "Trộm cắp tài sản trị giá từ 2.000.000 đồng trở lên có thể cấu thành tội trộm cắp tài sản theo BLHS 2015, nên A phải chịu trách nhiệm hình sự."
+  },
+  {
+    "id": "b5-36",
+    "chapter": 5,
+    "kind": "mcq",
+    "source": "Ngân hàng 450 câu",
+    "prompt": "Chọn nhận định đúng:",
+    "options": [
+      "Nhà nước chỉ áp dụng các biện pháp cưỡng chế khi có vi phạm pháp luật.",
+      "Nhà nước chỉ áp dụng các biện pháp cưỡng chế khi có hành vi trái pháp luật xảy ra.",
+      "Nhà nước có thể áp dụng biện pháp cưỡng chế khi không có vi phạm pháp luật.",
+      "Cả A, B, C đều đúng."
+    ],
+    "answer": 2,
+    "explanation": "Không phải mọi biện pháp cưỡng chế nhà nước đều là trách nhiệm pháp lý; nhà nước có thể áp dụng biện pháp cưỡng chế hành chính, phòng ngừa, khắc phục hậu quả… ngay cả khi chưa có vi phạm pháp luật."
+  },
+  {
+    "id": "b5-37",
+    "chapter": 5,
+    "kind": "mcq",
+    "source": "Ngân hàng 450 câu",
+    "prompt": "Chọn nhận định đúng:",
+    "options": [
+      "Trách nhiệm pháp lý là chế tài của quy phạm pháp luật.",
+      "Trách nhiệm pháp lý là sự thực hiện chế tài của quy phạm pháp luật.",
+      "Trách nhiệm pháp lý là sự áp dụng chế tài bất kỳ của quy phạm pháp luật.",
+      "Cả A, B, C đều sai."
+    ],
+    "answer": 1,
+    "explanation": "Trách nhiệm pháp lý là việc áp dụng, thực hiện chế tài của quy phạm pháp luật đối với chủ thể vi phạm, chứ bản thân chế tài chỉ là bộ phận của quy phạm."
+  },
+  {
+    "id": "b5-38",
+    "chapter": 5,
+    "kind": "mcq",
+    "source": "Ngân hàng 450 câu",
+    "prompt": "Độ tuổi chịu trách nhiệm hành chính về mọi hành vi vi phạm hành chính là:",
+    "options": ["Từ đủ 14 tuổi.", "Từ đủ 15 tuổi.", "Từ đủ 16 tuổi.", "Từ đủ 18 tuổi."],
+    "answer": 2,
+    "explanation": "Người từ đủ 16 tuổi trở lên bị xử phạt vi phạm hành chính về mọi hành vi vi phạm hành chính; người từ đủ 14 đến dưới 16 tuổi chỉ bị xử phạt về hành vi do cố ý."
+  },
+  {
+    "id": "b5-39",
+    "chapter": 5,
+    "kind": "mcq",
+    "source": "Ngân hàng 450 câu",
+    "prompt": "Chọn nhận định đúng về chủ thể của trách nhiệm hình sự theo Bộ luật Hình sự năm 2015 (sửa đổi, bổ sung năm 2017):",
+    "options": [
+      "Chủ thể của trách nhiệm hình sự có thể là pháp nhân.",
+      "Chủ thể của trách nhiệm hình sự có thể là cá nhân.",
+      "Chủ thể của trách nhiệm hình sự chỉ có thể là cá nhân.",
+      "Chủ thể của trách nhiệm hình sự có thể là cá nhân hoặc pháp nhân."
+    ],
+    "answer": 3,
+    "explanation": "Theo BLHS 2015, chủ thể của trách nhiệm hình sự gồm cá nhân và pháp nhân thương mại (không phải mọi loại pháp nhân)."
+  },
+  {
+    "id": "b5-40",
+    "chapter": 5,
+    "kind": "mcq",
+    "source": "Ngân hàng 450 câu",
+    "prompt": "Theo quy định của Bộ luật Hình sự, độ tuổi tối thiểu phải chịu trách nhiệm hình sự là:",
+    "options": ["Từ đủ 13 tuổi.", "Từ đủ 14 tuổi.", "Từ đủ 16 tuổi.", "Từ đủ 18 tuổi."],
+    "answer": 1,
+    "explanation": "BLHS 2015 quy định người từ đủ 14 tuổi trở lên phải chịu trách nhiệm hình sự về tội phạm rất nghiêm trọng, đặc biệt nghiêm trọng do cố ý và một số tội rất nghiêm trọng do vô ý được liệt kê."
+  },
+  {
+    "id": "b5-41",
+    "chapter": 5,
+    "kind": "mcq",
+    "source": "Ngân hàng 450 câu",
+    "prompt": "Ngân hàng khởi kiện công ty A vì không trả lãi suất tiền vay đúng thời hạn trong hợp đồng tín dụng. Xác định trách nhiệm pháp lý áp dụng đối với công ty A:",
+    "options": ["Trách nhiệm hình sự.", "Trách nhiệm hành chính.", "Trách nhiệm dân sự.", "Trách nhiệm kỷ luật."],
+    "answer": 2,
+    "explanation": "Vi phạm nghĩa vụ trả nợ theo hợp đồng tín dụng là vi phạm nghĩa vụ dân sự, dẫn đến trách nhiệm dân sự (trả nợ, lãi, bồi thường thiệt hại nếu có)."
+  },
+  {
+    "id": "b5-42",
+    "chapter": 5,
+    "kind": "mcq",
+    "source": "Đề minh họa THL1057",
+    "prompt": "Nội dung nào dưới đây thể hiện mối liên hệ giữa ý thức pháp luật và pháp luật?",
+    "options": [
+      "Chỉ có sự tác động của ý thức pháp luật lên hoạt động áp dụng pháp luật.",
+      "Chỉ có sự tác động của ý thức pháp luật lên hoạt động xây dựng và thực hiện pháp luật.",
+      "Chỉ có sự tác động của pháp luật lên nhận thức, tình cảm, thái độ của người dân về pháp luật.",
+      "Chỉ có sự tác động của ý thức pháp luật đối với pháp luật và ngược lại."
+    ],
+    "answer": 3,
+    "explanation": "Ý thức pháp luật và pháp luật có quan hệ tác động qua lại: ý thức pháp luật ảnh hưởng đến xây dựng, thực hiện pháp luật; pháp luật tác động trở lại nhận thức, tình cảm, thái độ pháp lý của con người."
+  },
+  {
+    "id": "b5-43",
+    "chapter": 5,
+    "kind": "mcq",
+    "source": "Đề minh họa THL1057",
+    "prompt": "Trách nhiệm pháp lý không bao gồm:",
+    "options": ["Trách nhiệm hành chính.", "Trách nhiệm hình sự.", "Trách nhiệm dân sự.", "Trách nhiệm đạo đức."],
+    "answer": 3,
+    "explanation": "Các loại trách nhiệm pháp lý gồm: hình sự, hành chính, dân sự, kỷ luật. Trách nhiệm đạo đức không phải trách nhiệm pháp lý."
+  },
+  {
+    "id": "b5-44",
+    "chapter": 5,
+    "kind": "mcq",
+    "source": "Đề minh họa THL1057",
+    "prompt": "Nhận định nào sau đây là đúng về hành vi vi phạm pháp luật?",
+    "options": [
+      "Những tổn thất về tinh thần không được xác định là hậu quả của hành vi vi phạm pháp luật.",
+      "Hành vi vi phạm pháp luật chỉ tồn tại dưới dạng hành vi là hành động.",
+      "Hậu quả do hành vi vi phạm pháp luật gây ra có thể là thiệt hại vật chất hoặc phi vật chất.",
+      "Vi phạm pháp luật do lỗi vô ý thì không bị áp dụng các biện pháp trách nhiệm pháp lý."
+    ],
+    "answer": 2,
+    "explanation": "Hậu quả của vi phạm pháp luật có thể là thiệt hại vật chất (tài sản, sức khỏe, tính mạng) hoặc phi vật chất (danh dự, uy tín, tinh thần)."
+  },
+  {
+    "id": "b5-45",
+    "chapter": 5,
+    "kind": "tf",
+    "source": "Nhận định Đúng/Sai",
+    "prompt": "Không hành động cũng có thể vi phạm pháp luật.",
+    "options": ["Đúng", "Sai"],
+    "answer": 0,
+    "explanation": "Hành vi vi phạm pháp luật có thể là hành động hoặc không hành động, ví dụ không cứu giúp người đang trong tình trạng nguy hiểm đến tính mạng."
+  },
+  {
+    "id": "b5-46",
+    "chapter": 5,
+    "kind": "tf",
+    "source": "Nhận định Đúng/Sai",
+    "prompt": "Mọi hành vi vi phạm pháp luật đều phải chịu trách nhiệm pháp lý.",
+    "options": ["Đúng", "Sai"],
+    "answer": 1,
+    "explanation": "Trong một số trường hợp, chủ thể vi phạm không bị truy cứu trách nhiệm pháp lý, ví dụ đã quá thời hiệu truy cứu hoặc thuộc trường hợp được miễn trách nhiệm pháp lý."
+  },
+  {
+    "id": "b5-47",
+    "chapter": 5,
+    "kind": "tf",
+    "source": "Nhận định Đúng/Sai",
+    "prompt": "Chỉ có Tòa án nhân dân mới có quyền áp dụng trách nhiệm pháp lý.",
+    "options": ["Đúng", "Sai"],
+    "answer": 1,
+    "explanation": "Ngoài Tòa án, nhiều cơ quan, cá nhân có thẩm quyền khác cũng áp dụng trách nhiệm pháp lý, ví dụ cảnh sát giao thông xử phạt vi phạm hành chính."
+  },
+  {
+    "id": "b5-48",
+    "chapter": 5,
+    "kind": "tf",
+    "source": "Nhận định Đúng/Sai",
+    "prompt": "Ý thức pháp luật được cấu thành từ hệ tư tưởng pháp luật và tâm lý pháp luật.",
+    "options": ["Đúng", "Sai"],
+    "answer": 0,
+    "explanation": "Theo cấu trúc nội dung, ý thức pháp luật gồm hệ tư tưởng pháp luật (tri thức, quan điểm lý luận) và tâm lý pháp luật (tình cảm, thói quen, tâm trạng)."
+  },
+  {
+    "id": "b5-49",
+    "chapter": 5,
+    "kind": "tf",
+    "source": "Nhận định Đúng/Sai",
+    "prompt": "Không thấy trước hành vi của mình là nguy hiểm cho xã hội thì không bị xem là có lỗi.",
+    "options": ["Đúng", "Sai"],
+    "answer": 1,
+    "explanation": "Với lỗi vô ý do cẩu thả, chủ thể không thấy trước hậu quả nguy hiểm dù có thể và cần phải thấy trước; vì vậy không thấy trước không đồng nghĩa với không có lỗi."
+  }
+]

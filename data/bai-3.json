@@ -1,0 +1,442 @@
+[
+  {
+    "id": "b3-01",
+    "chapter": 3,
+    "kind": "mcq",
+    "source": "Câu hỏi ôn tập theo bài",
+    "prompt": "Trong những câu dưới đây, câu nào KHÔNG chính xác về chức năng của pháp luật hiện đại?",
+    "options": [
+      "Chức năng của pháp luật hiện đại là bảo vệ chế độ gia trưởng.",
+      "Chức năng của pháp luật hiện đại là bảo vệ quan hệ xã hội.",
+      "Chức năng của pháp luật hiện đại là điều chỉnh quan hệ xã hội.",
+      "Định chuẩn là một trong những chức năng của pháp luật."
+    ],
+    "answer": 0,
+    "explanation": "Pháp luật hiện đại có các chức năng điều chỉnh, bảo vệ, định chuẩn – định giá trị, giáo dục… chứ không nhằm bảo vệ chế độ gia trưởng."
+  },
+  {
+    "id": "b3-02",
+    "chapter": 3,
+    "kind": "mcq",
+    "source": "Câu hỏi ôn tập theo bài",
+    "prompt": "Các đáp án dưới đây, đáp án nào SAI?",
+    "options": [
+      "Tính quy phạm phổ biến có nghĩa là pháp luật được thể hiện dưới các hình thức pháp lý, văn phong, ngôn ngữ hết sức chặt chẽ.",
+      "Pháp luật có tính bắt buộc chung với phạm vi rộng rãi hơn các quy tắc tập quán, điều lệ hiệp hội.",
+      "Tính quy phạm phổ biến có nghĩa là pháp luật có phạm vi áp dụng rộng rãi với mọi cá nhân, tổ chức thuộc phạm vi điều chỉnh của pháp luật.",
+      "Tính quy phạm phổ biến có nghĩa là pháp luật được áp dụng nhiều lần và hiệu lực không mất đi sau khi áp dụng."
+    ],
+    "answer": 0,
+    "explanation": "“Được thể hiện dưới hình thức pháp lý, văn phong, ngôn ngữ chặt chẽ” là nội dung của tính xác định chặt chẽ về hình thức, không phải tính quy phạm phổ biến."
+  },
+  {
+    "id": "b3-03",
+    "chapter": 3,
+    "kind": "mcq",
+    "source": "Câu hỏi ôn tập theo bài",
+    "prompt": "Bản chất của pháp luật theo quan niệm chủ nghĩa Mác – Lênin chủ yếu thể hiện qua:",
+    "options": [
+      "Tính văn hóa của pháp luật.",
+      "Tính giai cấp và tính xã hội của pháp luật.",
+      "Tính xác định chặt chẽ về hình thức.",
+      "Sự hình thành pháp luật trong lịch sử xã hội loài người."
+    ],
+    "answer": 1,
+    "explanation": "Theo quan điểm Mác – Lênin, bản chất pháp luật thể hiện ở sự thống nhất giữa tính giai cấp và tính xã hội."
+  },
+  {
+    "id": "b3-04",
+    "chapter": 3,
+    "kind": "mcq",
+    "source": "Câu hỏi ôn tập theo bài",
+    "prompt": "Trong số các đáp án dưới đây, đáp án nào KHÔNG đúng?",
+    "options": [
+      "Văn bản quy phạm pháp luật là loại nguồn pháp luật của Việt Nam.",
+      "Học thuyết pháp lý là nguồn pháp luật của Việt Nam.",
+      "Án lệ là nguồn pháp luật của Việt Nam.",
+      "Tập quán pháp là loại nguồn pháp luật của Việt Nam."
+    ],
+    "answer": 1,
+    "explanation": "Học thuyết pháp lý là nguồn luật ở nhiều quốc gia nhưng không phải nguồn pháp luật chính thức của Việt Nam hiện nay."
+  },
+  {
+    "id": "b3-05",
+    "chapter": 3,
+    "kind": "mcq",
+    "source": "Câu hỏi ôn tập theo bài",
+    "prompt": "Trong những đáp án dưới đây, đáp án nào ĐÚNG?",
+    "options": [
+      "Điều lệ Đảng là loại văn bản quy phạm pháp luật.",
+      "Pháp luật có chức năng giáo dục.",
+      "Án lệ là loại văn bản quy phạm pháp luật.",
+      "Ai cũng có thể ban hành pháp luật và đó là biểu hiện của nền dân chủ."
+    ],
+    "answer": 1,
+    "explanation": "Giáo dục là một trong các chức năng của pháp luật. Điều lệ Đảng không phải văn bản quy phạm pháp luật; án lệ là nguồn luật, không phải văn bản quy phạm pháp luật; chỉ cơ quan nhà nước có thẩm quyền mới ban hành pháp luật."
+  },
+  {
+    "id": "b3-06",
+    "chapter": 3,
+    "kind": "mcq",
+    "source": "Câu hỏi ôn tập theo bài",
+    "prompt": "Đặc điểm nào dưới đây KHÔNG phải là đặc điểm của văn bản quy phạm pháp luật?",
+    "options": [
+      "Được ban hành theo đúng thẩm quyền.",
+      "Được ban hành theo trình tự, thủ tục xác định.",
+      "Có tính xác định chặt chẽ về hình thức.",
+      "Có tính cá biệt, cụ thể."
+    ],
+    "answer": 3,
+    "explanation": "Văn bản quy phạm pháp luật chứa quy tắc xử sự chung, áp dụng nhiều lần; tính cá biệt, cụ thể là đặc điểm của văn bản áp dụng pháp luật."
+  },
+  {
+    "id": "b3-07",
+    "chapter": 3,
+    "kind": "mcq",
+    "source": "Câu hỏi ôn tập theo bài",
+    "prompt": "Các loại nguồn (hình thức) của pháp luật Việt Nam hiện nay là:",
+    "options": [
+      "Hương ước.",
+      "Học thuyết chính trị – pháp lý.",
+      "Văn bản pháp luật, tập quán, án lệ, lẽ công bằng, nguyên tắc pháp luật.",
+      "Điều lệ của các công ty."
+    ],
+    "answer": 2,
+    "explanation": "Nguồn pháp luật Việt Nam hiện nay gồm văn bản quy phạm pháp luật, tập quán pháp, án lệ, lẽ công bằng và các nguyên tắc pháp luật (được ghi nhận trong BLDS 2015 và các văn bản liên quan)."
+  },
+  {
+    "id": "b3-08",
+    "chapter": 3,
+    "kind": "mcq",
+    "source": "Câu hỏi ôn tập theo bài",
+    "prompt": "Trong những đáp án dưới đây, đáp án nào ĐÚNG?",
+    "options": [
+      "Bộ luật do Quốc hội ban hành.",
+      "Bộ luật do Ủy ban Thường vụ Quốc hội ban hành.",
+      "Bộ luật do Chủ tịch nước ban hành.",
+      "Bộ luật do Chính phủ ban hành."
+    ],
+    "answer": 0,
+    "explanation": "Quốc hội là cơ quan có thẩm quyền ban hành Hiến pháp, luật, bộ luật và nghị quyết."
+  },
+  {
+    "id": "b3-09",
+    "chapter": 3,
+    "kind": "mcq",
+    "source": "Câu hỏi ôn tập theo bài",
+    "prompt": "Trong những đáp án dưới đây, đáp án nào ĐÚNG?",
+    "options": [
+      "Nghị định do Chính phủ ban hành.",
+      "Quyết định của Chánh án Tòa án nhân dân tối cao là loại văn bản quy phạm pháp luật.",
+      "Nghị quyết của Chủ tịch nước là loại nguồn luật.",
+      "Lẽ công bằng không phải là nguồn luật ở Việt Nam."
+    ],
+    "answer": 0,
+    "explanation": "Chính phủ ban hành nghị định để quy định chi tiết và hướng dẫn thi hành luật, nghị quyết của Quốc hội, pháp lệnh…"
+  },
+  {
+    "id": "b3-10",
+    "chapter": 3,
+    "kind": "mcq",
+    "source": "Câu hỏi ôn tập theo bài",
+    "prompt": "Tính xác định chặt chẽ về hình thức của pháp luật có nghĩa là:",
+    "options": [
+      "Pháp luật có loại nguồn cơ bản là văn bản quy phạm pháp luật và tập quán.",
+      "Pháp luật khái quát hóa và điều chỉnh các quan hệ xã hội cơ bản nhất.",
+      "Pháp luật được thể hiện bằng các hình thức rõ ràng, xác định nhằm đảm bảo tính chính xác cao.",
+      "Các hình thức thể hiện của pháp luật rất đa dạng, phong phú."
+    ],
+    "answer": 2,
+    "explanation": "Tính xác định chặt chẽ về hình thức đòi hỏi nội dung pháp luật được thể hiện trong những hình thức rõ ràng, chính xác, thống nhất, bảo đảm áp dụng đúng."
+  },
+  {
+    "id": "b3-11",
+    "chapter": 3,
+    "kind": "mcq",
+    "source": "Câu hỏi ôn tập theo bài",
+    "prompt": "Trong các câu sau, câu nào SAI?",
+    "options": [
+      "Hiến pháp có hiệu lực pháp lý cao nhất trong hệ thống pháp luật quốc gia.",
+      "Hiến pháp là luật gốc, luật cơ bản của quốc gia.",
+      "Hiến pháp là văn bản quy phạm pháp luật do Ủy ban Thường vụ Quốc hội ban hành.",
+      "Hiến pháp là cơ sở nền tảng cho toàn bộ hệ thống pháp luật."
+    ],
+    "answer": 2,
+    "explanation": "Hiến pháp do Quốc hội ban hành, không phải Ủy ban Thường vụ Quốc hội."
+  },
+  {
+    "id": "b3-12",
+    "chapter": 3,
+    "kind": "mcq",
+    "source": "Câu hỏi ôn tập theo bài",
+    "prompt": "Trong số các văn bản sau đây, văn bản nào KHÔNG phải là văn bản quy phạm pháp luật?",
+    "options": [
+      "Bản án, quyết định của tòa án.",
+      "Nghị quyết do Hội đồng nhân dân ban hành.",
+      "Luật do Quốc hội ban hành.",
+      "Nghị định do Chính phủ ban hành."
+    ],
+    "answer": 0,
+    "explanation": "Bản án, quyết định của tòa án là văn bản áp dụng pháp luật, áp dụng một lần cho chủ thể cụ thể; không phải văn bản quy phạm pháp luật."
+  },
+  {
+    "id": "b3-13",
+    "chapter": 3,
+    "kind": "mcq",
+    "source": "Câu hỏi ôn tập theo bài",
+    "prompt": "Trong những đáp án dưới đây, đáp án nào ĐÚNG?",
+    "options": [
+      "Lẽ công bằng là nguồn luật ở Việt Nam hiện nay.",
+      "Luật được làm ra bởi nhân dân toàn quốc được gọi là tập quán pháp.",
+      "Thủ tướng ban hành pháp lệnh để điều chỉnh quan hệ xã hội được Quốc hội giao.",
+      "Tập quán pháp là loại pháp luật được làm ra bởi sự sáng tạo của các quốc gia."
+    ],
+    "answer": 0,
+    "explanation": "BLDS 2015 ghi nhận lẽ công bằng là nguồn được viện dẫn khi không có luật, tập quán, án lệ và nguyên tắc pháp luật; pháp lệnh do Ủy ban Thường vụ Quốc hội ban hành."
+  },
+  {
+    "id": "b3-14",
+    "chapter": 3,
+    "kind": "mcq",
+    "source": "Câu hỏi ôn tập theo bài",
+    "prompt": "Các đáp án dưới đây, đáp án nào SAI?",
+    "options": [
+      "Pháp luật là tổng thể các quy tắc được thừa nhận, ban hành và bảo đảm thực hiện bởi nhà nước.",
+      "Pháp luật hình thành từ các quyết định pháp lý do tòa án ban hành và được nhà nước thừa nhận áp dụng cho các trường hợp tương tự về sau.",
+      "Pháp luật hình thành từ các tập quán trong cộng đồng và được nhà nước thừa nhận có giá trị áp dụng.",
+      "Pháp luật là tổng thể các quy tắc được thừa nhận bởi toàn thể cộng đồng và chỉ được thực hiện bởi nhà nước trong xã hội."
+    ],
+    "answer": 3,
+    "explanation": "Pháp luật do nhà nước ban hành hoặc thừa nhận, được bảo đảm thực hiện bằng quyền lực nhà nước và có tính bắt buộc đối với mọi chủ thể thuộc phạm vi điều chỉnh, không chỉ riêng nhà nước."
+  },
+  {
+    "id": "b3-15",
+    "chapter": 3,
+    "kind": "mcq",
+    "source": "Câu hỏi ôn tập theo bài",
+    "prompt": "Pháp luật được đảm bảo thực hiện bằng nhà nước qua:",
+    "options": [
+      "Các điều lệ của các tổ chức xã hội được nhà nước thừa nhận.",
+      "Sức mạnh của tất cả mọi người trong xã hội.",
+      "Dư luận xã hội.",
+      "Các biện pháp cưỡng chế, thuyết phục, giáo dục, hỗ trợ và các biện pháp khác do nhà nước tiến hành."
+    ],
+    "answer": 3,
+    "explanation": "Nhà nước bảo đảm thực hiện pháp luật bằng nhiều biện pháp, trong đó cưỡng chế nhà nước là biện pháp đặc trưng, kết hợp thuyết phục, giáo dục, hỗ trợ…"
+  },
+  {
+    "id": "b3-16",
+    "chapter": 3,
+    "kind": "mcq",
+    "source": "Câu hỏi ôn tập theo bài",
+    "prompt": "Các đáp án dưới đây, đáp án nào SAI?",
+    "options": [
+      "Pháp luật chỉ là hệ thống các quy tắc xử sự chung do nhà nước ban hành.",
+      "Pháp luật được thể hiện dưới các hình thức xác định chặt chẽ.",
+      "Pháp luật được đảm bảo thực hiện bằng nhà nước.",
+      "Pháp luật là hệ thống quy tắc xử sự nhằm điều chỉnh các quan hệ trong xã hội."
+    ],
+    "answer": 0,
+    "explanation": "Pháp luật do nhà nước ban hành hoặc thừa nhận; không chỉ gồm các quy tắc do nhà nước ban hành."
+  },
+  {
+    "id": "b3-17",
+    "chapter": 3,
+    "kind": "mcq",
+    "source": "Câu hỏi ôn tập theo bài",
+    "prompt": "Điều ước quốc tế:",
+    "options": [
+      "Là kết quả của hoạt động xét xử của các tổ chức tài phán quốc tế.",
+      "Là các văn bản pháp lý chứa đựng các quy phạm do các chủ thể luật quốc tế thỏa thuận ban hành, làm phát sinh, thay đổi hay chấm dứt quyền và nghĩa vụ của các bên trong quan hệ quốc tế.",
+      "Là các tập quán thương mại được hình thành trong hoạt động lưu thông kinh tế giữa các quốc gia.",
+      "Là nguồn luật cao nhất được áp dụng trong một quốc gia."
+    ],
+    "answer": 1,
+    "explanation": "Điều ước quốc tế là thỏa thuận bằng văn bản giữa các chủ thể luật quốc tế, làm phát sinh, thay đổi hoặc chấm dứt quyền, nghĩa vụ theo luật quốc tế."
+  },
+  {
+    "id": "b3-18",
+    "chapter": 3,
+    "kind": "mcq",
+    "source": "Ngân hàng 450 câu",
+    "prompt": "“Pháp luật chỉ mang tính giai cấp”. Theo quan điểm chủ nghĩa Mác – Lênin, đây là nhận định:",
+    "options": [
+      "Sai, vì xét về bản chất thì pháp luật vừa mang tính giai cấp vừa mang tính xã hội.",
+      "Đúng, vì xét về bản chất thì pháp luật vừa mang tính giai cấp vừa mang tính xã hội.",
+      "Sai, vì pháp luật mang tính xã hội.",
+      "Đúng, vì pháp luật mang tính giai cấp."
+    ],
+    "answer": 0,
+    "explanation": "Pháp luật vừa thể hiện ý chí giai cấp thống trị (tính giai cấp) vừa điều chỉnh các quan hệ xã hội chung (tính xã hội), nên nhận định chỉ mang tính giai cấp là sai."
+  },
+  {
+    "id": "b3-19",
+    "chapter": 3,
+    "kind": "mcq",
+    "source": "Ngân hàng 450 câu",
+    "prompt": "Theo quan điểm chủ nghĩa Mác – Lênin, “…… là hệ thống các quy tắc xử sự do nhà nước ban hành và bảo đảm thực hiện, thể hiện ý chí của giai cấp thống trị trong xã hội, là nhân tố điều chỉnh các quan hệ xã hội”.",
+    "options": ["Văn bản áp dụng pháp luật.", "Văn bản quy phạm pháp luật.", "Pháp luật.", "Quy phạm pháp luật."],
+    "answer": 2,
+    "explanation": "Đó là khái niệm pháp luật theo quan điểm Mác – Lênin: hệ thống các quy tắc xử sự do nhà nước ban hành, bảo đảm thực hiện, thể hiện ý chí giai cấp thống trị và điều chỉnh quan hệ xã hội."
+  },
+  {
+    "id": "b3-20",
+    "chapter": 3,
+    "kind": "mcq",
+    "source": "Ngân hàng 450 câu",
+    "prompt": "“Chỉ có pháp luật mới có tính bắt buộc.” Đây là nhận định:",
+    "options": [
+      "Đúng, vì pháp luật do nhà nước ban hành.",
+      "Sai, vì pháp luật do nhà nước thừa nhận.",
+      "Sai, vì có quy phạm tôn giáo cũng có tính bắt buộc.",
+      "Đúng, vì các quy phạm xã hội khác cũng có tính bắt buộc."
+    ],
+    "answer": 2,
+    "explanation": "Các quy phạm xã hội khác như quy phạm tôn giáo, đạo đức, điều lệ tổ chức cũng có tính bắt buộc trong phạm vi nhất định; điểm khác là pháp luật được bảo đảm bằng quyền lực nhà nước."
+  },
+  {
+    "id": "b3-21",
+    "chapter": 3,
+    "kind": "mcq",
+    "source": "Ngân hàng 450 câu",
+    "prompt": "Tính quy phạm phổ biến của pháp luật được hiểu là:",
+    "options": ["Khuôn mẫu.", "Chuẩn mực.", "Ngôn ngữ phải chính xác, hiểu một nghĩa.", "Khuôn mẫu, chuẩn mực cho hành vi."],
+    "answer": 3,
+    "explanation": "Tính quy phạm phổ biến thể hiện ở chỗ pháp luật đưa ra những khuôn mẫu, chuẩn mực cho hành vi của con người, được áp dụng chung và nhiều lần."
+  },
+  {
+    "id": "b3-22",
+    "chapter": 3,
+    "kind": "mcq",
+    "source": "Ngân hàng 450 câu",
+    "prompt": "Tính xác định chặt chẽ về hình thức của pháp luật được hiểu là:",
+    "options": [
+      "Là tiêu chuẩn để đánh giá hành vi.",
+      "Ngôn ngữ.",
+      "Nội dung của pháp luật phải được thể hiện trong những hình thức xác định, sử dụng ngôn ngữ pháp lý rõ ràng, chính xác, một nghĩa, có khả năng áp dụng trực tiếp.",
+      "Được thể hiện trong những hình thức."
+    ],
+    "answer": 2,
+    "explanation": "Tính xác định chặt chẽ về hình thức đòi hỏi pháp luật tồn tại dưới những hình thức xác định, ngôn ngữ pháp lý rõ ràng, chính xác, thống nhất, áp dụng được trực tiếp."
+  },
+  {
+    "id": "b3-23",
+    "chapter": 3,
+    "kind": "mcq",
+    "source": "Ngân hàng 450 câu",
+    "prompt": "“…… là hình thức nhà nước thừa nhận một số tập quán đã lưu truyền trong xã hội, phù hợp với lợi ích của giai cấp thống trị và nâng chúng lên thành pháp luật”. Đây là khái niệm:",
+    "options": ["Tiền lệ pháp.", "Văn bản quy phạm pháp luật.", "Tập quán pháp.", "Quy phạm pháp luật."],
+    "answer": 2,
+    "explanation": "Tập quán pháp là tập quán đã được nhà nước thừa nhận, nâng lên thành quy tắc xử sự có tính pháp lý và được nhà nước bảo đảm thực hiện."
+  },
+  {
+    "id": "b3-24",
+    "chapter": 3,
+    "kind": "mcq",
+    "source": "Ngân hàng 450 câu",
+    "prompt": "“…… là văn bản do cơ quan nhà nước có thẩm quyền ban hành theo thủ tục, trình tự luật định, trong đó có quy tắc xử sự chung, được nhà nước bảo đảm thực hiện nhằm điều chỉnh các quan hệ xã hội”. Đây là khái niệm:",
+    "options": ["Quy phạm pháp luật.", "Quy phạm xã hội.", "Văn bản quy phạm pháp luật.", "Tiền lệ pháp."],
+    "answer": 2,
+    "explanation": "Văn bản quy phạm pháp luật do cơ quan nhà nước có thẩm quyền ban hành theo trình tự, thủ tục luật định, chứa quy tắc xử sự chung và được bảo đảm thực hiện."
+  },
+  {
+    "id": "b3-25",
+    "chapter": 3,
+    "kind": "mcq",
+    "source": "Ngân hàng 450 câu",
+    "prompt": "Hình thức pháp luật nào sau đây được thừa nhận là nguồn luật chính thức ở Việt Nam?",
+    "options": ["Tiền lệ pháp.", "Tập quán pháp.", "Quy phạm pháp luật.", "Văn bản quy phạm pháp luật."],
+    "answer": 3,
+    "explanation": "Ở Việt Nam, văn bản quy phạm pháp luật là nguồn pháp luật chính thức, chủ yếu; tập quán pháp, án lệ chỉ được áp dụng trong phạm vi, điều kiện luật định."
+  },
+  {
+    "id": "b3-26",
+    "chapter": 3,
+    "kind": "mcq",
+    "source": "Đề minh họa THL1057",
+    "prompt": "Ngày nay, pháp luật được coi là hệ thống các quy tắc xử sự do:",
+    "options": [
+      "Cộng đồng dân cư đặt ra và mọi người tự nguyện tuân theo.",
+      "Nhà nước đặt ra hoặc thừa nhận và bảo đảm thực hiện bằng quyền lực nhà nước.",
+      "Các tổ chức xã hội kiến tạo ra và buộc các thành viên trong tổ chức phải tuân theo.",
+      "Ban Chấp hành Trung ương Đảng đặt ra và bảo đảm thực hiện."
+    ],
+    "answer": 1,
+    "explanation": "Pháp luật là hệ thống quy tắc xử sự do nhà nước ban hành hoặc thừa nhận, được bảo đảm thực hiện bằng quyền lực nhà nước."
+  },
+  {
+    "id": "b3-27",
+    "chapter": 3,
+    "kind": "mcq",
+    "source": "Đề minh họa THL1057",
+    "prompt": "Trong hệ thống pháp luật Việt Nam, Bộ luật do cơ quan nào ban hành?",
+    "options": ["Ủy ban Thường vụ Quốc hội.", "Quốc hội.", "Chính phủ.", "Hội đồng Thẩm phán Tòa án nhân dân tối cao."],
+    "answer": 1,
+    "explanation": "Quốc hội ban hành Hiến pháp, luật, bộ luật; Ủy ban Thường vụ Quốc hội ban hành pháp lệnh, nghị quyết."
+  },
+  {
+    "id": "b3-28",
+    "chapter": 3,
+    "kind": "mcq",
+    "source": "Đề minh họa THL1057",
+    "prompt": "Nhận định nào dưới đây không đúng về vai trò của tập quán trong việc xây dựng và áp dụng luật tại Việt Nam?",
+    "options": [
+      "Tập quán là nguồn pháp luật chủ yếu, quan trọng nhất trong hệ thống pháp luật Việt Nam hiện nay.",
+      "Tập quán là nguồn pháp luật trong hệ thống pháp luật Việt Nam hiện nay.",
+      "Tập quán có vai trò quan trọng trong hệ thống các loại nguồn của pháp luật dân sự, hôn nhân và gia đình.",
+      "Áp dụng tập quán nhưng phải bảo đảm quyền con người, lợi ích chính đáng của con người."
+    ],
+    "answer": 0,
+    "explanation": "Văn bản quy phạm pháp luật mới là nguồn pháp luật chủ yếu, quan trọng nhất ở Việt Nam; tập quán chỉ được áp dụng khi pháp luật không quy định và không trái nguyên tắc, đạo đức xã hội."
+  },
+  {
+    "id": "b3-29",
+    "chapter": 3,
+    "kind": "tf",
+    "source": "Nhận định Đúng/Sai",
+    "prompt": "Pháp luật là tiêu chuẩn (chuẩn mực) duy nhất đánh giá hành vi con người.",
+    "options": ["Đúng", "Sai"],
+    "answer": 1,
+    "explanation": "Ngoài pháp luật còn có đạo đức, phong tục, tập quán, tín điều tôn giáo… cùng tham gia đánh giá, điều chỉnh hành vi con người."
+  },
+  {
+    "id": "b3-30",
+    "chapter": 3,
+    "kind": "tf",
+    "source": "Nhận định Đúng/Sai",
+    "prompt": "Pháp luật do Nhà nước ban hành và chỉ được thể hiện bằng hình thức văn bản quy phạm pháp luật.",
+    "options": ["Đúng", "Sai"],
+    "answer": 1,
+    "explanation": "Ngoài văn bản quy phạm pháp luật, pháp luật còn thể hiện qua tập quán pháp, tiền lệ pháp, án lệ… tùy điều kiện pháp lý của từng quốc gia."
+  },
+  {
+    "id": "b3-31",
+    "chapter": 3,
+    "kind": "tf",
+    "source": "Nhận định Đúng/Sai",
+    "prompt": "Tiền lệ pháp không phải là một hình thức pháp luật chính yếu ở Việt Nam.",
+    "options": ["Đúng", "Sai"],
+    "answer": 0,
+    "explanation": "Ở Việt Nam, văn bản quy phạm pháp luật là hình thức pháp luật chủ yếu; tiền lệ pháp chưa phải hình thức chính yếu."
+  },
+  {
+    "id": "b3-32",
+    "chapter": 3,
+    "kind": "tf",
+    "source": "Nhận định Đúng/Sai",
+    "prompt": "Chỉ có pháp luật mới có tính bắt buộc.",
+    "options": ["Đúng", "Sai"],
+    "answer": 1,
+    "explanation": "Các quy phạm xã hội khác cũng có tính bắt buộc trong phạm vi của chúng; pháp luật khác biệt ở tính bắt buộc chung và được bảo đảm bằng quyền lực nhà nước."
+  },
+  {
+    "id": "b3-33",
+    "chapter": 3,
+    "kind": "tf",
+    "source": "Nhận định Đúng/Sai",
+    "prompt": "Tập quán pháp khác với tập quán ở đặc điểm được nhà nước bảo đảm thực hiện.",
+    "options": ["Đúng", "Sai"],
+    "answer": 0,
+    "explanation": "Tập quán pháp là tập quán đã được nhà nước thừa nhận, nâng lên thành quy tắc có tính pháp lý và bảo đảm thực hiện bằng quyền lực nhà nước."
+  }
+]

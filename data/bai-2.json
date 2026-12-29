@@ -1,0 +1,317 @@
+[
+  {
+    "id": "b2-01",
+    "chapter": 2,
+    "kind": "mcq",
+    "source": "Câu hỏi ôn tập theo bài",
+    "prompt": "X nói trong nhà nước đơn nhất thì có lãnh thổ chung nhất, có các đơn vị hành chính – lãnh thổ cấu thành nhà nước không có chủ quyền riêng. Y nói các tỉnh hoặc thành phố trực thuộc trung ương hiện nay vẫn có chủ quyền, có quyền quyết định về việc phát triển kinh tế – xã hội của địa phương đó. Ai đúng? Giải thích?",
+    "options": ["Y đúng", "X đúng"],
+    "answer": 1,
+    "explanation": "X đúng. Trong nhà nước đơn nhất, chỉ nhà nước có chủ quyền quốc gia; các đơn vị hành chính – lãnh thổ không có chủ quyền riêng, chỉ được phân cấp, phân quyền theo luật."
+  },
+  {
+    "id": "b2-02",
+    "chapter": 2,
+    "kind": "mcq",
+    "source": "Câu hỏi ôn tập theo bài",
+    "prompt": "Xem tivi, A thấy Tổng Bí thư ngồi ở hàng ghế đại biểu Quốc hội. A kết luận: Bộ máy nhà nước bao gồm Đảng Cộng sản Việt Nam. B phản đối nói rằng: Tổng Bí thư ngồi đó với vai trò đại biểu Quốc hội; trong bộ máy nhà nước không bao gồm Đảng Cộng sản Việt Nam. Ai đúng? Giải thích?",
+    "options": ["A đúng", "B đúng"],
+    "answer": 1,
+    "explanation": "B đúng. Đảng Cộng sản Việt Nam là tổ chức chính trị lãnh đạo, không phải cơ quan trong bộ máy nhà nước; Tổng Bí thư tham dự với tư cách đại biểu Quốc hội."
+  },
+  {
+    "id": "b2-03",
+    "chapter": 2,
+    "kind": "mcq",
+    "source": "Câu hỏi ôn tập theo bài",
+    "prompt": "Xem tivi, E thấy Chủ tịch Quốc hội điều hành các phiên họp của Quốc hội nên E kết luận Chủ tịch Quốc hội là người chủ tọa các phiên họp của Quốc hội và Ủy ban Thường vụ Quốc hội, tổ chức thực hiện quan hệ đối ngoại của Quốc hội, giữ quan hệ với các đại biểu Quốc hội. G phản đối nói rằng Chủ tịch Quốc hội là người có vị trí cao nhất, đứng đầu và lãnh đạo, quyết định mọi hoạt động của Quốc hội. Ai đúng? Giải thích?",
+    "options": ["E đúng", "G đúng"],
+    "answer": 0,
+    "explanation": "E đúng. Chủ tịch Quốc hội chủ tọa các phiên họp, tổ chức hoạt động đối ngoại và quan hệ với đại biểu; Quốc hội là cơ quan tập thể, không có cá nhân nào quyết định mọi hoạt động của Quốc hội."
+  },
+  {
+    "id": "b2-04",
+    "chapter": 2,
+    "kind": "mcq",
+    "source": "Câu hỏi ôn tập theo bài",
+    "prompt": "H nói nhà nước Anh hiện nay là một nhà nước quân chủ, ngôi vua được hình thành bằng phương thức cha truyền con nối. Đây là một nhà nước quân chủ tuyệt đối. M nói nhà nước Anh không phải là nhà nước quân chủ tuyệt đối mà chỉ là nhà nước quân chủ tương đối. Ai đúng? Giải thích?",
+    "options": ["M đúng", "H đúng"],
+    "answer": 0,
+    "explanation": "M đúng. Anh hiện nay là quân chủ đại nghị (quân chủ lập hiến): quyền lực của nhà vua bị hạn chế bởi Hiến pháp và Nghị viện, không phải quân chủ tuyệt đối."
+  },
+  {
+    "id": "b2-05",
+    "chapter": 2,
+    "kind": "mcq",
+    "source": "Câu hỏi ôn tập theo bài",
+    "prompt": "Xem tivi, C thấy ở Mỹ có bầu cử Tổng thống và ở Pháp cũng có bầu cử Tổng thống, C nói cả Mỹ và Pháp đều thuộc chính thể Cộng hòa Tổng thống. D phản đối nói rằng Mỹ thuộc chính thể Cộng hòa Tổng thống nhưng Pháp không phải. Ai đúng? Giải thích?",
+    "options": ["D đúng", "C đúng"],
+    "answer": 0,
+    "explanation": "D đúng. Mỹ là cộng hòa tổng thống; Pháp là cộng hòa lưỡng tính (bán tổng thống), vừa có Tổng thống do dân bầu vừa có Thủ tướng chịu trách nhiệm trước Nghị viện."
+  },
+  {
+    "id": "b2-06",
+    "chapter": 2,
+    "kind": "mcq",
+    "source": "Câu hỏi ôn tập theo bài",
+    "prompt": "K nói chức năng của nhà nước chỉ là hoạt động duy nhất của nhà nước. M phản đối nói rằng chức năng nhà nước là hoạt động chủ yếu của nhà nước, nhưng không loại trừ sự tham gia của các tổ chức, cá nhân khác. Ai đúng? Giải thích?",
+    "options": ["M đúng", "K đúng"],
+    "answer": 0,
+    "explanation": "M đúng. Chức năng nhà nước là những phương diện hoạt động chủ yếu của nhà nước; nhà nước giữ vai trò chủ yếu nhưng các tổ chức, cá nhân khác vẫn có thể tham gia thực hiện."
+  },
+  {
+    "id": "b2-07",
+    "chapter": 2,
+    "kind": "mcq",
+    "source": "Câu hỏi ôn tập theo bài",
+    "prompt": "T nói Bộ Chính trị là một bộ thuộc Chính phủ. H nói trong cơ cấu của Chính phủ Việt Nam không gồm có Bộ Chính trị. Ai đúng? Giải thích?",
+    "options": ["H đúng", "T đúng"],
+    "answer": 0,
+    "explanation": "H đúng. Bộ Chính trị là cơ quan lãnh đạo của Ban Chấp hành Trung ương Đảng; Chính phủ gồm Thủ tướng, các Phó Thủ tướng, các Bộ trưởng và Thủ trưởng cơ quan ngang bộ."
+  },
+  {
+    "id": "b2-08",
+    "chapter": 2,
+    "kind": "mcq",
+    "source": "Câu hỏi ôn tập theo bài",
+    "prompt": "N nói Giám đốc Đại học Quốc gia Hà Nội do Thủ tướng Chính phủ bổ nhiệm, miễn nhiệm và phải chịu trách nhiệm trước Thủ tướng Chính phủ. K nói Đại học Quốc gia Hà Nội cũng giống như các đại học khác do Bộ Giáo dục và Đào tạo quản lý nên Giám đốc Đại học Quốc gia Hà Nội do Bộ trưởng Bộ Giáo dục và Đào tạo bổ nhiệm, miễn nhiệm. Ai đúng? Giải thích?",
+    "options": ["N đúng", "K đúng"],
+    "answer": 0,
+    "explanation": "N đúng. Đại học Quốc gia Hà Nội là đơn vị sự nghiệp công lập trực thuộc Thủ tướng Chính phủ; Giám đốc do Thủ tướng bổ nhiệm, miễn nhiệm và chịu trách nhiệm trước Thủ tướng."
+  },
+  {
+    "id": "b2-09",
+    "chapter": 2,
+    "kind": "mcq",
+    "source": "Câu hỏi ôn tập theo bài",
+    "prompt": "A nói ở Việt Nam chỉ có giáo dục và đào tạo là quốc sách hàng đầu. B nói phát triển khoa học công nghệ cũng là quốc sách hàng đầu, giữ vai trò quan trọng trong phát triển kinh tế – xã hội của đất nước. Ai đúng? Giải thích?",
+    "options": ["A đúng", "B đúng"],
+    "answer": 1,
+    "explanation": "B đúng. Cả giáo dục – đào tạo và khoa học – công nghệ đều được xác định là quốc sách hàng đầu."
+  },
+  {
+    "id": "b2-10",
+    "chapter": 2,
+    "kind": "mcq",
+    "source": "Câu hỏi ôn tập theo bài",
+    "prompt": "A nói chức năng của nhà nước và chức năng của cơ quan nhà nước là giống nhau, thực hiện chức năng của cơ quan nhà nước cũng có nghĩa là thực hiện chức năng của nhà nước. B nói chức năng của nhà nước và chức năng của cơ quan nhà nước là khác nhau. Ai đúng? Giải thích?",
+    "options": ["A đúng", "B đúng"],
+    "answer": 1,
+    "explanation": "B đúng. Chức năng nhà nước là hoạt động chủ yếu trên phạm vi toàn xã hội; chức năng cơ quan nhà nước là những phương diện cụ thể, hẹp hơn, gắn với nhiệm vụ của cơ quan đó."
+  },
+  {
+    "id": "b2-11",
+    "chapter": 2,
+    "kind": "mcq",
+    "source": "Ngân hàng 450 câu",
+    "prompt": "……… là những biểu hiện ra bên ngoài về cách thức tổ chức nhà nước và những biện pháp thực hiện quyền lực nhà nước.",
+    "options": ["Hình thức nhà nước.", "Vai trò của nhà nước.", "Đặc trưng của nhà nước.", "Kiểu nhà nước."],
+    "answer": 0,
+    "explanation": "Hình thức nhà nước là cách thức tổ chức quyền lực nhà nước và những biện pháp thực hiện quyền lực đó, gồm hình thức chính thể, hình thức cấu trúc và chế độ chính trị."
+  },
+  {
+    "id": "b2-12",
+    "chapter": 2,
+    "kind": "mcq",
+    "source": "Ngân hàng 450 câu",
+    "prompt": "Theo quan điểm chủ nghĩa Mác – Lênin, chính thể quân chủ là hình thức mà quyền lực tối cao của nhà nước tập trung:",
+    "options": [
+      "Trong tay một người đứng đầu nhà nước lên ngôi bằng thừa kế ngôi vị.",
+      "Trong một cơ quan được lập ra bằng con đường bầu cử.",
+      "Trong tay một người đứng đầu nhà nước được lập ra bằng con đường bầu cử.",
+      "Trong một lực lượng siêu nhiên."
+    ],
+    "answer": 0,
+    "explanation": "Chính thể quân chủ là hình thức quyền lực tối cao tập trung vào một người đứng đầu nhà nước theo nguyên tắc cha truyền con nối (thừa kế ngôi vị)."
+  },
+  {
+    "id": "b2-13",
+    "chapter": 2,
+    "kind": "mcq",
+    "source": "Ngân hàng 450 câu",
+    "prompt": "……… là sự tổ chức nhà nước theo các đơn vị hành chính – lãnh thổ và tính chất quan hệ giữa các bộ phận cấu thành nhà nước, giữa các cơ quan nhà nước ở trung ương và địa phương.",
+    "options": ["Hình thức cấu trúc nhà nước.", "Hình thức chính thể nhà nước.", "Hình thức cấu thành nhà nước.", "Hình thức quản lý nhà nước."],
+    "answer": 0,
+    "explanation": "Đó là khái niệm hình thức cấu trúc nhà nước, gồm hai dạng cơ bản: nhà nước đơn nhất và nhà nước liên bang."
+  },
+  {
+    "id": "b2-14",
+    "chapter": 2,
+    "kind": "mcq",
+    "source": "Ngân hàng 450 câu",
+    "prompt": "……… là hình thức có từ hai hay nhiều nước thành viên hợp lại, có hai hệ thống cơ quan nhà nước (một cho toàn liên bang và một cho bang), cũng có hai hệ thống pháp luật liên bang và bang.",
+    "options": ["Hình thức cấu trúc đơn nhất.", "Hình thức cấu trúc liên bang.", "Hình thức chính thể cộng hòa.", "Cả A và B đều sai."],
+    "answer": 1,
+    "explanation": "Nhà nước liên bang được hợp thành từ các bang, có hai hệ thống cơ quan nhà nước và hai hệ thống pháp luật: liên bang và bang."
+  },
+  {
+    "id": "b2-15",
+    "chapter": 2,
+    "kind": "mcq",
+    "source": "Ngân hàng 450 câu",
+    "prompt": "Theo Hiến pháp năm 2013, ……… nhà nước là thống nhất, có sự phân công và phối hợp giữa các cơ quan nhà nước trong việc thực hiện các quyền lập pháp, hành pháp và tư pháp.",
+    "options": ["Quyền hành.", "Quyền lực.", "Quyền và nghĩa vụ.", "Quyền thế."],
+    "answer": 1,
+    "explanation": "Điều 2 Hiến pháp 2013: Quyền lực nhà nước là thống nhất, có sự phân công, phối hợp, kiểm soát giữa các cơ quan nhà nước trong việc thực hiện quyền lập pháp, hành pháp, tư pháp."
+  },
+  {
+    "id": "b2-16",
+    "chapter": 2,
+    "kind": "mcq",
+    "source": "Ngân hàng 450 câu",
+    "prompt": "Pháp luật Việt Nam hiện nay quy định độ tuổi của công dân có quyền ứng cử đại biểu Quốc hội nước CHXHCN Việt Nam từ:",
+    "options": ["16 tuổi trở lên.", "18 tuổi trở lên.", "20 tuổi trở lên.", "21 tuổi trở lên."],
+    "answer": 3,
+    "explanation": "Theo Hiến pháp 2013, công dân đủ 18 tuổi trở lên có quyền bầu cử và đủ 21 tuổi trở lên có quyền ứng cử vào Quốc hội, Hội đồng nhân dân."
+  },
+  {
+    "id": "b2-17",
+    "chapter": 2,
+    "kind": "mcq",
+    "source": "Ngân hàng 450 câu",
+    "prompt": "Theo Hiến pháp năm 2013, nếu không có kỳ họp bất thường, mỗi năm Quốc hội Việt Nam triệu tập mấy kỳ họp?",
+    "options": ["01 kỳ.", "02 kỳ.", "03 kỳ.", "Không có quy định phải triệu tập mấy kỳ họp."],
+    "answer": 1,
+    "explanation": "Quốc hội họp thường lệ mỗi năm hai kỳ; ngoài ra có thể họp bất thường khi Chủ tịch nước, Ủy ban Thường vụ Quốc hội, Thủ tướng Chính phủ hoặc ít nhất một phần ba tổng số đại biểu Quốc hội yêu cầu."
+  },
+  {
+    "id": "b2-18",
+    "chapter": 2,
+    "kind": "mcq",
+    "source": "Ngân hàng 450 câu",
+    "prompt": "Theo Hiến pháp năm 2013, cơ quan thực hiện chức năng thực hành quyền công tố và kiểm sát các hoạt động tư pháp là:",
+    "options": ["Quốc hội.", "Chính phủ.", "Tòa án nhân dân.", "Viện kiểm sát nhân dân."],
+    "answer": 3,
+    "explanation": "Viện kiểm sát nhân dân thực hành quyền công tố và kiểm sát các hoạt động tư pháp theo quy định của Hiến pháp và pháp luật."
+  },
+  {
+    "id": "b2-19",
+    "chapter": 2,
+    "kind": "mcq",
+    "source": "Ngân hàng 450 câu",
+    "prompt": "……… chia thành huyện, thị xã và thành phố thuộc tỉnh.",
+    "options": ["Quốc gia.", "Tỉnh.", "Thành phố.", "Xã."],
+    "answer": 1,
+    "explanation": "Theo Hiến pháp 2013, tỉnh được chia thành huyện, thị xã và thành phố thuộc tỉnh; thành phố trực thuộc trung ương chia thành quận, huyện, thị xã và đơn vị hành chính tương đương."
+  },
+  {
+    "id": "b2-20",
+    "chapter": 2,
+    "kind": "mcq",
+    "source": "Ngân hàng 450 câu",
+    "prompt": "……… chia thành xã, thị trấn.",
+    "options": ["Nước.", "Thành phố.", "Thị trấn.", "Huyện."],
+    "answer": 3,
+    "explanation": "Huyện được chia thành xã, thị trấn; quận được chia thành phường."
+  },
+  {
+    "id": "b2-21",
+    "chapter": 2,
+    "kind": "mcq",
+    "source": "Ngân hàng 450 câu",
+    "prompt": "Theo Hiến pháp năm 2013, Hội đồng bầu cử quốc gia do ……… thành lập.",
+    "options": ["Quốc hội.", "Chính phủ.", "Hội đồng nhân dân.", "Tòa án nhân dân tối cao."],
+    "answer": 0,
+    "explanation": "Hội đồng bầu cử quốc gia do Quốc hội thành lập, tổ chức bầu cử đại biểu Quốc hội và hướng dẫn bầu cử đại biểu Hội đồng nhân dân."
+  },
+  {
+    "id": "b2-22",
+    "chapter": 2,
+    "kind": "mcq",
+    "source": "Ngân hàng 450 câu",
+    "prompt": "Nhà nước có mấy dấu hiệu đặc trưng?",
+    "options": ["4.", "5.", "6.", "3."],
+    "answer": 1,
+    "explanation": "Năm đặc trưng cơ bản: quyền lực chính trị công cộng đặc biệt; phân chia, quản lý dân cư theo lãnh thổ; chủ quyền quốc gia; ban hành pháp luật; quy định và thu thuế bắt buộc."
+  },
+  {
+    "id": "b2-23",
+    "chapter": 2,
+    "kind": "mcq",
+    "source": "Đề minh họa THL1057",
+    "prompt": "Chức năng xã hội của Nhà nước Việt Nam không bao gồm nội dung nào dưới đây?",
+    "options": [
+      "Xây dựng hệ thống an sinh xã hội bền vững, hiệu quả, công bằng.",
+      "Xây dựng, phát triển hệ thống giáo dục hiện đại, hội nhập.",
+      "Quản lý, phát triển nền kinh tế thị trường định hướng xã hội chủ nghĩa.",
+      "Hoàn thiện thể chế, chính sách về chăm sóc sức khỏe nhân dân."
+    ],
+    "answer": 2,
+    "explanation": "An sinh, giáo dục và chăm sóc sức khỏe là những nội dung tiêu biểu của chức năng xã hội; quản lý, phát triển nền kinh tế thị trường gắn với chức năng tổ chức và quản lý kinh tế."
+  },
+  {
+    "id": "b2-24",
+    "chapter": 2,
+    "kind": "mcq",
+    "source": "Đề minh họa THL1057",
+    "prompt": "Trong cơ cấu bộ máy Nhà nước Việt Nam hiện nay không bao gồm:",
+    "options": ["Văn phòng Chính phủ.", "Ủy ban Thường vụ Quốc hội.", "Kiểm toán Nhà nước.", "Văn phòng Trung ương Đảng."],
+    "answer": 3,
+    "explanation": "Văn phòng Trung ương Đảng là cơ quan giúp việc của Ban Chấp hành Trung ương Đảng, không thuộc bộ máy nhà nước."
+  },
+  {
+    "id": "b2-25",
+    "chapter": 2,
+    "kind": "mcq",
+    "source": "Đề minh họa THL1057",
+    "prompt": "Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam được tổ chức theo hình thức cấu trúc nào?",
+    "options": ["Cộng hòa.", "Liên minh.", "Liên bang.", "Đơn nhất."],
+    "answer": 3,
+    "explanation": "Việt Nam là nhà nước đơn nhất: có một lãnh thổ, một bộ máy nhà nước thống nhất, một hệ thống pháp luật và một quốc tịch."
+  },
+  {
+    "id": "b2-26",
+    "chapter": 2,
+    "kind": "mcq",
+    "source": "Đề minh họa THL1057",
+    "prompt": "Chính thể Việt Nam Dân chủ Cộng hòa được ghi nhận trong các bản Hiến pháp nào?",
+    "options": [
+      "Hiến pháp năm 1992 và Hiến pháp năm 2013.",
+      "Hiến pháp năm 1946 và Hiến pháp năm 1980.",
+      "Hiến pháp năm 1946 và Hiến pháp năm 1959.",
+      "Hiến pháp năm 1959 và Hiến pháp năm 1992."
+    ],
+    "answer": 2,
+    "explanation": "Hiến pháp 1946 và Hiến pháp 1959 ghi nhận chính thể Việt Nam Dân chủ Cộng hòa; từ Hiến pháp 1980, tên nước là Cộng hòa xã hội chủ nghĩa Việt Nam."
+  },
+  {
+    "id": "b2-27",
+    "chapter": 2,
+    "kind": "tf",
+    "source": "Nhận định Đúng/Sai",
+    "prompt": "Hình thức của nhà nước gồm: hình thức chính thể, hình thức cấu trúc và chế độ chính trị.",
+    "options": ["Đúng", "Sai"],
+    "answer": 0,
+    "explanation": "Hình thức nhà nước được xem xét qua ba yếu tố: hình thức chính thể, hình thức cấu trúc nhà nước và chế độ chính trị."
+  },
+  {
+    "id": "b2-28",
+    "chapter": 2,
+    "kind": "tf",
+    "source": "Nhận định Đúng/Sai",
+    "prompt": "Trong hình thức chính thể cộng hòa đại nghị, thủ tướng chính phủ do nhân dân bầu trực tiếp.",
+    "options": ["Đúng", "Sai"],
+    "answer": 1,
+    "explanation": "Trong cộng hòa đại nghị, chính phủ do Nghị viện lập ra và chịu trách nhiệm trước Nghị viện; người đứng đầu chính phủ không do nhân dân bầu trực tiếp."
+  },
+  {
+    "id": "b2-29",
+    "chapter": 2,
+    "kind": "tf",
+    "source": "Nhận định Đúng/Sai",
+    "prompt": "Bộ máy nhà nước thay đổi khi chức năng của nhà nước thay đổi.",
+    "options": ["Đúng", "Sai"],
+    "answer": 0,
+    "explanation": "Chức năng nhà nước quy định cơ cấu, tổ chức bộ máy; khi nhiệm vụ, chức năng thay đổi thì bộ máy tổ chức thực hiện cũng phải điều chỉnh tương ứng."
+  },
+  {
+    "id": "b2-30",
+    "chapter": 2,
+    "kind": "tf",
+    "source": "Nhận định Đúng/Sai",
+    "prompt": "Bản chất của nhà nước quyết định chức năng của nhà nước.",
+    "options": ["Đúng", "Sai"],
+    "answer": 0,
+    "explanation": "Chức năng nhà nước thể hiện bản chất nhà nước: hoạt động nhằm bảo vệ lợi ích giai cấp thống trị và duy trì trật tự xã hội theo ý chí của giai cấp đó."
+  }
+]

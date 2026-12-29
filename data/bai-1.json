@@ -1,0 +1,300 @@
+[
+  {
+    "id": "b1-01",
+    "chapter": 1,
+    "kind": "mcq",
+    "source": "Câu hỏi ôn tập theo bài",
+    "prompt": "Chọn phương án ĐÚNG trong các khẳng định sau:",
+    "options": [
+      "Nhà nước là tổ chức đặc biệt của quyền lực chính trị, có bộ máy chuyên cưỡng chế.",
+      "Nhà nước là tổ chức đặc biệt của quyền lực chính trị, không có bộ máy chuyên cưỡng chế."
+    ],
+    "answer": 0,
+    "explanation": "Nhà nước có bộ máy chuyên trách cưỡng chế (quân đội, cảnh sát, tòa án…) để bảo đảm các quyết định của mình được thực hiện."
+  },
+  {
+    "id": "b1-02",
+    "chapter": 1,
+    "kind": "mcq",
+    "source": "Câu hỏi ôn tập theo bài",
+    "prompt": "Trong các đáp án dưới đây, đáp án nào ĐÚNG?",
+    "options": [
+      "Chỉ có nhà nước mới có quyền quy định và thu các loại thuế dưới hình thức bắt buộc.",
+      "Quy định pháp luật về thuế của nhà nước không có tính bắt buộc thực hiện.",
+      "Các tổ chức chính trị – xã hội có quyền quy định và thu các loại thuế dưới hình thức bắt buộc.",
+      "Các tổ chức nghề nghiệp có quyền quy định và thu các loại thuế dưới hình thức bắt buộc."
+    ],
+    "answer": 0,
+    "explanation": "Quy định và thu thuế bằng hình thức bắt buộc là đặc trưng riêng của nhà nước, nhằm tạo nguồn tài chính cho bộ máy nhà nước và các công việc chung."
+  },
+  {
+    "id": "b1-03",
+    "chapter": 1,
+    "kind": "mcq",
+    "source": "Câu hỏi ôn tập theo bài",
+    "prompt": "Chọn phương án ĐÚNG trong các khẳng định sau:",
+    "options": [
+      "Nhà nước pháp quyền chỉ được ghi nhận trong các Văn kiện của Đảng Cộng sản Việt Nam.",
+      "Nhà nước pháp quyền được ghi nhận trong các Văn kiện của Đảng Cộng sản Việt Nam, và trong Hiến pháp, pháp luật của nước Cộng hòa xã hội chủ nghĩa Việt Nam."
+    ],
+    "answer": 1,
+    "explanation": "Thuật ngữ “Nhà nước pháp quyền xã hội chủ nghĩa” được ghi nhận cả trong văn kiện của Đảng và trong Hiến pháp năm 2013."
+  },
+  {
+    "id": "b1-04",
+    "chapter": 1,
+    "kind": "mcq",
+    "source": "Câu hỏi ôn tập theo bài",
+    "prompt": "Trong các đáp án dưới đây, đáp án nào ĐÚNG?",
+    "options": [
+      "Pháp luật được đảm bảo thực hiện bằng các biện pháp cưỡng chế của các cộng đồng dân cư.",
+      "Pháp luật được đảm bảo thực hiện bằng các biện pháp cưỡng chế của các nhóm xã hội tự nguyện thành lập.",
+      "Pháp luật được đảm bảo thực hiện bằng các biện pháp cưỡng chế của nhà nước.",
+      "Pháp luật được đảm bảo thực hiện bằng các biện pháp cưỡng chế của các tổ chức chính trị – xã hội khác."
+    ],
+    "answer": 2,
+    "explanation": "Pháp luật do nhà nước ban hành hoặc thừa nhận nên được bảo đảm thực hiện bằng sức mạnh cưỡng chế của nhà nước."
+  },
+  {
+    "id": "b1-05",
+    "chapter": 1,
+    "kind": "mcq",
+    "source": "Câu hỏi ôn tập theo bài",
+    "prompt": "Trong các đáp án dưới đây, đáp án nào ĐÚNG?",
+    "options": [
+      "Tổ chức công đoàn cũng phải phân chia, quản lý dân cư theo các đơn vị hành chính lãnh thổ.",
+      "Tổ chức dòng họ cũng phân chia, quản lý dân cư theo các đơn vị hành chính lãnh thổ.",
+      "Các tổ chức nghề nghiệp cũng phân chia, quản lý dân cư theo các đơn vị hành chính lãnh thổ.",
+      "Chỉ có nhà nước mới có đặc trưng phân chia, quản lý dân cư theo các đơn vị hành chính lãnh thổ."
+    ],
+    "answer": 3,
+    "explanation": "Quản lý dân cư theo đơn vị hành chính – lãnh thổ là đặc trưng riêng của nhà nước, tạo cơ sở cho việc thực hiện quyền lực trên toàn lãnh thổ."
+  },
+  {
+    "id": "b1-06",
+    "chapter": 1,
+    "kind": "mcq",
+    "source": "Câu hỏi ôn tập theo bài",
+    "prompt": "Trong các đáp án dưới đây, đáp án nào ĐÚNG?",
+    "options": [
+      "Nhà nước có các đặc trưng chủ yếu là: quyền lực chính trị công cộng đặc biệt, quản lý dân cư theo lãnh thổ, chủ quyền quốc gia, pháp luật, quy định và thu thuế theo hình thức bắt buộc.",
+      "Nhà nước chỉ có hai đặc trưng chủ yếu là: dân cư và lãnh thổ.",
+      "Nhà nước không có đặc trưng riêng so với các tổ chức xã hội.",
+      "Nhà nước chỉ có một đặc trưng riêng đó là có quyền ban hành pháp luật."
+    ],
+    "answer": 0,
+    "explanation": "Năm đặc trưng chủ yếu của nhà nước gồm: quyền lực công cộng đặc biệt, quản lý dân cư theo lãnh thổ, chủ quyền quốc gia, ban hành pháp luật và thu thuế bắt buộc."
+  },
+  {
+    "id": "b1-07",
+    "chapter": 1,
+    "kind": "mcq",
+    "source": "Câu hỏi ôn tập theo bài",
+    "prompt": "Chọn phương án ĐÚNG trong các khẳng định sau:",
+    "options": [
+      "Đoàn Thanh niên Cộng sản Hồ Chí Minh là cơ quan nhà nước.",
+      "Chính phủ là cơ quan nhà nước."
+    ],
+    "answer": 1,
+    "explanation": "Chính phủ là cơ quan hành chính nhà nước cao nhất. Đoàn Thanh niên là tổ chức chính trị – xã hội, không phải cơ quan nhà nước."
+  },
+  {
+    "id": "b1-08",
+    "chapter": 1,
+    "kind": "mcq",
+    "source": "Câu hỏi ôn tập theo bài",
+    "prompt": "Trong các nhận định dưới đây, nhận định nào là SAI? Những đặc trưng cơ bản của nhà nước pháp quyền là:",
+    "options": [
+      "Sự phân quyền trong tổ chức quyền lực nhà nước và sự giới hạn, kiểm soát quyền lực nhà nước bởi pháp luật.",
+      "Sự hiện diện của hệ thống pháp luật tốt và pháp luật giữ vai trò tối thượng trong xã hội.",
+      "Sự tôn trọng và bảo vệ quyền tự do của con người.",
+      "Tất cả mọi quan hệ xã hội đều được điều chỉnh bằng pháp luật."
+    ],
+    "answer": 3,
+    "explanation": "Pháp luật chỉ điều chỉnh những quan hệ xã hội cơ bản, quan trọng; không thể và không cần điều chỉnh tất cả mọi quan hệ xã hội."
+  },
+  {
+    "id": "b1-09",
+    "chapter": 1,
+    "kind": "mcq",
+    "source": "Câu hỏi ôn tập theo bài",
+    "prompt": "Trong các nhận định dưới đây, nhận định nào là SAI? Phương hướng xây dựng và hoàn thiện nhà nước pháp quyền xã hội chủ nghĩa Việt Nam là:",
+    "options": [
+      "Hoàn thiện hệ thống pháp luật, thực hiện pháp luật nghiêm minh, nhất quán, thượng tôn Hiến pháp và pháp luật.",
+      "Đổi mới hoạt động của các doanh nghiệp, tổ chức xã hội hoạt động trên lãnh thổ Việt Nam.",
+      "Tôn trọng, bảo đảm, bảo vệ quyền con người, quyền công dân.",
+      "Tổ chức quyền lực nhà nước thống nhất, có sự phân công rành mạch, phối hợp chặt chẽ, kiểm soát quyền lực hiệu quả."
+    ],
+    "answer": 1,
+    "explanation": "Đổi mới hoạt động của doanh nghiệp, tổ chức xã hội không phải phương hướng xây dựng, hoàn thiện Nhà nước pháp quyền XHCN Việt Nam."
+  },
+  {
+    "id": "b1-10",
+    "chapter": 1,
+    "kind": "mcq",
+    "source": "Câu hỏi ôn tập theo bài",
+    "prompt": "Chọn phương án ĐÚNG trong các khẳng định sau:",
+    "options": [
+      "Nhà nước pháp quyền là một kiểu nhà nước.",
+      "Nhà nước pháp quyền không phải là một kiểu nhà nước."
+    ],
+    "answer": 1,
+    "explanation": "Nhà nước pháp quyền là phương thức tổ chức quyền lực nhà nước tiến bộ, không phải là một kiểu nhà nước trong lịch sử."
+  },
+  {
+    "id": "b1-11",
+    "chapter": 1,
+    "kind": "mcq",
+    "source": "Câu hỏi ôn tập theo bài",
+    "prompt": "Trong các nhận định dưới đây, nhận định nào là SAI? Nhà nước pháp quyền có đặc trưng là:",
+    "options": [
+      "Thừa nhận tính tối cao của pháp luật.",
+      "Pháp luật được ban hành bởi các tổ chức xã hội.",
+      "Tôn trọng pháp luật quốc tế.",
+      "Sự phân quyền trong tổ chức quyền lực nhà nước và sự giới hạn, kiểm soát quyền lực nhà nước bởi pháp luật.",
+      "Tôn trọng, bảo vệ quyền và tự do của con người."
+    ],
+    "answer": 1,
+    "explanation": "Trong nhà nước pháp quyền, pháp luật do nhà nước ban hành hoặc thừa nhận, không phải do các tổ chức xã hội ban hành."
+  },
+  {
+    "id": "b1-12",
+    "chapter": 1,
+    "kind": "mcq",
+    "source": "Câu hỏi ôn tập theo bài",
+    "prompt": "Trong các câu sau, câu nào ĐÚNG?",
+    "options": [
+      "Chủ quyền quốc gia cũng có ở các tổ chức xã hội.",
+      "Chủ quyền quốc gia là quyền tối cao của nhà nước về đối nội và độc lập về đối ngoại.",
+      "Chủ quyền quốc gia chỉ đặt ra đối với việc bảo vệ biên giới quốc gia.",
+      "Chủ quyền quốc gia chỉ giới hạn trong phạm vi lãnh thổ quốc gia."
+    ],
+    "answer": 1,
+    "explanation": "Chủ quyền quốc gia là quyền tối cao của nhà nước trong các vấn đề đối nội và quyền độc lập trong quan hệ đối ngoại."
+  },
+  {
+    "id": "b1-13",
+    "chapter": 1,
+    "kind": "mcq",
+    "source": "Ngân hàng 450 câu",
+    "prompt": "Theo quan điểm chủ nghĩa Mác – Lênin về bản chất của nhà nước thì nhà nước:",
+    "options": [
+      "Chỉ có tính xã hội.",
+      "Chỉ có tính giai cấp.",
+      "Có tính giai cấp và tính xã hội.",
+      "Không có tính xã hội."
+    ],
+    "answer": 2,
+    "explanation": "Bản chất nhà nước theo quan điểm Mác – Lênin là sự thống nhất giữa tính giai cấp và tính xã hội."
+  },
+  {
+    "id": "b1-14",
+    "chapter": 1,
+    "kind": "mcq",
+    "source": "Ngân hàng 450 câu",
+    "prompt": "Nhận định nào sau đây KHÔNG phải đặc trưng của nhà nước?",
+    "options": [
+      "Phân chia và quản lý dân cư theo đơn vị hành chính – lãnh thổ.",
+      "Phân chia và quản lý dân cư theo giới tính và huyết thống.",
+      "Có chủ quyền quốc gia.",
+      "Ban hành pháp luật và quản lý xã hội bằng pháp luật."
+    ],
+    "answer": 1,
+    "explanation": "Nhà nước phân chia, quản lý dân cư theo đơn vị hành chính – lãnh thổ, không theo giới tính hay huyết thống."
+  },
+  {
+    "id": "b1-15",
+    "chapter": 1,
+    "kind": "mcq",
+    "source": "Ngân hàng 450 câu",
+    "prompt": "Theo quan điểm Mácxít, các điều kiện dẫn tới sự ra đời của nhà nước là:",
+    "options": [
+      "Có ngay khi loài người xuất hiện.",
+      "Khi có sự xuất hiện của chế độ tư hữu và sự phân hóa xã hội thành giai cấp.",
+      "Chỉ có khi pháp luật xuất hiện.",
+      "Có ngay khi xã hội phân hóa thành giai cấp."
+    ],
+    "answer": 1,
+    "explanation": "Chế độ tư hữu về tư liệu sản xuất và sự phân hóa xã hội thành giai cấp là những điều kiện kinh tế – xã hội làm nhà nước ra đời."
+  },
+  {
+    "id": "b1-16",
+    "chapter": 1,
+    "kind": "mcq",
+    "source": "Ngân hàng 450 câu",
+    "prompt": "Theo Hiến pháp năm 2013, bản chất của Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam là nhà nước pháp quyền xã hội chủ nghĩa của…, do…, vì…",
+    "options": ["Công nhân.", "Nhân dân.", "Nông dân.", "Tư nhân."],
+    "answer": 1,
+    "explanation": "Điều 2 Hiến pháp 2013 khẳng định: Nhà nước pháp quyền xã hội chủ nghĩa của Nhân dân, do Nhân dân, vì Nhân dân."
+  },
+  {
+    "id": "b1-17",
+    "chapter": 1,
+    "kind": "mcq",
+    "source": "Đề minh họa THL1057",
+    "prompt": "Nhận định nào sau đây không đúng với nội dung của nguyên tắc thượng tôn pháp luật trong nhà nước pháp quyền?",
+    "options": [
+      "Tòa án có thẩm quyền xét xử vi phạm pháp luật của cá nhân, tổ chức, nhưng không xét xử hành vi vi phạm của cơ quan nhà nước.",
+      "Hiến pháp là đạo luật cơ bản của quốc gia, có hiệu lực pháp lý cao nhất trong hệ thống pháp luật.",
+      "Mọi văn bản pháp luật phải phù hợp với Hiến pháp và có hiệu lực thấp hơn Hiến pháp.",
+      "Cơ quan nhà nước, cán bộ, công chức khi thực hiện nhiệm vụ phải tuân thủ pháp luật và chịu trách nhiệm nếu vi phạm."
+    ],
+    "answer": 0,
+    "explanation": "Thượng tôn pháp luật đòi hỏi mọi chủ thể — kể cả cơ quan nhà nước — đều bị xem xét, xử lý khi vi phạm pháp luật."
+  },
+  {
+    "id": "b1-18",
+    "chapter": 1,
+    "kind": "mcq",
+    "source": "Đề minh họa THL1057",
+    "prompt": "Nhận định nào dưới đây đúng về quyền con người trong mối liên hệ với nhà nước?",
+    "options": [
+      "Để thụ hưởng các quyền cơ bản của con người, cá nhân phải chứng minh có quốc tịch một quốc gia xác định.",
+      "Để thụ hưởng các quyền cơ bản của con người thì không phụ thuộc vào yếu tố quốc tịch.",
+      "Quyền con người không gì khác là quyền công dân vì không thể có cá nhân sống mà không có quốc tịch một quốc gia xác định.",
+      "Quốc tịch là điều kiện cần và đủ để thụ hưởng các quyền con người."
+    ],
+    "answer": 1,
+    "explanation": "Quyền con người là quyền vốn có của mỗi người, không phụ thuộc vào quốc tịch; quyền công dân là quyền của người có quốc tịch."
+  },
+  {
+    "id": "b1-19",
+    "chapter": 1,
+    "kind": "tf",
+    "source": "Nhận định Đúng/Sai",
+    "prompt": "Nhà nước ra đời và tồn tại vĩnh viễn, bất biến.",
+    "options": ["Đúng", "Sai"],
+    "answer": 1,
+    "explanation": "Nhà nước là hiện tượng xã hội mang tính lịch sử: chỉ ra đời khi có những điều kiện nhất định và sẽ tiêu vong khi những điều kiện đó không còn."
+  },
+  {
+    "id": "b1-20",
+    "chapter": 1,
+    "kind": "tf",
+    "source": "Nhận định Đúng/Sai",
+    "prompt": "Tương ứng với mỗi hình thái kinh tế – xã hội là một kiểu nhà nước.",
+    "options": ["Đúng", "Sai"],
+    "answer": 1,
+    "explanation": "Hình thái kinh tế – xã hội cộng sản nguyên thủy chưa có nhà nước, nên không thể nói mỗi hình thái đều tương ứng với một kiểu nhà nước."
+  },
+  {
+    "id": "b1-21",
+    "chapter": 1,
+    "kind": "tf",
+    "source": "Nhận định Đúng/Sai",
+    "prompt": "Nhà nước không mang tính giai cấp.",
+    "options": ["Đúng", "Sai"],
+    "answer": 1,
+    "explanation": "Nhà nước ra đời trong xã hội có giai cấp, thể hiện ý chí và bảo vệ lợi ích của giai cấp thống trị nên luôn mang tính giai cấp."
+  },
+  {
+    "id": "b1-22",
+    "chapter": 1,
+    "kind": "tf",
+    "source": "Nhận định Đúng/Sai",
+    "prompt": "Nhà nước pháp quyền là kiểu nhà nước tiến bộ nhất trong lịch sử.",
+    "options": ["Đúng", "Sai"],
+    "answer": 1,
+    "explanation": "Nhà nước pháp quyền không phải là một kiểu nhà nước mà là phương thức tổ chức quyền lực nhà nước tiến bộ."
+  }
+]

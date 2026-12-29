@@ -1,0 +1,422 @@
+[
+  {
+    "id": "b4-01",
+    "chapter": 4,
+    "kind": "mcq",
+    "source": "Câu hỏi ôn tập theo bài",
+    "prompt": "Chấp hành pháp luật được hiểu _______________",
+    "options": [
+      "Là hình thức thực hiện pháp luật của các cơ quan nhà nước, nhà chức trách có thẩm quyền hoặc tổ chức xã hội được nhà nước trao quyền.",
+      "Là hình thức thực hiện pháp luật, trong đó các chủ thể pháp luật tiến hành những hoạt động mà pháp luật cho phép.",
+      "Là hình thức thực hiện pháp luật, trong đó các chủ thể pháp luật tiến hành các hoạt động mà pháp luật buộc phải làm bằng hành động tích cực.",
+      "Là hình thức thực hiện pháp luật, trong đó các chủ thể pháp luật kiềm chế không tiến hành các hoạt động mà pháp luật cấm."
+    ],
+    "answer": 2,
+    "explanation": "Chấp hành (thi hành) pháp luật là hình thức chủ thể thực hiện bằng hành động tích cực những điều pháp luật buộc phải làm."
+  },
+  {
+    "id": "b4-02",
+    "chapter": 4,
+    "kind": "mcq",
+    "source": "Câu hỏi ôn tập theo bài",
+    "prompt": "Các hình thức thực hiện pháp luật là:",
+    "options": [
+      "Tuân thủ pháp luật.",
+      "Áp dụng pháp luật.",
+      "Sử dụng pháp luật.",
+      "Cả ba đáp án trên và thi hành pháp luật."
+    ],
+    "answer": 3,
+    "explanation": "Có bốn hình thức thực hiện pháp luật: tuân thủ, thi hành (chấp hành), sử dụng và áp dụng pháp luật."
+  },
+  {
+    "id": "b4-03",
+    "chapter": 4,
+    "kind": "mcq",
+    "source": "Câu hỏi ôn tập theo bài",
+    "prompt": "Áp dụng pháp luật ___________________________",
+    "options": [
+      "Là hình thức thực hiện pháp luật, trong đó các chủ thể pháp luật tiến hành những hoạt động mà pháp luật cho phép.",
+      "Là hình thức thực hiện pháp luật, trong đó các chủ thể pháp luật kiềm chế không tiến hành các hoạt động mà pháp luật cấm.",
+      "Là hình thức thực hiện pháp luật của các cơ quan nhà nước, nhà chức trách có thẩm quyền hoặc tổ chức xã hội được nhà nước trao quyền.",
+      "Là hình thức thực hiện pháp luật, trong đó các chủ thể pháp luật tiến hành các hoạt động mà pháp luật buộc phải làm."
+    ],
+    "answer": 2,
+    "explanation": "Áp dụng pháp luật do cơ quan nhà nước, người có thẩm quyền hoặc tổ chức xã hội được nhà nước trao quyền thực hiện, nhằm giải quyết vụ việc cụ thể trên cơ sở pháp luật."
+  },
+  {
+    "id": "b4-04",
+    "chapter": 4,
+    "kind": "mcq",
+    "source": "Câu hỏi ôn tập theo bài",
+    "prompt": "“Quy phạm cấm đoán” là quy phạm thế nào?",
+    "options": [
+      "Là loại quy phạm đặt ra một việc cụ thể và cho phép các chủ thể khi tham gia vào quan hệ pháp luật có quyền lựa chọn làm hoặc không làm việc đó.",
+      "Là loại quy phạm đặt ra một việc cụ thể và cấm các chủ thể khi tham gia vào quan hệ pháp luật làm việc đó.",
+      "Là loại quy phạm đặt ra một việc cụ thể và buộc các chủ thể khi tham gia vào quan hệ pháp luật phải làm việc đó.",
+      "Cả ba nhận định trên đều sai."
+    ],
+    "answer": 1,
+    "explanation": "Quy phạm cấm đoán đặt ra một việc cụ thể và cấm chủ thể làm việc đó; chủ thể phải kiềm chế, không thực hiện."
+  },
+  {
+    "id": "b4-05",
+    "chapter": 4,
+    "kind": "mcq",
+    "source": "Câu hỏi ôn tập theo bài",
+    "prompt": "Chủ thể của quan hệ pháp luật là gì?",
+    "options": [
+      "Là các tổ chức, cá nhân tham gia vào quan hệ pháp luật, trong đó phải có ít nhất một bên là cơ quan nhà nước có thẩm quyền.",
+      "Bất kỳ người nào cũng là chủ thể của quan hệ pháp luật.",
+      "Là các tổ chức, cá nhân có đủ năng lực chủ thể theo quy định của pháp luật, tham gia vào quan hệ pháp luật.",
+      "Là tất cả các tổ chức, cá nhân tham gia vào quan hệ pháp luật."
+    ],
+    "answer": 2,
+    "explanation": "Chủ thể quan hệ pháp luật là cá nhân, tổ chức có đủ năng lực pháp luật và năng lực hành vi (năng lực chủ thể) tham gia vào quan hệ pháp luật."
+  },
+  {
+    "id": "b4-06",
+    "chapter": 4,
+    "kind": "mcq",
+    "source": "Câu hỏi ôn tập theo bài",
+    "prompt": "Quy phạm pháp luật là gì?",
+    "options": [
+      "Quy tắc xử sự trong xã hội.",
+      "Quy tắc của một tổ chức.",
+      "Quy tắc xử sự do Nhà nước ban hành hoặc thừa nhận và bảo đảm thực hiện.",
+      "Quy tắc của một nhóm người."
+    ],
+    "answer": 2,
+    "explanation": "Quy phạm pháp luật là quy tắc xử sự chung do nhà nước ban hành hoặc thừa nhận, được nhà nước bảo đảm thực hiện."
+  },
+  {
+    "id": "b4-07",
+    "chapter": 4,
+    "kind": "mcq",
+    "source": "Câu hỏi ôn tập theo bài",
+    "prompt": "Khái niệm quyền chủ thể được hiểu là gì?",
+    "options": [
+      "Là khả năng mà nhà nước thừa nhận cho các cá nhân, tổ chức bằng hành vi của mình tự xác lập và thực hiện các quyền và nghĩa vụ pháp lý.",
+      "Là khả năng của chủ thể được xử sự theo những cách thức nhất định mà pháp luật cho phép.",
+      "Cá nhân, tổ chức đáp ứng được các điều kiện do pháp luật quy định và tham gia vào quan hệ pháp luật.",
+      "Là khả năng có quyền, nghĩa vụ pháp lý do nhà nước quy định cho các cá nhân, tổ chức nhất định."
+    ],
+    "answer": 1,
+    "explanation": "Quyền chủ thể là khả năng của chủ thể được xử sự theo những cách thức nhất định mà pháp luật cho phép, nhằm đáp ứng lợi ích của mình."
+  },
+  {
+    "id": "b4-08",
+    "chapter": 4,
+    "kind": "mcq",
+    "source": "Câu hỏi ôn tập theo bài",
+    "prompt": "Năng lực hành vi của chủ thể trong quan hệ pháp luật được hiểu như thế nào?",
+    "options": [
+      "Là khả năng của chủ thể được pháp luật quy định để được tham gia vào quan hệ pháp luật đó.",
+      "Là khả năng của chủ thể được pháp luật quy định và bằng chính hành vi của mình để tham gia vào quan hệ pháp luật đó.",
+      "Là khả năng của chủ thể bằng chính hành vi của mình để được tham gia vào quan hệ pháp luật đó.",
+      "Cả ba nhận định trên đều sai."
+    ],
+    "answer": 1,
+    "explanation": "Năng lực hành vi là khả năng của chủ thể được pháp luật quy định và tự mình bằng hành vi xác lập, thực hiện quyền, nghĩa vụ pháp lý."
+  },
+  {
+    "id": "b4-09",
+    "chapter": 4,
+    "kind": "mcq",
+    "source": "Câu hỏi ôn tập theo bài",
+    "prompt": "“Năng lực pháp luật” của chủ thể trong quan hệ pháp luật được hiểu như thế nào?",
+    "options": [
+      "Là khả năng của chủ thể được pháp luật quy định và bằng chính hành vi của mình để tham gia vào quan hệ pháp luật đó.",
+      "Là khả năng của chủ thể bằng chính hành vi của mình để tham gia vào quan hệ pháp luật đó.",
+      "Là khả năng của chủ thể được pháp luật quy định để được tham gia vào quan hệ pháp luật đó.",
+      "Cả ba nhận định trên đều sai."
+    ],
+    "answer": 2,
+    "explanation": "Năng lực pháp luật là khả năng của chủ thể được pháp luật quy định để có quyền và nghĩa vụ, từ đó có thể tham gia quan hệ pháp luật."
+  },
+  {
+    "id": "b4-10",
+    "chapter": 4,
+    "kind": "mcq",
+    "source": "Câu hỏi ôn tập theo bài",
+    "prompt": "Sử dụng pháp luật là gì?",
+    "options": [
+      "Là hình thức thực hiện pháp luật, trong đó các chủ thể pháp luật tiến hành các hoạt động mà pháp luật bắt buộc.",
+      "Là hình thức thực hiện pháp luật, trong đó các chủ thể pháp luật kiềm chế không tiến hành các hoạt động mà pháp luật cấm.",
+      "Là hình thức thực hiện pháp luật, trong đó các chủ thể pháp luật tiến hành những hoạt động mà pháp luật cho phép.",
+      "Là hình thức thực hiện pháp luật của các cơ quan nhà nước, nhà chức trách có thẩm quyền hoặc tổ chức xã hội được nhà nước trao quyền."
+    ],
+    "answer": 2,
+    "explanation": "Sử dụng pháp luật là hình thức chủ thể tiến hành những hoạt động mà pháp luật cho phép, có thể thực hiện hoặc không thực hiện quyền đó."
+  },
+  {
+    "id": "b4-11",
+    "chapter": 4,
+    "kind": "mcq",
+    "source": "Câu hỏi ôn tập theo bài",
+    "prompt": "Quy phạm pháp luật gồm những loại nào?",
+    "options": [
+      "Chỉ có một loại là “quy phạm bắt buộc”.",
+      "Chỉ có một loại là “quy phạm cấm đoán”.",
+      "Chỉ có một loại là “quy phạm lựa chọn”.",
+      "Có thể bao gồm tất cả các loại quy phạm nêu trên."
+    ],
+    "answer": 3,
+    "explanation": "Tùy cách phân loại, quy phạm pháp luật có thể gồm quy phạm bắt buộc, quy phạm cấm đoán và quy phạm cho phép (lựa chọn)."
+  },
+  {
+    "id": "b4-12",
+    "chapter": 4,
+    "kind": "mcq",
+    "source": "Câu hỏi ôn tập theo bài",
+    "prompt": "Quy phạm “bắt buộc” là quy phạm như thế nào?",
+    "options": [
+      "Là loại quy phạm đặt ra một việc cụ thể và buộc các chủ thể khi tham gia vào quan hệ pháp luật phải làm việc đó.",
+      "Là loại quy phạm đặt ra một việc cụ thể và cho phép các chủ thể khi tham gia vào quan hệ pháp luật có quyền lựa chọn làm hoặc không làm việc đó.",
+      "Là loại quy phạm đặt ra một việc cụ thể và cấm các chủ thể khi tham gia vào quan hệ pháp luật làm việc đó.",
+      "Cả ba nhận định trên đều sai."
+    ],
+    "answer": 0,
+    "explanation": "Quy phạm bắt buộc đặt ra một việc cụ thể và buộc chủ thể phải làm việc đó bằng hành động tích cực."
+  },
+  {
+    "id": "b4-13",
+    "chapter": 4,
+    "kind": "mcq",
+    "source": "Câu hỏi ôn tập theo bài",
+    "prompt": "Năng lực hành vi của chủ thể trong quan hệ pháp luật phụ thuộc vào yếu tố nào sau đây?",
+    "options": [
+      "Phụ thuộc vào pháp luật của từng quốc gia.",
+      "Phụ thuộc vào truyền thống văn hóa dân tộc của từng quốc gia.",
+      "Phụ thuộc vào hoàn cảnh kinh tế của chủ thể.",
+      "Phụ thuộc vào độ tuổi, tình trạng sức khỏe, trình độ nhận thức của chủ thể."
+    ],
+    "answer": 3,
+    "explanation": "Năng lực hành vi gắn với khả năng nhận thức và điều khiển hành vi, phụ thuộc vào độ tuổi, sức khỏe tâm thần và trình độ nhận thức của chủ thể."
+  },
+  {
+    "id": "b4-14",
+    "chapter": 4,
+    "kind": "mcq",
+    "source": "Câu hỏi ôn tập theo bài",
+    "prompt": "Chủ thể của một quan hệ pháp luật có thể là?",
+    "options": ["Cá nhân và pháp nhân (tổ chức).", "Chỉ có thể là cá nhân.", "Một trí tuệ nhân tạo.", "Động vật nuôi (chó, mèo…)."],
+    "answer": 0,
+    "explanation": "Chủ thể quan hệ pháp luật gồm cá nhân và tổ chức (trong đó có pháp nhân), tùy từng quan hệ pháp luật cụ thể."
+  },
+  {
+    "id": "b4-15",
+    "chapter": 4,
+    "kind": "mcq",
+    "source": "Câu hỏi ôn tập theo bài",
+    "prompt": "Quan hệ pháp luật phát sinh, thay đổi hoặc chấm dứt khi có điều kiện gì?",
+    "options": [
+      "Chỉ cần có quy phạm pháp luật điều chỉnh.",
+      "Chỉ cần có sự kiện pháp lý.",
+      "Chỉ cần có chủ thể tham gia quan hệ và chủ thể đó có đủ năng lực chủ thể.",
+      "Phải có đủ cả ba điều kiện trên."
+    ],
+    "answer": 3,
+    "explanation": "Quan hệ pháp luật phát sinh, thay đổi, chấm dứt khi hội đủ: quy phạm pháp luật điều chỉnh, chủ thể có năng lực chủ thể và sự kiện pháp lý."
+  },
+  {
+    "id": "b4-16",
+    "chapter": 4,
+    "kind": "mcq",
+    "source": "Câu hỏi ôn tập theo bài",
+    "prompt": "Năng lực chủ thể của chủ thể trong quan hệ pháp luật được hiểu như thế nào?",
+    "options": [
+      "Chỉ cần có năng lực pháp luật là có năng lực chủ thể.",
+      "Phải có đủ cả năng lực pháp luật và năng lực hành vi mới có đủ năng lực chủ thể.",
+      "Chỉ cần có năng lực pháp luật hoặc có năng lực hành vi là có đủ năng lực chủ thể.",
+      "Chỉ cần có năng lực hành vi là có đủ năng lực chủ thể."
+    ],
+    "answer": 1,
+    "explanation": "Năng lực chủ thể là tổng hòa năng lực pháp luật và năng lực hành vi; thiếu một trong hai thì không đủ tư cách chủ thể trong quan hệ pháp luật cụ thể."
+  },
+  {
+    "id": "b4-17",
+    "chapter": 4,
+    "kind": "mcq",
+    "source": "Câu hỏi ôn tập theo bài",
+    "prompt": "Mối quan hệ giữa quan hệ pháp luật và quan hệ xã hội:",
+    "options": [
+      "Mọi quan hệ pháp luật đều là quan hệ xã hội.",
+      "Quan hệ xã hội là một loại quan hệ pháp luật.",
+      "Không phải quan hệ pháp luật nào cũng là quan hệ xã hội.",
+      "Cả ba nhận định trên đều sai."
+    ],
+    "answer": 0,
+    "explanation": "Quan hệ pháp luật là quan hệ xã hội được quy phạm pháp luật điều chỉnh, nên mọi quan hệ pháp luật đều là quan hệ xã hội; nhưng không phải quan hệ xã hội nào cũng là quan hệ pháp luật."
+  },
+  {
+    "id": "b4-18",
+    "chapter": 4,
+    "kind": "mcq",
+    "source": "Câu hỏi ôn tập theo bài",
+    "prompt": "“Năng lực pháp luật” của chủ thể trong quan hệ pháp luật phụ thuộc vào yếu tố nào sau đây?",
+    "options": [
+      "Phụ thuộc vào pháp luật của từng quốc gia.",
+      "Phụ thuộc vào quan điểm đạo đức.",
+      "Phụ thuộc vào phong tục, tập quán.",
+      "Phụ thuộc vào trình độ văn hóa."
+    ],
+    "answer": 0,
+    "explanation": "Năng lực pháp luật do pháp luật của từng quốc gia quy định cho từng loại chủ thể, nên phụ thuộc vào hệ thống pháp luật quốc gia đó."
+  },
+  {
+    "id": "b4-19",
+    "chapter": 4,
+    "kind": "mcq",
+    "source": "Câu hỏi ôn tập theo bài",
+    "prompt": "Loại quy tắc xử sự nào sau đây là quy phạm pháp luật?",
+    "options": [
+      "Các chuẩn mực ứng xử chung giữa người với người trong đời sống xã hội được cộng đồng thừa nhận và tôn trọng.",
+      "Những quy tắc tôn giáo.",
+      "Những thói quen được hình thành từ lâu đời, được cộng đồng thừa nhận.",
+      "Những quy tắc xử sự được Nhà nước ban hành hoặc thừa nhận và bảo đảm thực hiện."
+    ],
+    "answer": 3,
+    "explanation": "Quy phạm pháp luật là quy tắc xử sự do nhà nước ban hành hoặc thừa nhận và bảo đảm thực hiện bằng quyền lực nhà nước."
+  },
+  {
+    "id": "b4-20",
+    "chapter": 4,
+    "kind": "mcq",
+    "source": "Câu hỏi ôn tập theo bài",
+    "prompt": "Quy phạm pháp luật đầy đủ được cấu thành bởi các bộ phận nào?",
+    "options": [
+      "Chỉ gồm hai bộ phận bắt buộc là “quy định” và “chế tài”.",
+      "Chỉ gồm hai bộ phận bắt buộc là “giả định” và “chế tài”.",
+      "Chỉ gồm hai bộ phận bắt buộc là “giả định” và “quy định”.",
+      "Gồm 03 bộ phận là giả định, quy định và chế tài."
+    ],
+    "answer": 3,
+    "explanation": "Về lý thuyết, cấu trúc đầy đủ của quy phạm pháp luật gồm ba bộ phận: giả định, quy định và chế tài."
+  },
+  {
+    "id": "b4-21",
+    "chapter": 4,
+    "kind": "mcq",
+    "source": "Ngân hàng 450 câu",
+    "prompt": "Quan hệ pháp luật là những quan hệ xã hội được điều chỉnh bởi các quy phạm pháp luật, trong đó các bên tham gia có các ……………… cụ thể.",
+    "options": ["Quyền và nghĩa vụ pháp lý.", "Quyền chủ thể.", "Nghĩa vụ pháp lý.", "Quyền công dân."],
+    "answer": 0,
+    "explanation": "Quan hệ pháp luật là quan hệ xã hội được quy phạm pháp luật điều chỉnh, làm phát sinh quyền và nghĩa vụ pháp lý cụ thể của các bên."
+  },
+  {
+    "id": "b4-22",
+    "chapter": 4,
+    "kind": "mcq",
+    "source": "Ngân hàng 450 câu",
+    "prompt": "Quyền chủ thể là những cách thức xử sự mà pháp luật ……… chủ thể được tiến hành nhằm đáp ứng các lợi ích của mình.",
+    "options": ["Cho phép.", "Bắt buộc.", "Cấm.", "Yêu cầu."],
+    "answer": 0,
+    "explanation": "Quyền chủ thể là khả năng chủ thể được pháp luật cho phép xử sự theo những cách thức nhất định để đáp ứng lợi ích của mình."
+  },
+  {
+    "id": "b4-23",
+    "chapter": 4,
+    "kind": "mcq",
+    "source": "Ngân hàng 450 câu",
+    "prompt": "Nghĩa vụ chủ thể là những cách thức xử sự ……… mà chủ thể phải tiến hành theo quy định của pháp luật nhằm đáp ứng quyền và lợi ích của chủ thể khác.",
+    "options": ["Cho phép.", "Lựa chọn.", "Bắt buộc.", "Không bắt buộc."],
+    "answer": 2,
+    "explanation": "Nghĩa vụ chủ thể là cách xử sự bắt buộc mà chủ thể phải thực hiện theo quy định của pháp luật, nhằm bảo đảm quyền, lợi ích của chủ thể khác."
+  },
+  {
+    "id": "b4-24",
+    "chapter": 4,
+    "kind": "mcq",
+    "source": "Ngân hàng 450 câu",
+    "prompt": "Chọn khẳng định đúng về độ tuổi đăng ký kết hôn theo pháp luật Việt Nam hiện hành:",
+    "options": [
+      "Nam 18 tuổi, nữ 20 tuổi được quyền đăng ký kết hôn.",
+      "Nam 20 tuổi, nữ 18 tuổi được quyền đăng ký kết hôn.",
+      "Nam, nữ đủ 18 tuổi được quyền đăng ký kết hôn.",
+      "Nam, nữ đủ 20 tuổi được quyền đăng ký kết hôn."
+    ],
+    "answer": 1,
+    "explanation": "Luật Hôn nhân và Gia đình 2014 quy định nam từ đủ 20 tuổi trở lên, nữ từ đủ 18 tuổi trở lên mới được kết hôn."
+  },
+  {
+    "id": "b4-25",
+    "chapter": 4,
+    "kind": "mcq",
+    "source": "Ngân hàng 450 câu",
+    "prompt": "Chọn nhận định đúng về nhà nước trong quan hệ pháp luật:",
+    "options": [
+      "Nhà nước là chủ thể của mọi quan hệ pháp luật.",
+      "Nhà nước chỉ là chủ thể của quan hệ pháp luật đối ngoại.",
+      "Nhà nước tham gia một số quan hệ pháp luật quan trọng.",
+      "Nhà nước chỉ là chủ thể của quan hệ pháp luật sở hữu công."
+    ],
+    "answer": 2,
+    "explanation": "Nhà nước là chủ thể đặc biệt, tham gia một số quan hệ pháp luật quan trọng (đối nội, đối ngoại, quản lý nhà nước…), không phải mọi quan hệ pháp luật."
+  },
+  {
+    "id": "b4-26",
+    "chapter": 4,
+    "kind": "mcq",
+    "source": "Đề minh họa THL1057",
+    "prompt": "Loại quy tắc xử sự nào sau đây là quy phạm pháp luật?",
+    "options": [
+      "Quy tắc do cộng đồng đặt ra, được duy trì bằng dư luận xã hội và truyền thống.",
+      "Quy tắc do nhà nước ban hành hoặc thừa nhận và bảo đảm thực hiện.",
+      "Quy tắc hình thành từ tập quán lâu đời, được cộng đồng công nhận và làm theo.",
+      "Quy tắc xuất phát từ tôn giáo, tín ngưỡng hoặc chuẩn mực đạo đức, chính trị."
+    ],
+    "answer": 1,
+    "explanation": "Quy phạm pháp luật được nhà nước ban hành hoặc thừa nhận và bảo đảm thực hiện bằng quyền lực nhà nước."
+  },
+  {
+    "id": "b4-27",
+    "chapter": 4,
+    "kind": "mcq",
+    "source": "Đề minh họa THL1057",
+    "prompt": "Mối quan hệ giữa thầy giáo và sinh viên ngoài giờ học và ngoài sự quản lý của nhà trường là quan hệ nào dưới đây?",
+    "options": ["Quan hệ công vụ.", "Quan hệ pháp luật dân sự.", "Quan hệ xã hội thông thường.", "Quan hệ pháp luật hành chính."],
+    "answer": 2,
+    "explanation": "Ngoài giờ học và ngoài phạm vi quản lý của nhà trường, quan hệ thầy – trò không thuộc quan hệ công vụ, hành chính hay dân sự mà chỉ là quan hệ xã hội thông thường, không do pháp luật điều chỉnh."
+  },
+  {
+    "id": "b4-28",
+    "chapter": 4,
+    "kind": "tf",
+    "source": "Nhận định Đúng/Sai",
+    "prompt": "Quy phạm pháp luật là quy tắc xử sự được áp dụng một lần trong đời sống xã hội.",
+    "options": ["Đúng", "Sai"],
+    "answer": 1,
+    "explanation": "Quy phạm pháp luật được áp dụng nhiều lần trong đời sống xã hội cho đến khi bị thay đổi, bổ sung hoặc bãi bỏ."
+  },
+  {
+    "id": "b4-29",
+    "chapter": 4,
+    "kind": "tf",
+    "source": "Nhận định Đúng/Sai",
+    "prompt": "Mọi quy phạm pháp luật đều phải có đầy đủ ba bộ phận: giả định, quy định và chế tài.",
+    "options": ["Đúng", "Sai"],
+    "answer": 1,
+    "explanation": "Về kỹ thuật lập pháp, một quy phạm pháp luật có thể không thể hiện đầy đủ cả ba bộ phận trong cùng một điều luật; có quy phạm khuyết một bộ phận."
+  },
+  {
+    "id": "b4-30",
+    "chapter": 4,
+    "kind": "tf",
+    "source": "Nhận định Đúng/Sai",
+    "prompt": "Một quy phạm pháp luật có thể được quy định ở nhiều điều luật, nhiều quy phạm pháp luật có thể được quy định trong một điều luật.",
+    "options": ["Đúng", "Sai"],
+    "answer": 0,
+    "explanation": "Kỹ thuật lập pháp cho phép một quy phạm được trình bày ở nhiều điều luật và một điều luật có thể chứa nhiều quy phạm."
+  },
+  {
+    "id": "b4-31",
+    "chapter": 4,
+    "kind": "tf",
+    "source": "Nhận định Đúng/Sai",
+    "prompt": "Chỉ có hành vi hợp pháp của con người mới trở thành sự kiện pháp lý.",
+    "options": ["Đúng", "Sai"],
+    "answer": 1,
+    "explanation": "Sự kiện pháp lý gồm cả hành vi pháp lý (hợp pháp hoặc không hợp pháp) và sự biến pháp lý — những biến cố không phụ thuộc vào hành vi con người như thiên tai, cái chết."
+  }
+]

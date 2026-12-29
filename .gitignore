@@ -1,0 +1,10 @@
+# Original course materials (stay local, not part of the published site)
+/lms/
+/Test/
+/*.pdf
+
+# Local tooling / scratch
+.taste-skill/
+node_modules/
+shots/
+*.log
